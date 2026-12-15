@@ -26,7 +26,7 @@ Celular com depuração USB ligada, conectado ao PC:
 ```powershell
 powershell -ExecutionPolicy Bypass -File D:\Sayuki\SaiyukiRecomp\android\install_android.ps1
 ```
-O disco vai para `/sdcard/Android/data/br.saiyuki.remaster/files/disc/` (o app usa o primeiro `.cue`).
+Na primeira abertura, a `SetupActivity` pede o jogo: o jogador escolhe o `.bin` original (ou um `.zip` com ele), o app aplica a tradução e grava o disco em `files/disc/`. Também dá para copiar um disco direto para `/sdcard/Android/data/br.saiyuki.remaster/files/disc/` (o app prefere o `.cue` PT-BR; um `.cue` original é traduzido pelo runtime).
 Os dados do jogo (game.toml, mods, assets, OpenBIOS) vêm dentro do APK e são copiados para
 `files/` na primeira abertura de cada versão instalada.
 

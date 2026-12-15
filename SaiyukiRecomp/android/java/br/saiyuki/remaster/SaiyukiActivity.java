@@ -122,6 +122,8 @@ public class SaiyukiActivity extends SDLActivity {
     }
 
     private File findDisc() {
+        File ptbr = new File(discDir(), br.saiyuki.tradutor.PtbrPatch.CUE);   // gravado pela SetupActivity
+        if (ptbr.isFile()) return ptbr;
         File[] files = discDir().listFiles();
         if (files == null) return null;
         for (File f : files)

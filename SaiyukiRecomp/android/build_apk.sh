@@ -33,7 +33,7 @@ cp -r "$BUILD/bios" "$D/"
 cp -r "$ROOT/build/quick/assets" "$D/"      # includes the UI fonts
 
 echo "== java"
-find "$SDLJAVA" "$HERE/java" -name "*.java" | cygpath -m -f - > "$W/sources.txt"
+find "$SDLJAVA" "$HERE/java" "$ROOT/../tradutor/android/java/br/saiyuki/tradutor/PtbrPatch.java" -name "*.java" | cygpath -m -f - > "$W/sources.txt"
 javac -nowarn -encoding UTF-8 --release 11 -classpath "$JAR" -d "$W/classes" @"$W/sources.txt"
 find "$W/classes" -name "*.class" | cygpath -m -f - > "$W/classes.txt"
 "$BT/d8.bat" --release --min-api 29 --lib "$JAR" --output "$W/dex" @"$W/classes.txt"

@@ -40,7 +40,10 @@ python -I tools/saiyuki_patch.py "Saiyuki - Journey West (USA).bin" "build_ptbr/
 ```
 
 The last step writes the files in place on the disc, recomputes EDC/ECC and writes the `.cue`.
-To make the patch: `python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "<out>.ppf"`.
+Make the patch at this path, because the port and the translator use it:
+```powershell
+python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "dist/patch/Saiyuki - Journey West (PT-BR).ppf"
+```
 
 ## 3. Windows port
 
@@ -86,3 +89,17 @@ ANDROID_TOOLS=/c/android bash android/build_apk.sh            # -> android/out/S
 - `ANDROID_TOOLS` holds `sdk/`, `jdk-17/`, `SDL3-3.4.10/` (source) and `sdl3-arm64/` (built SDL).
 - The APK is signed with a debug key (`android/debug.keystore`), created on first run.
 - Install over USB with `android/install_android.ps1`. More in [SaiyukiRecomp/android/README.md](../../SaiyukiRecomp/android/README.md) (Portuguese).
+
+## 6. Translator (Windows and Android)
+
+The translator applies the patch to the original disc. It carries only the `.ppf`, no game data, so it can go in the release.
+
+```bash
+# Git Bash, at the repository root. Needs the .ppf in dist/patch/ (step 2).
+TOOLCHAIN=/c/llvm-mingw sh tradutor/windows/build.sh          # -> tradutor/windows/out/Saiyuki-PTBR-Tradutor.exe
+ANDROID_TOOLS=/c/android bash tradutor/android/build_apk.sh   # -> tradutor/android/out/Saiyuki-PTBR-Tradutor.apk
+```
+
+- The C core (`tradutor/core/sy_ptbr.c`) reads the disc once, applies the PPF and checks the SHA-1 of input and output. The Windows exe and the remaster use it; Android uses the same logic in Java (`PtbrPatch.java`).
+- The APK is signed with `tradutor/android/tradutor.keystore`, created on first build. **Keep that key**: app updates need it. To use another one, pass `KEYSTORE=` and `KS_PASS=`.
+- The remaster does the same by itself: on PC, `src/saiyuki_disc.c` translates the disc picked in the launcher (CMake copies the `.ppf` to `assets/ptbr.ppf`); on Android, `SetupActivity` asks for the game on first start.

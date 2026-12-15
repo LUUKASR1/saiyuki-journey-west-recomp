@@ -1435,7 +1435,7 @@ index ceb00dea..c2b864f7 100644
      char** av = argv;
      if (!argv || !argv[0]) return;
 diff --git a/runtime/src/main.cpp b/runtime/src/main.cpp
-index c624e596..7d37c167 100644
+index c624e596..2aa22ffd 100644
 --- a/runtime/src/main.cpp
 +++ b/runtime/src/main.cpp
 @@ -219,6 +219,10 @@ static constexpr bool kLauncherNativeMouse = false;
@@ -1469,7 +1469,33 @@ index c624e596..7d37c167 100644
  #if defined(PSX_OPENXR)
      /* Opt-in headset context (docs/OPENXR_RENDERING.md). Ordinary GL launches
       * keep the historic 3.3. The environment variable is PSX_OPENXR_ENABLE;
-@@ -7676,16 +7689,42 @@ extern "C" int psx_mod_read_local_pad_sticks(uint32_t player,
+@@ -3517,9 +3530,24 @@ static std::filesystem::path resolve_overlay_compiler_path(
+     return path;
+ }
+ 
++/* Title hook: a game may swap the chosen image for one derived from it
++ * (Saiyuki applies its translation patch to the original disc). The default
++ * keeps the path; a title's hook_sources define the strong symbol. UTF-8 in/out. */
++extern "C" __attribute__((weak)) int psx_title_prepare_disc(const char*, char*, size_t) { return 0; }
++
++static std::filesystem::path title_prepare_disc(const std::filesystem::path& path) {
++    if (path.empty()) return path;
++    const auto u8 = path.u8string();
++    const std::string in(u8.begin(), u8.end());
++    char out[4096] = {};
++    if (psx_title_prepare_disc(in.c_str(), out, sizeof out) && out[0])
++        return std::filesystem::u8path(out);
++    return path;
++}
++
+ static std::filesystem::path normalize_disc_path_for_launch(const std::filesystem::path& path) {
+     // Keep the resolver's mount path so a usable CUE retains its track map.
+-    return PSXRecompV4::resolve_disc_path(path).mount;
++    return PSXRecompV4::resolve_disc_path(title_prepare_disc(path)).mount;
+ }
+ 
+ static std::filesystem::path resolve_persisted_disc_path(
+@@ -7676,16 +7704,42 @@ extern "C" int psx_mod_read_local_pad_sticks(uint32_t player,
   * disconnected. `guarded` (savestate input guard) delivers neutral buttons and
   * sticks but still resolves presence/type. No mouse or source side effects:
   * those are layered on top by pad_ext_resolve(). */
@@ -1514,7 +1540,7 @@ index c624e596..7d37c167 100644
  }
  
  /* The host layer's PSX word expressed as the Xbox-layout SDL buttons a
-@@ -7707,6 +7746,28 @@ static const struct { int sdl; uint16_t psx; } kHostLayerButtons[] = {
+@@ -7707,6 +7761,28 @@ static const struct { int sdl; uint16_t psx; } kHostLayerButtons[] = {
      { SDL_CONTROLLER_BUTTON_DPAD_RIGHT, PAD_RIGHT },
  };
  
@@ -1543,7 +1569,26 @@ index c624e596..7d37c167 100644
  static uint32_t host_layer_sdl_held(uint16_t word) {
      uint32_t held = 0;
      for (const auto& b : kHostLayerButtons)
-@@ -19953,7 +20014,66 @@ static const PsxRuntimeMenuHost kRuntimeMenuHost = {
+@@ -13245,8 +13321,16 @@ namespace {
+     }
+ #endif
+ 
+-    int ae_disc_verify(const char* disc_path, RecompLauncherCDiscVerify* out) {
+-        if (!disc_path || !disc_path[0] || !out) return 0;
++    int ae_disc_verify(const char* disc_path_in, RecompLauncherCDiscVerify* out) {
++        if (!disc_path_in || !disc_path_in[0] || !out) return 0;
++        /* The title may derive the image it runs from the one picked (see
++         * title_prepare_disc): verify and launch that one. */
++        std::string disc_path_storage = disc_path_in;
++        if (!s_board_inputs) {
++            const auto u8 = title_prepare_disc(std::filesystem::u8path(disc_path_in)).u8string();
++            disc_path_storage.assign(u8.begin(), u8.end());
++        }
++        const char* disc_path = disc_path_storage.c_str();
+         g_launcher_disc_path = disc_path;
+         std::memset(out, 0, sizeof(*out));
+         if (s_board_inputs) {
+@@ -19953,7 +20037,66 @@ static const PsxRuntimeMenuHost kRuntimeMenuHost = {
      nullptr, runtime_menu_setting_get, runtime_menu_setting_set, runtime_menu_setting_enabled,
  };
  
@@ -1610,7 +1655,7 @@ index c624e596..7d37c167 100644
      psx_disc_warning_set("");
      g_main_argc = argc;
      g_main_argv = argv;
-@@ -21148,6 +21268,10 @@ int main(int argc, char** argv) {
+@@ -21148,6 +21291,10 @@ int main(int argc, char** argv) {
           * game colors in the in-game menu. */
          launcher_theme_load_game_overrides(
              (exe_dir_from_argv(argv[0]) / "assets" / "theme_game.ini").string().c_str());
@@ -1621,7 +1666,7 @@ index c624e596..7d37c167 100644
  #endif
          g_lnch_settings_path = settings_path;
          g_overlay_settings_path = settings_path;
-@@ -23725,6 +23849,10 @@ session_reboot:
+@@ -23725,6 +23872,10 @@ session_reboot:
                          "cannot start.\n\nSDL_CreateWindow: ") + SDL_GetError());
      }
      psx_apply_window_icon(sdl_window, argv[0]);

@@ -40,7 +40,10 @@ python -I tools/saiyuki_patch.py "Saiyuki - Journey West (USA).bin" "build_ptbr/
 ```
 
 El último paso escribe los archivos en su sitio dentro del disco, recalcula EDC/ECC y crea el `.cue`.
-Para crear el parche: `python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "<salida>.ppf"`.
+Crea el parche en esta ruta, porque el port y el traductor lo usan:
+```powershell
+python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "dist/patch/Saiyuki - Journey West (PT-BR).ppf"
+```
 
 ## 3. Port para Windows
 
@@ -86,3 +89,17 @@ ANDROID_TOOLS=/c/android bash android/build_apk.sh            # -> android/out/S
 - `ANDROID_TOOLS` contiene `sdk/`, `jdk-17/`, `SDL3-3.4.10/` (código) y `sdl3-arm64/` (SDL compilado).
 - El APK se firma con una clave de depuración (`android/debug.keystore`), creada la primera vez.
 - Instala por USB con `android/install_android.ps1`. Más detalles en [SaiyukiRecomp/android/README.md](../../SaiyukiRecomp/android/README.md) (en portugués).
+
+## 6. Traductor (Windows y Android)
+
+El traductor aplica el parche al disco original. Solo lleva el `.ppf`, nada del juego, por eso puede ir en la release.
+
+```bash
+# Git Bash, en la raíz del repositorio. Necesita el .ppf en dist/patch/ (paso 2).
+TOOLCHAIN=/c/llvm-mingw sh tradutor/windows/build.sh          # -> tradutor/windows/out/Saiyuki-PTBR-Tradutor.exe
+ANDROID_TOOLS=/c/android bash tradutor/android/build_apk.sh   # -> tradutor/android/out/Saiyuki-PTBR-Tradutor.apk
+```
+
+- El núcleo en C (`tradutor/core/sy_ptbr.c`) lee el disco una vez, aplica el PPF y comprueba el SHA-1 de la entrada y la salida. El exe de Windows y el remaster lo usan; Android usa la misma lógica en Java (`PtbrPatch.java`).
+- El APK se firma con `tradutor/android/tradutor.keystore`, creada la primera vez. **Guarda esa clave**: las actualizaciones de la app la necesitan. Para usar otra, pasa `KEYSTORE=` y `KS_PASS=`.
+- El remaster hace lo mismo solo: en PC, `src/saiyuki_disc.c` traduce el disco elegido en el launcher (CMake copia el `.ppf` a `assets/ptbr.ppf`); en Android, la `SetupActivity` pide el juego al abrirse por primera vez.

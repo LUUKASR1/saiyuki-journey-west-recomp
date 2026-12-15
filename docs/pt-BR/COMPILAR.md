@@ -40,7 +40,10 @@ python -I tools/saiyuki_patch.py "Saiyuki - Journey West (USA).bin" "build_ptbr/
 ```
 
 O último passo grava os arquivos no mesmo lugar do disco, recalcula EDC/ECC e cria o `.cue`.
-Para gerar o patch: `python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "<saída>.ppf"`.
+Gere o patch neste caminho, porque o port e o tradutor o usam:
+```powershell
+python -I tools/saiyuki_ppf.py make "<original>.bin" "build_ptbr/Saiyuki - Journey West (PT-BR).bin" "dist/patch/Saiyuki - Journey West (PT-BR).ppf"
+```
 
 ## 3. Port para Windows
 
@@ -88,11 +91,26 @@ ANDROID_TOOLS=/c/android bash android/build_apk.sh            # -> android/out/S
 - O APK sai assinado com uma chave de depuração (`android/debug.keystore`), criada na primeira vez.
 - Para instalar pelo USB: `android/install_android.ps1`. Mais detalhes em [SaiyukiRecomp/android/README.md](../../SaiyukiRecomp/android/README.md).
 
+## 6. Tradutor (Windows e Android)
+
+O tradutor aplica o patch no disco original. Ele leva só o `.ppf`, sem nada do jogo, por isso pode ir na release.
+
+```bash
+# Git Bash, na raiz do repositório. Precisa do .ppf em dist/patch/ (passo 2).
+TOOLCHAIN=/c/llvm-mingw sh tradutor/windows/build.sh          # -> tradutor/windows/out/Saiyuki-PTBR-Tradutor.exe
+ANDROID_TOOLS=/c/android bash tradutor/android/build_apk.sh   # -> tradutor/android/out/Saiyuki-PTBR-Tradutor.apk
+```
+
+- O núcleo em C (`tradutor/core/sy_ptbr.c`) lê o disco uma vez, aplica o PPF e confere o SHA-1 da entrada e da saída. O exe do Windows e o remaster usam ele; o Android usa a mesma lógica em Java (`PtbrPatch.java`).
+- O APK é assinado com `tradutor/android/tradutor.keystore`, criada na primeira vez. **Guarde essa chave**: as atualizações do app precisam dela. Para usar outra, passe `KEYSTORE=` e `KS_PASS=`.
+- O remaster faz o mesmo sozinho: no PC, `src/saiyuki_disc.c` traduz o disco escolhido no launcher (o CMake copia o `.ppf` para `assets/ptbr.ppf`); no Android, a `SetupActivity` pede o jogo na primeira abertura.
+
 ## Estrutura
 
 ```
 script_ptbr/          tradução (roteiros .txt, textos do EXE, gráficos em GRP.tsv)
 tools/                ferramentas de texto, fonte, gráficos, disco, PPF e HD
+tradutor/             tradutor para Windows e Android (core em C, app Win32, app Android)
 SaiyukiRecomp/
   src/                código do remaster (60 fps, texto em HD, HUD)
   mods/               pacote saiyuki.remaster (opções do F10 → Mods)

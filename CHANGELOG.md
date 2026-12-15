@@ -6,6 +6,16 @@
 
 ## 🇧🇷 Português
 
+### [1.1.0] — 2026-12-15
+
+**Tradutor**
+- Novo tradutor para **Windows** e **Android**: escolha o `.bin` do jogo e ele gera o disco em PT-BR, sem PPF-O-Matic nem outros programas. Aceita `.cue` no PC e `.zip` no celular, confere o disco antes e o resultado depois (SHA-1) e explica o que fazer quando o arquivo não serve.
+- Janela no estilo do jogo, em português, inglês ou espanhol, conforme o idioma do sistema. Não leva nada do jogo, só o patch.
+
+**Remaster**
+- PC: no launcher, basta escolher o disco **original**. Na primeira vez, o jogo aplica a tradução sozinho e grava o disco PT-BR na pasta `disc`.
+- Android: nova tela inicial que pede o jogo. O app traduz, guarda a própria cópia e abre o jogo; não é mais preciso copiar arquivos para `Android/data`.
+
 ### [1.0.0] — 2026-12-14
 
 Primeira versão pública.
@@ -44,6 +54,16 @@ Primeira versão pública.
 
 ## 🇺🇸 English
 
+### [1.1.0] — 2026-12-15
+
+**Translator**
+- New translator for **Windows** and **Android**: pick the game's `.bin` and it builds the PT-BR disc, no PPF-O-Matic or other tools needed. It takes a `.cue` on PC and a `.zip` on phones, checks the disc before and the result after (SHA-1), and says what to do when the file is not the right one.
+- Window styled after the game, in Portuguese, English or Spanish, following the system language. It carries only the patch, no game data.
+
+**Remaster**
+- PC: just pick the **original** disc in the launcher. The first time, the game applies the translation itself and writes the PT-BR disc to the `disc` folder.
+- Android: new first screen that asks for the game. The app translates it, keeps its own copy and opens the game; no more copying files to `Android/data`.
+
 ### [1.0.0] — 2026-12-14
 
 First public release.
@@ -81,6 +101,16 @@ First public release.
 ---
 
 ## 🇪🇸 Español
+
+### [1.1.0] — 2026-12-15
+
+**Traductor**
+- Nuevo traductor para **Windows** y **Android**: elige el `.bin` del juego y genera el disco en PT-BR, sin PPF-O-Matic ni otros programas. Acepta `.cue` en PC y `.zip` en el móvil, comprueba el disco antes y el resultado después (SHA-1) y explica qué hacer cuando el archivo no sirve.
+- Ventana con el estilo del juego, en portugués, inglés o español según el idioma del sistema. Solo lleva el parche, nada del juego.
+
+**Remaster**
+- PC: basta con elegir el disco **original** en el launcher. La primera vez, el juego aplica la traducción solo y guarda el disco PT-BR en la carpeta `disc`.
+- Android: nueva pantalla inicial que pide el juego. La app lo traduce, guarda su propia copia y abre el juego; ya no hace falta copiar archivos a `Android/data`.
 
 ### [1.0.0] — 2026-12-14
 

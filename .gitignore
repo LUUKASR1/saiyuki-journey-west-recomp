@@ -12,6 +12,7 @@
 !/docs/
 !/tools/
 !/script_ptbr/
+!/tradutor/
 !/SaiyukiRecomp/
 
 /tools/__pycache__/
@@ -36,6 +37,8 @@
 
 /SaiyukiRecomp/android/out/
 /SaiyukiRecomp/android/*.keystore
+/tradutor/*/out/
+/tradutor/android/*.keystore
 /SaiyukiRecomp/src/saiyuki_hdfont.h
 /SaiyukiRecomp/hud_hd/*
 !/SaiyukiRecomp/hud_hd/scenery_alpha.txt
