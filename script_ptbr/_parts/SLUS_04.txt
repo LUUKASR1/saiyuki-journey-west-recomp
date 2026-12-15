@@ -1,0 +1,541 @@
+<BEF58> Colher Tinturas
+<BEF64> Expulsar Ladrões
+<BEF7C> Espantar Cães Bravos
+<BEF90> Vencer Represadores
+<BEFA8> Investigar Ruídos
+<BEFC4> Fontes Termais
+<BEFD0> Devolver Roupas
+<BEFE0> Proteger Cerejeiras
+<BEFF4> Acalmar Monge
+<BF000> Carta ao Filho
+<BF018> Recuperar Cristal
+<BF02C> Vencer Bando Aikanki
+<BF040> Medir Terreno
+<BF04C> Vencer Bando Aikanki
+<BF060> Pegar Falso Mercador
+<BF074> Construir Ponte
+<BF084> Escoltar Noiva
+<BF094> Negociações
+<BF0A4> Vencer Bando Aikanki
+<BF0B8> Vencer Bando Aikanki
+<BF0CC> Vencer Bando Aikanki
+<BF0E0> Ver Conto do Bêbado
+<BF0F8> Carta ao Prefeito
+<BF110> Colher Neve
+<BF11C> Enfrentar Falso Mestre
+<BF130> Vencer Falso Mestre
+<BF144> Seguir Marido
+<BF154> Achar Item Perdido
+<BF168> Levar Almoço
+<BF178> Colocar Pedra
+<BF184> Investigar Namorado
+<BF19C> Testar Pergaminho
+<BF1AC> Testar Pergaminho
+<BF1BC> Remédio
+<BF1C8> Mogno
+<BF1D4> Tinturas
+<BF1E0> Ladrões
+<BF1F0> Cães Bravos
+<BF1FC> Represadores
+<BF20C> Ruídos
+<BF21C> Termas
+<BF228> Roupas
+<BF238> Cerejeiras
+<BF248> Monge
+<BF254> Carta ao Filho
+<BF264> Bando Aikanki
+<BF274> Terreno
+<BF280> Bando Aikanki
+<BF290> Falso Mercador
+<BF2A0> Ponte
+<BF2B0> Noiva
+<BF2C0> Negociações
+<BF2D0> Bando Aikanki
+<BF2E0> Bando Aikanki
+<BF2F0> Bando Aikanki
+<BF300> Conto Bêbado
+<BF310> Carta Prefeito
+<BF320> Colher Neve
+<BF32C> Falso Mestre
+<BF33C> Falso Mestre
+<BF34C> Seguir Marido
+<BF35C> Item Perdido
+<BF368> Levar Almoço
+<BF378> Pôr Pedra
+<BF384> Namorado
+<BF390> Pergaminho
+<BF3A0> Pergaminho
+<BF3B0> Cajado dado pela Senhora Kannon
+<BF3D0> Cajado dado pela Senhora Kannon
+<BF3F0> Cajado dado pela Senhora Kannon
+<BF410> Cajado dado pela Senhora Kannon
+<BF430> Cajado dado pela Senhora Kannon
+<BF450> Cajado dado pela Senhora Kannon
+<BF470> Bastão que muda de tamanho e largura
+<BF498> Bastão que muda de tamanho e largura
+<BF4C0> Bastão que muda de tamanho e largura
+<BF4E8> Bastão que muda de tamanho e largura
+<BF510> Bastão que muda de tamanho e largura
+<BF538> O Nyoibo supremo
+<BF550> Ancinho de nove dentes
+<BF568> Ancinho de nove dentes
+<BF580> Ancinho de nove dentes
+<BF598> Ancinho de nove dentes
+<BF5B0> Ancinho de nove dentes
+<BF5C8> O IronRake supremo
+<BF5E0> Haste com meia-lua numa ponta
+<BF608> Haste com meia-lua numa ponta
+<BF630> Haste com meia-lua numa ponta
+<BF658> Haste com meia-lua numa ponta
+<BF680> Haste com meia-lua numa ponta
+<BF6A8> O MoonPole supremo
+<BF6C0> Espada curta de dois gumes
+<BF6DC> Espada curta de dois gumes
+<BF6F8> Espada curta de dois gumes
+<BF714> Espada curta de dois gumes
+<BF730> Espada curta de dois gumes
+<BF74C> A Golden Sword suprema
+<BF768> Arco longo lilás
+<BF780> Arco longo lilás
+<BF798> Arco longo lilás
+<BF7B0> Arco longo lilás
+<BF7C8> Arco longo lilás
+<BF7E0> O HeartSeeker supremo
+<BF7FC> Cajado que aumenta o poder da Vida
+<BF820> Cajado que aumenta o poder da Vida
+<BF844> Cajado que aumenta o poder da Vida
+<BF868> O WaterStick supremo
+<BF884> Cimitarra que dizem vencer tigres
+<BF8A8> Cimitarra que dizem vencer tigres
+<BF8CC> Cimitarra que dizem vencer tigres
+<BF8F0> A TigerBlade suprema
+<BF90C> Barra de ferro de mais de 45 kg
+<BF938> Barra de ferro de mais de 45 kg
+<BF964> Barra de ferro de mais de 45 kg
+<BF990> O Leveler supremo
+<BF9A8> Espada com Órion gravado na lâmina
+<BF9D0> Espada com Órion gravado na lâmina
+<BF9F8> Espada com Órion gravado na lâmina
+<BFA20> A StarBless suprema
+<BFA38> Arco curto com corda de metal
+<BFA58> Arco curto com corda de metal
+<BFA78> Arco curto com corda de metal
+<BFA98> O WingFlight supremo
+<BFAB4> Lança com lâmina de prata
+<BFAD8> Lança com lâmina de prata
+<BFAFC> Lança com lâmina de prata
+<BFB20> O MistStave supremo
+<BFB38> Pano comum
+<BFB48> Roupa comum
+<BFB58> Armadura de couro leve e flexível
+<BFB78> Anéis de aço, bem leves, mas fortes
+<BFBA4> Placas de aço sobrepostas
+<BFBD4> Roupa tecida com encantos de proteção
+<BFC00> Ferro forte e pesado. Limita movimentos
+<BFC30> Armadura de aço inquebrável.
+<BFC54> Armadura de escamas de dragão negro
+<BFC80> Um tesouro dos Dragões do Oeste
+<BFCA4> Só alguém cruel veste esta armadura
+<BFCD0> Só quem deixou o caminho veste esta armadura
+<BFD08> Casca de inseto
+<BFD18> Casca dura de inseto
+<BFD2C> Casca duríssima de inseto
+<BFD48> Veste sacerdotal de algodão
+<BFD6C> Manto com correntes tecidas
+<BFD90> Manto que repele a sujeira
+<BFDAC> Manto que dizem curar feridas
+<BFDD0> Manto que repele o mal e acalma o coração
+<BFE00> Manto de algodão brilhante
+<BFE18> Armadura que aumenta a força mágica
+<BFE44> Armadura que aumenta a força de luta
+<BFE70> Armadura que dizem curar feridas
+<BFE94> Armadura que dizem acalmar quem a usa
+<BFEBC> Armadura de um senhor da guerra. Sem dúvidas
+<BFEEC> Manto de eremita com poder de cura
+<BFF14> Manto de eremita que aumenta a força de luta
+<BFF44> Pano para usar na cabeça
+<BFF60> Elmo de couro
+<BFF7C> Elmo de ferro
+<BFF94> Chapéu tecido com encantos de proteção
+<BFFC4> Elmo de aço
+<BFFDC> Elmo de ferro inquebrável
+<C0000> Adorno de cabeça com asas de fênix
+<C0028> Elmo banhado em sangue
+<C0050> Elmo que evita ser enfeitiçado
+<C0088> Elmo que evita a paralisia
+<C00BC> Elmo que evita o silêncio
+<C00F4> Elmo usado por um guerreiro demônio.
+<C011C> Gorro sacerdotal
+<C012C> Gorro sacerdotal resistente
+<C0144> Gorro sacerdotal de fibra de lótus
+<C0168> Gorro sacerdotal que evita o silêncio
+<C01A4> Gorro de sumo sacerdote abençoado por Buda
+<C01D8> Gorro de sumo sacerdote da iluminação
+<C0200> Poção que restaura HP
+<C021C> Poção que restaura muito HP
+<C0248> Poção que cura e revigora por completo
+<C0274> Poção que restaura MP
+<C0290> Poção que restaura muito MP
+<C02BC> Poção que cura tudo, menos petrificação
+<C02EC> Poção que cura petrificação
+<C0308> Poção que aumenta a força de luta
+<C032C> Poção que aumenta a força mágica
+<C0350> Poção que aumenta a velocidade
+<C036C> Poção que aumenta a sorte
+<C0388> Fruto que restaura todo HP e cura todos os males
+<C03B8> Turbante que traz boa sorte
+<C03D8> Amuleto que protege de dano físico
+<C0408> Amuleto que protege de dano físico
+<C0438> Amuleto que protege de dano mágico
+<C0464> Amuleto que protege de dano mágico
+<C0490> Bracelete que aumenta a força
+<C04B4> Livro que dá inteligência e força mágica
+<C04E8> Anel que reduz o seu peso
+<C050C> Pedra que traz sorte a quem a carrega
+<C0538> Sapatos para andar mais rápido
+<C055C> Pano que permite flutuar
+<C0580> Amuleto que restaura HP a cada turno
+<C05A4> Amuleto que restaura muito HP por turno
+<C05D0> Amuleto que restaura MP a cada turno
+<C05F4> Amuleto que restaura muito MP por turno
+<C0620> Compressa que restaura HP em batalha
+<C064C> Contas que fortalecem você na água
+<C067C> Anel que aumenta a sua velocidade
+<C06A0> Sandálias para andar mais rápido
+<C06C8> Cinto que aumenta a sua força mágica
+<C06F4> Rosário que aumenta a força de luta
+<C0718> Rosário que aumenta a força mágica
+<C0740> Rosário que reduz o peso
+<C0760> Rosário que aumenta a sorte
+<C0780> Joia que evita a paralisia
+<C07A0> Amuleto que acelera o elemento Espírito
+<C07D0> Amuleto que acelera o elemento Fogo
+<C07FC> Amuleto que acelera o elemento Terra
+<C082C> Amuleto que acelera o elemento Ouro
+<C0858> Amuleto que acelera o elemento Água
+<C0888> Enfeite de cabelo tocado pelo amor de uma menina
+<C08B8> Um enfeite caro
+<C08D0> Um enfeite caro para mulheres
+<C08F0> Um enfeite caro
+<C0908> Um cajado comum
+<C091C> Ingrediente da arma suprema
+<C0948> Jarro pesado com água da Fonte da Graça
+<C0978> O elmo usado pelo Imperador herói
+<C099C> A armadura usada pelo Imperador herói
+<C09C0> A braçadeira usada pelo Imperador herói
+<C09E8> A joia com o espírito do Imperador
+<C0A14> Uma língua bem comprida
+<C0A28> Uma língua bem comprida
+<C0A3C> Presas que atravessam qualquer coisa
+<C0A68> Presas que atravessam qualquer coisa
+<C0A94> Uma espada de ferro
+<C0AA4> Uma espada de ferro
+<C0AB4> Uma espada de ferro
+<C0AC4> Uma espada de ferro
+<C0AD4> Lança, a arma principal dos guardas
+<C0AFC> Lança, a arma principal dos guardas
+<C0B24> Lança, a arma principal dos guardas
+<C0B4C> Lança, a arma principal dos guardas
+<C0B74> Arco longo comum de madeira
+<C0B94> Arco longo comum de madeira
+<C0BB4> Arco longo comum de madeira
+<C0BD4> Arco longo comum de madeira
+<C0BF4> Clava pesada de madeira e couro
+<C0C1C> Clava pesada de madeira e couro
+<C0C44> Cajado de metal bem pesado
+<C0C68> Cajado de metal bem pesado
+<C0C8C> Um braço de ferro
+<C0C98> Um braço de ferro
+<C0CA4> Pergaminho do encanto de Vida {e}C5Heal{e}C7
+<C0CD4> Pergaminho do encanto de Vida {e}C5Bramble{e}C7
+<C0D08> Pergaminho do encanto de Vida {e}C5Cure{e}C7
+<C0D38> Pergaminho do encanto de Vida {e}C5Group Heal{e}C7
+<C0D6C> Pergaminho do encanto de Vida {e}C5Rose Whip{e}C7
+<C0DA0> Pergaminho do encanto de Vida {e}C5Major Heal{e}C7
+<C0DD4> Pergaminho do encanto de Vida {e}C5Life{e}C7
+<C0E04> Pergaminho do encanto de Vida {e}C5Lightning{e}C7
+<C0E38> Pergaminho do encanto de Fogo {e}C5Firedart{e}C7
+<C0E6C> Pergaminho do encanto de Fogo {e}C5Strength{e}C7
+<C0EA0> Pergaminho do encanto de Fogo {e}C5Fireball{e}C7
+<C0ED4> Pergaminho do encanto de Fogo {e}C5BlazeDart{e}C7
+<C0F08> Pergaminho do encanto de Fogo {e}C5Multi strength{e}C7
+<C0F40> Pergaminho do encanto de Fogo {e}C5FireGuard{e}C7
+<C0F74> Pergaminho do encanto de Fogo {e}C5Blazeball{e}C7
+<C0FA8> Pergaminho do encanto de Fogo {e}C5Inferno{e}C7
+<C0FDC> Pergaminho do encanto de Terra {e}C5RockDrop{e}C7
+<C1010> Pergaminho do encanto de Terra {e}C5RockShield{e}C7
+<C1048> Pergaminho do encanto de Terra {e}C5RockGuard{e}C7
+<C107C> Pergaminho do encanto de Terra {e}C5Shakeshield{e}C7
+<C10B4> Pergaminho do encanto de Terra {e}C5Meteor{e}C7
+<C10E8> Pergaminho do encanto de Terra {e}C5Stoneblood{e}C7
+<C1120> Pergaminho do encanto de Terra {e}C5Comet{e}C7
+<C1150> Pergaminho do encanto de Terra {e}C5Stalagmite{e}C7
+<C1188> Pergaminho do encanto de Ouro {e}C5Needles{e}C7
+<C11BC> Pergaminho do encanto de Ouro {e}C5Ironskin{e}C7
+<C11F0> Pergaminho do encanto de Ouro {e}C5Spearthrust{e}C7
+<C1228> Pergaminho do encanto de Ouro {e}C5NeedleMist{e}C7
+<C125C> Pergaminho do encanto de Ouro {e}C5Steelskin{e}C7
+<C1290> Pergaminho do encanto de Ouro {e}C5Divine Spear{e}C7
+<C12C8> Pergaminho do encanto de Ouro {e}C5Swordmist{e}C7
+<C12FC> Pergaminho do encanto de Ouro {e}C5Divine Bolt{e}C7
+<C1334> Pergaminho do encanto de Água {e}C5Water Blade{e}C7
+<C136C> Pergaminho do encanto de Água {e}C5Water Heal{e}C7
+<C13A4> Pergaminho do encanto de Água {e}C5Poison{e}C7
+<C13D8> Pergaminho do encanto de Água {e}C5Silence{e}C7
+<C140C> Pergaminho do encanto de Água {e}C5Ice Blades{e}C7
+<C1444> Pergaminho do encanto de Água {e}C5Water Pure{e}C7
+<C147C> Pergaminho do encanto de Água {e}C5Winter Breath{e}C7
+<C14B4> Pergaminho do encanto de Água {e}C5Ultra Poison{e}C7
+<C14EC> Pergaminho do encanto {e}C5Clone{e}C7
+<C1518> Pergaminho do encanto {e}C5UltraLife{e}C7
+<C1548> Pergaminho do encanto {e}C5Chefs Paradise{e}C7
+<C157C> Bebida forte que faz o sangue ferver
+<C15AC> Armadura que protege, mas drena HP
+<C15D4> Armadura fortíssima, mas desajeitada
+<C15FC> Manto que protege, mas drena MP
+<C1628> Manto forte, mas muito azarado
+<C1648> Elmo forte, mas inibe poções de HP
+<C167C> Gorro forte, mas limita poções de MP
+<C16AC> Gorro forte, mas limita poções de cura
+<C16DC> Escrituras com a bênção da Vida
+<C170C> Escrituras com a bênção do Fogo
+<C173C> Escrituras com a bênção da Terra
+<C176C> Escrituras com a bênção do Ouro
+<C179C> Escrituras com a bênção da Água
+<C17CC> Joia com a alma do herói Dragão Amarelo
+<C1800> Joias com a alma da General Mulan
+<C1830> Joias com a alma do Cisne Branco
+<C1860> Joias com a alma do brilhante Senhor Kyo
+<C1898> Arco abençoado por Sagitário
+<C18D0> Espada abençoada por Leão
+<C1900> Lança abençoada por Áries
+<C1930> Arco abençoado por Gêmeos
+<C1960> Espada abençoada por Touro
+<C1994> Espada abençoada por Virgem
+<C19C8> Lança abençoada por Aquário
+<C19FC> Lança abençoada pela Estrela do Norte
+<C1A38> Onda de energia liberada no Werechange.
+<C1A68> O auge da culinária chinesa virado ataque
+<C1A9C> Encanto que restaura pouco HP
+<C1ABC> Cura paralisia, encanto e veneno
+<C1AE8> Espinheiros brotam e cortam o inimigo
+<C1B10> Encanto de grupo que restaura HP
+<C1B30> Encanto que restaura muito HP
+<C1B5C> Arbustos espinhosos cortam um inimigo
+<C1B84> Restaura todo HP e cura todos os efeitos
+<C1BB4> Raio invocado do céu
+<C1BD4> Bola de fogo explosiva, dano baixo
+<C1C04> Aumenta o ataque físico de um aliado
+<C1C30> Chamas que varrem um grupo, dano baixo
+<C1C5C> Bola de fogo explosiva, dano médio
+<C1C88> Anel de fogo que engole tudo ao redor
+<C1CB4> Aumenta o ataque físico do grupo
+<C1CE0> Chamas que varrem um grupo, dano alto
+<C1D0C> Chamas do inferno envolvem um inimigo
+<C1D30> Joga uma rocha num inimigo
+<C1D4C> Armadura de pedra envolve e protege
+<C1D6C> Lanças de pedra brotam do chão
+<C1D90> O poder da terra protege o grupo
+<C1DB8> Um meteoro atinge um inimigo
+<C1DDC> Transforma um inimigo em pedra
+<C1DF8> Um grande cometa atinge vários inimigos
+<C1E20> Lanças de pedra brotam do chão numa área
+<C1E50> Pele de metal dá proteção
+<C1E70> Agulhas de aço voam até o inimigo
+<C1E98> Lança mágica que perfura vários inimigos
+<C1EC8> Agulhas de aço disparadas numa área
+<C1EEC> A proteção física aumenta muito
+<C1F18> Lança mágica que perfura mais longe
+<C1F4C> Agulhas de aço numa grande área
+<C1F78> Lança mágica de alcance extremo
+<C1FA0> Pingentes de gelo ferem o inimigo
+<C1FC4> Purga o veneno do sangue e restaura HP
+<C1FF4> Envenena o sangue e consome HP aos poucos
+<C2024> Impede o inimigo de lançar encantos
+<C2054> Congela fundo, tira HP e paralisa
+<C2080> Restaura muito HP e aumenta o ataque
+<C20AC> Libera um inverno de gelo que congela tudo
+<C20D8> Morte em área, tira HP aos poucos
+<C2108> Em área, restaura HP e cura tudo
+<C213C> Nuvem que leva você aonde quiser
+<C216C> Cria clones e ataca vários inimigos
+<C2198> Esmaga vários inimigos agrupados
+<C21C4> Perfura vários inimigos à frente
+<C21EC> Na água, cura HP e move-se livremente
+<C2210> Flechada que enfeitiça
+<C2230> Encanto que rouba MP e silencia
+<C2254> Leque especial que solta um mar de chamas
+<C2280> Encanto que permite levitar
+<C22A0> Ataque combinado de Kin e Gin
+<C22CC> Corpo que anula quase toda magia
+<C22F4> Garras que cortam e prendem o inimigo
+<C2320> Tigela que suga inimigos e os petrifica
+<C2350> Dano alto de uma chama inextinguível
+<C2378> Clone que explode ao ser atacado
+<C23A8> Vento que detém o inimigo no lugar
+<C23D4> Um raio que atinge uma área
+<C23F4> Encanto que enfeitiça
+<C2408> Bracelete que brilha e reduz o ataque
+<C2438> Sino que invoca fogo, fumaça e areia
+<C2460> Clarão que cega e paralisa
+<C2488> Campo que silencia inimigos numa área
+<C24B0> Ataque poderoso capaz de vencer até anjos
+<C24E4> Mundo de sonho ilusório para incautos
+<C250C> Uma águia que mergulha e ataca
+<C2534> Corte tão rápido que não deixa sombra
+<C2564> Garras afiadas que rasgam o inimigo
+<C2588> Um meteoro que atinge o inimigo
+<C25B0> Um uivo feroz que aterroriza o inimigo
+<C25E0> Uma chuva de fogo
+<C25F0> Ataque explosivo movido pela raiva
+<C2614> Ataque de clones na Forma Were
+<C2634> Mordida que fura a armadura inimiga
+<C2660> Onda de areia que engole o inimigo
+<C2688> Salto que esmaga tudo embaixo
+<C26B4> Investida louca direto no inimigo
+<C26DC> Mordida que fura a armadura inimiga
+<C2708> Ataque que faz a terra tremer
+<C2734> Jato de água sob pressão que derruba inimigos
+<C276C> Névoa gelada que destrói o inimigo
+<C2790> Lâminas de trevas que cortam as linhas inimigas
+<C27C4> Campo que silencia inimigos numa área
+<C27EC> Um abismo que puxa o inimigo
+<C2814> Chama o rio do Céu para afogar o inimigo
+<C2840> Presas que estripam o inimigo
+<C2864> Golpe de cauda que esmaga tudo no caminho
+<C2890> Distorção no espaço que rasga o que toca
+<C28BC> Lascas de metal que cortam o inimigo
+<C28E4> Ataque aéreo que retalha com garras
+<C290C> Raio que eletrocuta todos numa área
+<C2938> Espinheiros que crescem e cortam o inimigo
+<C2964> Bater de asas que cria redemoinhos
+<C2990> Dança que enfeitiça o inimigo
+<C29B0> Nova vida jorra na área e restaura HP
+<C29E0> Espinheiros rápidos prendem o inimigo
+<C2A0C> Visão de um belo jardim enfeitiça o inimigo
+<C2A3C> Nuvem de folhas que cortam e retalham
+<C2A64> Cipó que agarra e imobiliza um inimigo
+<C2A94> Chuva de folhas afiadas
+<C2AB4> Agulha envenenada que fura o inimigo
+<C2AE0> Tesoura de aço que corta o inimigo
+<C2B08> Ataque tóxico que envenena
+<C2B24> Chifre que empala tudo no caminho
+<C2B48> Investida louca de chifre à frente
+<C2B74> Onda de fogo que derrete tudo no caminho
+<C2BA0> Míssil guiado contra inimigos distantes
+<C2BD0> Arremesso que acerta todos à frente
+<C2C00> Chuva de fragmentos de metal
+<C2C1C> Flecha de fogo explosiva
+<C2C34> Raio de luz reto que fere tudo no caminho
+<C2C68> Presas afiadas que rasgam
+<C2C84> Cauda grossa que chicoteia ao redor
+<C2CA8> Sopro de gelo que congela tudo
+<C2CCC> As chamas eternas da sorte
+<C2CEC> Lâminas de luz saem para os quatro lados
+<C2D14> Lâmina com o poder da sombra
+<C2D38> Ataque que crava veneno nos ossos
+<C2D64> Teias de aranha que enredam e prendem
+<C2D90> Rede que captura e prende o inimigo
+<C2DBC> Bicada que atravessa armaduras
+<C2DE8> Chamas que queimam o inimigo
+<C2E04> Ave de fogo que arrasa o inimigo
+<C2E2C> Garras de metal que retalham o inimigo
+<C2E58> Golpe de espada veloz como um raio
+<C2E7C> Horda de ratos invocada para tomar tudo
+<C2EA8> Corte feito com o MoonPole
+<C2ECC> Corte feito com um pique
+<C2EF0> Ataque que também silencia o inimigo
+<C2F18> Ataque em área com o som de um sino
+<C2F44> Retalho com uma faca de adamantina
+<C2F70> Golpe com o MoonPole
+<C2F88> Encanto com a sedução do Nirvana
+<C2FB0> O mau-olhado que queima quem o vê
+<C2FD8> Fúria primal vira fogo ardente
+<C3008> Espada que enfeitiça quem corta
+<C302C> Lança que deixa um chicote de fogo no rastro
+<C305C> Arco que dispara uma flecha de poder
+<C3080> Espada de joias que solta pulsos de luz
+<C30B0> Alabarda poderosa de três lâminas
+<C30D4> Mangual que destrói tudo ao alcance
+<C30FC> Ataque feito com o Mercy Staff
+<C3120> Ataque feito com o Mercy Staff
+<C3144> Ataque feito com o Mercy Staff
+<C3168> Ataque feito com o Mercy Staff
+<C318C> Ataque feito com o Mercy Staff
+<C31B0> Ataque feito com o Mercy Staff
+<C31D4> Ataque feito com o Nyoibo
+<C31F0> Ataque feito com o Nyoibo
+<C320C> Ataque feito com o Nyoibo
+<C3228> Ataque feito com o Nyoibo
+<C3244> Ataque feito com o Nyoibo
+<C3260> Ataque feito com o Nyoibo
+<C327C> Ataque feito com o IronRake
+<C3298> Ataque feito com o IronRake
+<C32B4> Ataque feito com o IronRake
+<C32D0> Ataque feito com o IronRake
+<C32EC> Ataque feito com o IronRake
+<C3308> Ataque feito com o IronRake
+<C3324> Ataque perfurante com o Moonpole
+<C3348> Ataque perfurante com o Moonpole
+<C336C> Ataque perfurante com o Moonpole
+<C3390> Ataque perfurante com o Moonpole
+<C33B4> Ataque perfurante com o Moonpole
+<C33D8> Ataque perfurante com o Moonpole
+<C33FC> Estocada com a Golden Sword.
+<C3424> Estocada com a Golden Sword.
+<C344C> Estocada com a Golden Sword.
+<C3474> Estocada com a Golden Sword.
+<C349C> Estocada com a Golden Sword.
+<C34C4> Estocada com a Golden Sword.
+<C34EC> Ataque à distância com o HeartSeeker.
+<C3514> Ataque à distância com o HeartSeeker.
+<C353C> Ataque à distância com o HeartSeeker.
+<C3564> Ataque à distância com o HeartSeeker.
+<C358C> Ataque à distância com o HeartSeeker.
+<C35B4> Ataque à distância com o HeartSeeker.
+<C35DC> Ataque feito com o Waterstick.
+<C35FC> Ataque feito com o Waterstick.
+<C361C> Ataque feito com o Waterstick.
+<C363C> Corte feito com a Tigerblade.
+<C3664> Corte feito com a Tigerblade.
+<C368C> Corte feito com a Tigerblade.
+<C36B4> Ataque feito com o Leveler.
+<C36D0> Ataque feito com o Leveler.
+<C36EC> Ataque feito com o Leveler.
+<C3708> Corte feito com a Starbless.
+<C372C> Corte feito com a Starbless.
+<C3750> Corte feito com a Starbless.
+<C3774> Ataque à distância com o Miststave.
+<C3798> Ataque à distância com o Miststave.
+<C37BC> Ataque à distância com o Miststave.
+<C37E0> Ataque perfurante com o WingFlight.
+<C3808> Ataque perfurante com o WingFlight.
+<C3830> Ataque perfurante com o WingFlight.
+<C3858> Disparo de canhão
+<C3874> Restaura todo HP e cura todos os efeitos
+<C389C> Poção que restaura HP
+<C38B8> Poção que restaura muito HP
+<C38D8> Poção que restaura todo HP e cura tudo
+<C3908> Poção que restaura MP
+<C3924> Poção que restaura muito MP
+<C3944> Poção que cura tudo, menos petrificação
+<C3974> Poção que cura petrificação
+<C3990> Ataque que rasga com presas
+<C39AC> Corte com uma espada
+<C39CC> Estocada com uma lança
+<C39EC> Estocada com uma lança
+<C3A0C> Ataque com arco e flecha
+<C3A2C> Ataque com arco e flecha
+<C3A4C> Ataque com arco e flecha
+<C3A6C> Pancada com cajado ou clava
+<C3A90> Lambida com a língua
+<C3AAC> Soco com um braço de aço
+<C3AC8> Mordida que despedaça o alvo
+<C3AF4> Ataque em área com raios de dragão
+<C3B18> Chamas que engolem tudo à frente
+<C3B40> Um uivo que põe todos de joelhos
+<C3B64> Lâmina invisível que rasga o inimigo
+<C3B90> Olhar maligno que petrifica as pessoas
+<C3BC0> Mordida que rouba a resistência
+<C3BE8> Lâmina de gelo envenenada que fura o inimigo
+<C3C14> Sopro gelado que congela a alma

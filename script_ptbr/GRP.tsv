@@ -1,0 +1,224 @@
+# Textos em imagem (GRP). Colunas: chave, inglês, português. "a | b" = alternativas: usa a primeira que couber.
+# WPNAME.GRP: faixa do começo da batalha (Battle! / Objective / objetivo). WP.N = linha única N (ordem do SLUS).
+WP.big	Battle!	Batalha!
+WP.head	Objective	Objetivo
+WP.0	Remove charm from rock	Tire o selo da rocha
+WP.1	Defeat all enemies	Derrote os inimigos
+WP.2	Defeat the Dragon	Derrote o Dragão
+WP.3	Help Gojo Escape	Ajude Gojo a fugir
+WP.4	Defeat Old Man Nyoi	Derrote o Velho Nyoi
+WP.5	Defeat Rhinon	Derrote Rhinon
+WP.6	Defeat Madame P. Ivy	Derrote Madame P. Ivy
+WP.7	Defeat Mahoraga	Derrote Mahoraga
+WP.8	Remove all pools of blood	Limpe as poças de sangue
+WP.9	Defeat Yaksa	Derrote Yaksa
+WP.10	Defeat King Kobi	Derrote o Rei Kobi
+WP.11	Defeat Master Tigra	Derrote o Mestre Tigra
+WP.12	Defeat Vala and Apsara	Derrote Vala e Apsara
+WP.13	Defeat Prince Reikan	Derrote o Príncipe Reikan
+WP.14	Defeat Lady Tessen	Derrote a Senhora Tessen
+WP.15	Defeat Kinkaku	Derrote Kinkaku
+WP.16	Defeat Ginkaku	Derrote Ginkaku
+WP.17	Defeat Windy	Derrote Windy
+WP.18	Defeat Chin Genshi	Derrote Chin Genshi
+WP.19	Defeat Master Ko	Derrote o Mestre Ko
+WP.20	Defeat Nagini	Derrote Nagini
+WP.21	Defeat Master Baa	Derrote o Mestre Baa
+WP.22	Defeat Kid Pyric	Derrote Kid Pyric
+WP.23	Defeat Mad Turtle	Derrote Mad Turtle
+WP.24	Defeat Scorpia	Derrote Scorpia
+WP.25	Defeat Lord Taurus	Derrote o Senhor Taurus
+WP.26	Defeat Deva	Derrote Deva
+WP.27	Defeat Vala	Derrote Vala
+WP.28	Defeat Apsara	Derrote Apsara
+WP.29	Defeat Garda	Derrote Garda
+WP.30	Defeat Asura	Derrote Asura
+WP.31	Defeat the bandits	Derrote os bandidos
+WP.32	Defeat Madame Bones	Derrote Madame Bones
+# WPNAME.GRP entrada 133: tela de resultado da batalha (botões e "Level Up!").
+RES.big	Victory	Vitória
+RES.Exp	Exp	Exp
+RES.Turns	Turns	Turnos
+RES.Bonus	Bonus	Bônus
+RES.Total	Total	Total
+RES.WereExp	Were Exp	Exp Were
+RES.WereLevel	Were Level	Nível Were | Nív. Were
+RES.Results	Results	Placar
+RES.GroupSize	Group Size	Tam. Grupo | Grupo
+RES.Retired	Retired	Caídos
+RES.Booty	Booty	Espólio
+RES.LevelUp	Level Up!	Nível +1!
+# PACK.GRP entrada 2: menu do título.
+TITLE.NewGame	New Game	Novo Jogo
+TITLE.Continue	Continue	Continuar
+TITLE.Options	Options	Opções
+TITLE.Diary	Diary	Diário
+TITLE.Bonus	Bonus	Bônus
+TITLE.Press	PRESS START BUTTON	APERTE START
+# PACK.GRP entradas 23-27: títulos de capítulo (linha 1 e subtítulo 's').
+CH.23	Prologue	Prólogo
+CH.23s	The Journey Begins	A Jornada Começa
+CH.24	Chapter 1	Capítulo 1
+CH.24s	Journey's Companions	Companheiros de Jornada | Os Companheiros
+CH.25	Chapter 2	Capítulo 2
+CH.25s	Western Overlord	Senhor do Oeste
+CH.26	Chapter 3	Capítulo 3
+CH.26s	The Promised Land	A Terra Prometida
+CH.27	Chapter 4	Capítulo 4
+CH.27s	Asura	Asura
+# PACK.GRP 30/32/34/36: rótulos do mapa-múndi. Chave WM.<folha>.<coluna>.<linha> (células 64x24 a partir de y=48).
+WM.30.2.0	Imperial City	Cidade Imperial
+WM.30.3.0	Monkey Rock	Rocha do Macaco
+WM.30.0.1	Mt. Darkwind	Monte Vento Negro | Mt. Vento Negro
+WM.30.1.1	Ko Lodge	Refúgio Ko
+WM.30.2.1	Hawk Isle	Ilha do Falcão
+WM.30.3.1	Chin Lodge	Refúgio Chin
+WM.30.0.2	Grace Spring	Fonte da Graça
+WM.30.1.2	Mire River	Rio do Lodo
+WM.30.2.2	Cherry Plains	Campo das Cerejeiras | Cerejeiras
+WM.30.3.2	Moon Hill	Colina da Lua
+WM.32.0.1	Firetop	Pico de Fogo
+WM.32.1.1	Infidel City	Cidade Infiel
+WM.32.2.1	Mist Mt.	Monte da Névoa | Mt. da Névoa
+WM.32.0.2	Helmet Peak	Pico do Elmo
+WM.32.1.2	Mt. Cloud	Monte das Nuvens | Mt. das Nuvens
+WM.32.3.2	Plateau Mt.	Monte do Planalto | Mt. do Planalto
+WM.32.0.3	Windy Peak	Pico do Vento
+WM.32.1.3	Inns Town	Cidade das Estalagens | Cid. das Estalagens
+WM.32.2.3	Infinity Mt.	Monte do Infinito | Mt. do Infinito
+WM.32.0.4	Dragon Cliff	Penhasco do Dragão | Pen. do Dragão
+WM.32.3.4	Deadman Gorge	Desfiladeiro do Morto | Desf. do Morto
+WM.32.0.5	Pine City	Cidade dos Pinheiros | Cid. dos Pinheiros
+WM.32.1.5	Storm Mt.	Monte Tempestade | Mt. Tempestade
+WM.32.2.5	Frontier City	Cidade da Fronteira | Cid. da Fronteira
+WM.32.3.5	Garden Lake	Lago Jardim
+WM.32.0.6	Wusun River	Rio Wusun
+WM.32.1.6	Magnet Mt.	Montanha Ímã | Monte Ímã
+WM.34.2.0	Frontier City	Cidade da Fronteira | Cid. da Fronteira
+WM.34.3.0	Star Cave	Caverna Estelar
+WM.34.0.1	Stone Mt.	Montanha de Pedra | Monte de Pedra
+WM.34.1.1	Midnight Tor	Penhasco da Meia-Noite | Pen. da Meia-Noite
+WM.34.2.1	Ice Peak	Pico de Gelo
+WM.34.3.1	Cart Plains	Planícies da Carroça | Pl. da Carroça
+WM.34.0.2	Port Town	Cidade Portuária | Cid. Portuária
+WM.34.1.2	Puppets Peak	Pico Fantoche
+WM.34.2.2	Wing Mt.	Montanha da Asa | Monte da Asa
+WM.34.0.3	Thunder Temple	Templo do Trovão
+WM.34.1.3	Maya Ridge	Serra Maya
+WM.34.2.3	Shepherds Hill	Colina do Pastor
+WM.34.3.3	Ceylon	Ceilão
+WM.36.2.0	Heavens Door	Porta do Céu
+WM.36.3.0	Martyrs Stairs	Escada do Mártir
+WM.36.1.1	Purity Hall	Salão da Pureza
+WM.36.2.1	Truths Temple	Templo da Verdade
+WM.36.3.1	Nirvana Room	Sala do Nirvana
+WM.List	List	Lista
+# STARTUP.GRP: título da escolha de personagem.
+SEL	Select Character	Escolha o Personagem | Selecione o Personagem
+# SPRITE.GRP: HUD da batalha (siglas no mesmo padrão do EXE: OFF=ATQ, War=Luta, Speed=Veloc., Luck=Sorte).
+SP.WAR	WAR	LUTA
+SP.MGC	MGC	MAG
+SP.SPD	SPD	VEL
+SP.LUCK	LUCK	SOR
+SP.OFF	OFF	ATQ
+SP.MO	MO	ATM
+SP.MD	MD	DFM
+SP.MOVE	MOVE	MOV
+SP.WPN	WPN	ARM
+SP.RNG	RNG	ALC
+SP.AREA	AREA	ÁREA
+SP.EFF	EFF	EFT
+SP.SPC	SPC	ESP
+SP.HEAL	HEAL	CUR
+SP.ACC	ACC	PRE
+SP.PRICE	PRICE	PREÇO
+SP.MISS	MISS	ERRO
+SP.LevelUp	Level Up!	Nível +1!
+SP.LevelUpBig	Level Up!	Nível+1!
+SP.Medal	Medal	Medalha
+SP.WereLevel	Were Level	Nível Were
+SP.WereExp	Were Exp	Exp Were
+# CARD.GRP: minijogo de cartas (GAME OVER e o kanji ficam).
+CD.Medal	Medal	Medalha
+CD.Dealer	Dealer	Banca
+CD.Points	Points	Pontos
+CD.Dealer2	Dealer	Banca
+CD.You	You	Você
+CD.Deal	Deal!	Vai!
+CD.Win	Win!	Ganhou!
+CD.Lose	Lose	Perdeu
+# STNAME.GRP: nome do lugar (ST.N) e subtítulo (ST.Ns), entradas 1..61.
+ST.1	Monkey Rock	Rocha do Macaco
+ST.2	Mt. Darkwind	Monte Vento Negro | Mt. Vento Negro
+ST.3	Hawk Isle	Ilha do Falcão
+ST.4	Grace Spring	Fonte da Graça
+ST.5	Mire River	Rio do Lodo
+ST.6	Cherry Plains	Campo das Cerejeiras | Pl. das Cerejeiras | Cerejeiras
+ST.7	Lucky Temple	Templo da Sorte
+ST.7s	Main Hall	Salão Principal
+ST.8	Firetop	Pico de Fogo
+ST.9	Infidel City	Cidade Infiel
+ST.9s	Executioner's Block	Cadafalso
+ST.10	Tiger Cave	Caverna do Tigre
+ST.11	Helmet Peak	Pico do Elmo
+ST.12	Mt. Cloud	Monte das Nuvens | Mt. das Nuvens
+ST.13	Plateau Mt.	Montanha do Planalto | Monte do Planalto | Mt. do Planalto
+ST.14	Lotus Cave	Caverna do Lótus
+ST.15	Windy Peak	Pico do Vento
+ST.16	Infinity Mountain	Monte do Infinito | Mt. do Infinito
+ST.17	Cherchen	Cherchen
+ST.18	Dragon Cliff	Penhasco do Dragão | Pen. do Dragão
+ST.19	Pteron Castle	Castelo Pteron
+ST.19s	Audience Hall	Sala do Trono
+ST.20	Deadman Gorge	Desfiladeiro do Morto | Desf. do Morto
+ST.21	Storm Mountain	Monte Tempestade | Mt. Tempestade
+ST.22	Star Cave	Caverna Estelar
+ST.23	Stone Mountain	Montanha de Pedra | Monte de Pedra
+ST.24	Ice Peak	Pico de Gelo
+ST.25	Wing Mountain	Montanha da Asa
+ST.26	Puppets Peak	Pico Fantoche
+ST.27	Kannaoj	Kannaoj
+ST.28	Heavens Door	Porta do Céu
+ST.29	Martyrs Stairs	Escada do Mártir
+ST.30	Purity Hall	Salão da Pureza
+ST.31	Truths Temple	Templo da Verdade
+ST.32	Pits	Abismo
+ST.33	Garden Lake	Lago Jardim
+ST.34	Wusun River	Rio Wusun
+ST.35	Magnet Mountain	Montanha Ímã | Monte Ímã
+ST.36	Tubut	Tubut
+ST.37	Maya Ridge	Serra Maya
+ST.38	Shepherds Hill	Colina do Pastor
+ST.39	Ceylon	Ceilão
+ST.40	Gold Temple	Templo Dourado
+ST.40s	Main Hall	Salão Principal
+ST.41	Gold Temple	Templo Dourado
+ST.41s	Garden	Jardim
+ST.42	Ko Lodge	Refúgio Ko
+ST.43	Chin Lodge	Refúgio Chin
+ST.44	Yuimen	Yuimen
+ST.45	Turfan	Turfan
+ST.46	Infidel City	Cidade Infiel
+ST.46s	Castle Town	Cidade do Castelo
+ST.47	Mist Mountain	Montanha da Névoa | Monte da Névoa
+ST.48	Biku	Biku
+ST.48s	Castle Town	Cidade do Castelo
+ST.49	Biku Castle	Castelo de Biku
+ST.49s	Audience Hall	Sala do Trono
+ST.50	Kucha	Kucha
+ST.51	Inns Town	Cidade das Estalagens | Vila das Estalagens | Cid. Estalagens
+ST.51s	Inn	Estalagem
+ST.52	Tokhara	Tokhara
+ST.53	Pteron	Pteron
+ST.53s	Inn	Estalagem
+ST.54	Pine City	Cidade dos Pinheiros | Cid. dos Pinheiros
+ST.55	Frontier City	Cidade da Fronteira | Cid. da Fronteira
+ST.56	Midnight Tor	Penhasco da Meia-Noite | Pen. da Meia-Noite | Pen. Meia-Noite
+ST.57	Cart Plains	Planícies da Carroça | Pl. da Carroça
+ST.58	Port Town	Cidade Portuária
+ST.59	Port Town	Cidade Portuária
+ST.59s	Inn	Estalagem
+ST.60	Thunder Temple	Templo do Trovão
+ST.60s	Gate Town	Vila do Portão
+ST.61	Thunder Temple	Templo do Trovão
+ST.61s	Main Hall	Salão Principal

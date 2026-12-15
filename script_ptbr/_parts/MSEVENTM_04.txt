@@ -1,0 +1,368 @@
+<049.003> He, he, he.{n}Com você por perto, eu nunca chegaria a lugar nenhum.
+<049.004> Esta será minha chance de glória, meu sucesso! Você foi morto por um inimigo.
+<049.005> Socorro! Não tem ninguém aí?
+<049.006> Eu não quero...morrer...
+<049.007> Depois de tudo o que passei...não quero...morrer...assim...
+<049.008> ...assim não...
+<049.009> ...quero viver...
+<049.010> Vou atender ao seu desejo.
+<049.011> Quem...quem é você?
+<049.012> Meu nome é Asura.
+<049.013> Você, que está morrendo, jura lealdade eterna a mim? Darei a vida a você, como Demônio.
+<049.014> Eu juro! Mesmo que vire Demônio, quero viver. Juro lealdade eterna.
+<049.015> Nunca se esqueça disso.
+#### SLOT 050  livre=7071 bytes
+<050.000> Oh!
+<050.001> Tem algo naquele cesto.
+<050.002> Sanzo, aquele era você.
+<050.003> Boiando rio abaixo? Depois de matar a mãe dele? Por quê?
+<050.004> Sanzo, ela não conseguiu te matar. No mínimo, queria que você vivesse.
+<050.005> Minha mãe...tentou me salvar...
+<050.006> Tem outra coisa me incomodando. Isto é o céu, certo?
+<050.007> Isso foi há 16 anos. Quer dizer que o Sanzo é...
+<050.008> O quê?!
+#### SLOT 051  livre=5585 bytes
+<051.000> Espere um minuto! Está dizendo que o Sanzo é do céu? E esse Demônio o salvou?
+<051.001> Sim, é o que ela está dizendo.
+<051.002> Sanzo.
+<051.003> Ei, diga alguma coisa!{n}Controle-se!
+<051.004> Não sou humano? Meu lar foi destruído? Como pode ser?
+<051.005> É mentira! Não acredito!
+<051.006> Sanzo, o que houve? Calma!
+<051.007> Não acredito! É tudo mentira! Vou voltar para o templo. Todos estão...
+<051.008> Todos estão me esperando.{n}Não estou sozinho!
+<051.009> Quer se controlar?!!
+<051.010> Goku...
+<051.011> Que importa de onde você vem? Você continua sendo você!
+<051.012> Como assim, sozinho!{n}Nós estamos aqui! Não somos seus amigos?
+<051.013> Goku, não precisa gritar!
+<051.014> Desculpe, Goku. Fiquei abalado.
+<051.015> Senti como se tudo o que eu conhecia tivesse sido tirado de mim.
+<051.016> O quê? Do que está falando?
+<051.017> Não tem jeito. Tudo o que ele pensava de si mesmo era mentira.
+<051.018> Kannon! O que está havendo? Explique!
+<051.019> Sinto muito. Na verdade, eu devia estar aqui para guiá-los.
+<051.020> Mas fui capturada e não tive tempo de explicar nada a vocês.
+<051.021> Sanzo, sinto muito. Queria contar a você em outras circunstâncias.
+<051.022> ...aa....
+<051.023> Não pare...me apunhale. Faça o que quiser. Infelizmente, você não pode me matar.
+<051.024> O que eu faço? Estou tão confuso.
+<051.025> Kannon, você não devia ter contado a eles.
+<051.026> Você não acredita que o Asura esteja certo.{n}Ajude o Sanzo.
+<051.027> Não posso. Não vou me tornar inimiga dele.
+<051.028> É tudo culpa minha. Devia tê-lo detido quando tive a chance.
+<051.029> Sanzo, o Asura está protegido por uma barreira. Por quatro pedras da barreira.
+<051.030> Por que está me contando isso?
+<051.031> Kannon, eu imploro. Destrua-me. Não quero ver mais nada.
+<051.032> Só o Senhor Buda pode fazer isso. E o Senhor Buda nunca fará.
+<051.033> Nunca pensei que a vida pudesse ser tão dolorosa.
+<051.034> Durma, Deva, e esqueça.
+<051.035> Até sinto um pouco de pena dela.
+<051.036> Ela contou ao Sanzo sobre as barreiras. O fardo dela deve estar mais leve.
+<051.037> Quatro pedras da barreira. Se não as destruirmos, não venceremos o Asura.
+<051.038> Kannon, o que exatamente o Asura pretende?
+<051.039> A Deva me mostrou. Ele quer recriar o mundo.
+<051.040> Recriar o mundo?
+#### SLOT 052  livre=5068 bytes
+<052.000> Certo. Chegamos.
+<052.001> O quê? De onde veio essa gente?
+<052.002> O céu......não é?
+<052.003> Foram restaurados pelo poder do Senhor Buda.
+<052.004> Está tão diferente de antes.{n}É tão bom estar aqui!
+<052.005> E o cheiro também é ótimo.
+<052.006> Sanzo, estes são seus pais.
+<052.007> O quê?
+<052.008> Pai... Mãe...
+<052.009> O mundo foi salvo graças a todos vocês.
+<052.010> Peço que se juntem a mim e continuem o trabalho que começaram.
+<052.011> Não posso. Nunca esqueceria o que já tenho, o Ancião Homei e meus amigos.
+<052.012> Estou fora! Não vou ficar preso neste lugar.
+<052.013> Quero ir para casa, de volta ao Palácio do Dragão.
+<052.014> O resto de vocês pensa o mesmo?
+<052.015> Então não tem jeito.
+<052.016> Ainda assim, aproximem-se. O Senhor Buda e os outros querem agradecer a vocês.
+<052.017> Senhora Kannon! O que vai acontecer com a Senhora Nagini? Ficará presa para sempre?
+<052.018> Não, todos vão dormir por um tempo.
+<052.019> Quando se livrarem das dúvidas, despertarão como verdadeiros Guardiões.
+<052.020> Ah, que alívio.
+<052.021> Vamos.
+#### SLOT 053  livre=5805 bytes
+<053.000> Este é o Templo Dourado. Cheguei em casa!
+<053.001> Então foi aqui que você cresceu?
+<053.002> Sim! Mas venham, preciso avisar que voltei!
+<053.003> Ancião Homei! É o Sanzo. Voltei!
+<053.004> Sanzo! É você mesmo! Você voltou para nós!
+<053.005> Sim, voltei da Índia.
+<053.006> Que bom que está a salvo!
+<053.007> Ancião. Foi a Senhora Kannon quem nos trouxe de volta da Índia.
+<053.008> Homei, você o criou bem. Aceite isto como agradecimento.
+<053.009> O quê? Muito obrigado! Ora, este é o Livro Sagrado do Darma!
+<053.010> Sim. O Senhor Buda ficou muito satisfeito com o serviço do Sanzo. É um presente dele.
+<053.011> O serviço do Sanzo?
+<053.012> No caminho para a Índia, impedimos muitos monstros de fazer mal.
+<053.013> Sanzo? Você não vai...
+<053.014> Goku, isso é passado.
+<053.015> Ancião, estes são meus amigos. Foram à Índia comigo.
+<053.016> Sem eles, eu nunca teria conseguido! Podem ficar conosco por um tempo?
+<053.017> É mesmo? Bom, claro, podem ficar o quanto quiserem.
+<053.018> Agora vou voltar, mas estarei olhando por vocês.{n}Adeus.
+<053.019> Muito obrigado, Senhora Kannon!
+<053.020> Ei, Kannon. Qualquer dia desses volto para brincar.
+<053.021> Goku!
+<053.022> Para o Goku, isso já é um progresso.
+<053.023> Por favor, entrem. É um templo pequeno, mas faremos o possível para recebê-los bem.
+<053.024> Ótimo! Já estou com água na boca!
+#### SLOT 054  livre=1355 bytes
+<054.000> Sanzo... Preciso partir agora.
+<054.001> O quê?{n}Mas acabamos de chegar!
+<054.002> O quê?!{n}Você não é nada sociável!
+<054.003> Não quero me acostumar demais a este lugar. Posso gostar demais.
+<054.004> Mestre Gojo, pode ficar o quanto quiser.
+<054.005> Não diga isso. Só torna mais difícil partir.
+<054.006> Sou do tipo andarilho. Então, por favor, sorria e me deixe ir.
+<054.007> Gojo, não pode me pedir para simplesmente deixar você ir.
+<054.008> Não é como se nunca mais fôssemos nos ver. Prometo que venho visitar.
+<054.009> Promete, né? Se eu viajar de novo, preciso saber onde você está.
+<054.010> Se eu não tivesse te conhecido, ainda teria todo aquele ódio apodrecendo em mim.
+<054.011> Sou muito grato.{n}Adeus...até nos vermos de novo.
+<054.012> E você também. Um dia vamos todos nos reencontrar e viajar de novo.
+<054.013> Um dia.
+<054.014> Gojo, você vai embora? Então vamos com você.
+<054.015> Por que não ficam e se divertem?
+<054.016> Que maldade!{n}Se você for, quem vai nos levar para casa?
+<054.017> Mestre Gojo, elas gostam de você. Leve-as para casa.
+<054.018> Certo! Também sou grato a elas. Afinal, fizeram parte disso.
+<054.019> Adeus! Sejam felizes!
+<054.020> Você também. Venho visitar de novo qualquer dia.
+<054.021> Também viremos visitar quando eu for uma linda mulher! Fique de olho em mim!
+<054.022> Sanzo. Um dia, eu também voltarei...um dia.
+<054.023> Certo, vamos. Gojo, quero que conheça meus pais.
+<054.024> O quê? Ei, não puxe a minha manga.
+<054.025> Ha ha ha.
+<054.026> Parecem uma família feliz. E, apesar das queixas, o Gojo também parece se divertir.
+<054.027> Ei, acorde! O Gojo está indo para casa!
+<054.028> Me deixe em paz! E daí? Quem liga se ele vai para casa?
+<054.029> Eu queria viajar com ele.
+<054.030> Como assim!?! Você tem um filho, pelo amor dos céus! Onde está com a cabeça?
+<054.031> O quê!?!{n}Ei, quando eu era solteira, eu era um arraso!
+<054.032> Se você não tivesse começado a chorar, eu nunca teria casado com você!
+<054.033> Se eu quiser falar com um homem bonito de vez em quando, e daí!
+<054.034> Parem de brigar! E não deviam dizer essas coisas na frente do filho!
+<054.035> O quê?{n}Querido, estava ouvindo?
+<054.036> Ei, Pai! Me tire logo daqui!
+<054.037> Ah, acho que tudo bem.{n}Aqueles Demônios todos já se foram, mesmo.
+<054.038> Mestre Sanzo, desculpe por causar tantos problemas.
+<054.039> Tudo bem. Agora que você sabe a verdade.
+<054.040> Certo, agora podemos ser uma grande família feliz!
+<054.041> Goku, você também devia se casar! Isto é, se achar alguém que case com você!
+<054.042> Não seja tolo. Acha que eu quero acabar igual a você?!
+<054.043> Também vamos para casa. Meus subordinados já devem estar preocupados.
+<054.044> Apareça para visitar de vez em quando.
+<054.045> Claro que vamos. Até trago alguma coisa para você!
+#### SLOT 055  livre=5457 bytes
+<055.000> Hakkai, sobre o que queria conversar?
+<055.001> Hum......{n}Tudo bem se eu ficar aqui com você?
+<055.002> O quê? Claro! Não precisava me arrastar até aqui para perguntar isso.
+<055.003> Bom, eu não sabia o que fazer se você dissesse \Dnão\D.
+<055.004> Você sabia que isso não ia acontecer. Todos aqui sabem que você é um cara ótimo.
+<055.005> Eles me deixam ficar desde que me encontraram. Com certeza vão deixar você também.
+<055.006> Mestre Hakkai, então você vai ficar aqui.
+<055.007> Eu também queria, mas minhas irmãzinhas estão esperando.
+<055.008> É verdade. Tem gente esperando por você, não é?
+<055.009> Mas com certeza venho visitar. Isto é, se você me receber...
+<055.010> Claro! E eu também vou visitar você.
+<055.011> E vou inventar pratos novos, só para você.
+<055.012> Ah, que felicidade! Promete?
+<055.013> Deixa comigo!
+<055.014> O que houve?
+<055.015> Desculpe, mas preciso ir agora. Se ficar mais, vai doer demais.
+<055.016> Não se preocupe! Prometo vir visitar você!
+<055.017> Estarei esperando.
+<055.018> Hakkai, parece que enfim achou o seu lugar.
+<055.019> Mestre, desta vez vai dar certo!
+<055.020> Hum, eu queria levar você comigo, mas assim é melhor.
+<055.021> Mestre Hakkai! Você vai ficar aqui.
+<055.022> Eu também queria, mas minhas irmãzinhas estão esperando.
+<055.023> É verdade, tem gente esperando por você, não é?
+<055.024> Mas com certeza venho visitar. Se eu vier, você me recebe?
+<055.025> Claro! E com certeza também vou visitar.
+<055.026> Não podemos ficar. Pode ficar difícil demais partir.
+<055.027> Por favor...cuide-se.
+<055.028> E com certeza também vou visitar.
+<055.029> Conheço meu mestre. Amanhã ele estará de volta aqui!
+#### SLOT 056  livre=1733 bytes
+<056.000> Então decidiu fazer as pazes com seu pai.
+<056.001> Sim. Da última vez brigamos, mas talvez agora dê certo.
+<056.002> Ryorin, vou ficar muito triste de te ver partir...
+<056.003> Mas estou feliz que queira fazer as pazes com seu pai.
+<056.004> É, acho que cresci um pouco. Talvez a gente consiga conversar com calma.
+<056.005> É verdade, tenho certeza de que seu pai vai entender.
+<056.006> Princesa, deixe-me ir com você!
+<056.007> Tudo bem...mas não fale nada de casamento!
+<056.008> Na verdade, não desisti. Ainda não! O amor verdadeiro não morre.
+<056.009> Mas, se não me quer, não vou me impor a você.
+<056.010> Mas...mas...
+<056.011> Tá, tá, entendi. Só fique quieto. Não diga coisas estranhas ao Pai.
+<056.012> Isso vai dar certo?
+<056.013> Se disser algo esquisito, eu te embrulho e te jogo fora.
+<056.014> E aí você o acolhe?
+<056.015> Princesa, estou arrasado!
+<056.016> Ei, posso ir visitar de vez em quando?
+<056.017> Por que se preocupa? Venha quando quiser.
+<056.018> Ah, eu sabia. Eu sabia!
+<056.019> Sanzo, pegue este sino. Se quiser ir ao palácio, é só tocá-lo num rio.
+<056.020> Vou ouvir e irei buscar você.
+<056.021> Obrigado. Com certeza vou visitar.
+<056.022> Sanzo, pegue este sino. Se quiser ir ao palácio, é só tocá-lo num rio.
+<056.023> Vou ouvir e irei buscar você.
+<056.024> Obrigado. Com certeza iremos.
+<056.025> Ei, cadê o Goku? A Ryorin está indo embora.
+<056.026> Sim, ele está tão triste de me ver partir. Deve estar chorando em algum canto.
+<056.027> Seremos sempre amigos, sempre?
+<056.028> Claro. Seremos amigos para sempre.
+<056.029> Desculpe, não queria chorar. Até mais!
+<056.030> Adeus.
+<056.031> Ela já foi?
+<056.032> Goku! Por que estava escondido? Estávamos te procurando!
+<056.033> Ah... ela é tão barulhenta!
+<056.034> Quer dizer que só estava triste de vê-la partir, né?
+<056.035> Não seja ridículo!
+<056.036> Hakkai, desculpe, mas posso falar a sós com o Sanzo?
+<056.037> Goku, até mais! Venha nos ver de novo.
+<056.038> Goku, você também vai embora, não vai?
+<056.039> É, pensei em visitar minha terra natal por um tempo.
+<056.040> Onde fica?
+<056.041> Chama-se Montanha das Flores. Fica do outro lado do Mar do Leste.
+<056.042> Eu te levaria comigo, mas aí teria que alimentar o Hakkai também.
+<056.043> Goku, venha visitar! Estarei esperando!
+<056.044> Ha ha, vou vir tanto que você vai querer me mandar embora.
+<056.045> Sanzo, que bom que te conheci.{n}Nunca tinha sentido medo na vida.
+<056.046> Mas pensar em você ou nos outros morrendo... bom, foi...doloroso.
+<056.047> Não entendo muito bem isso, mas não parece algo ruim.
+<056.048> Hmmm.
+<056.049> Mas o que você vai fazer? Vai ficar aqui como sacerdote?
+<056.050> Eu? Hmmm, talvez eu comece uma nova jornada.
+#### SLOT 057  livre=7202 bytes
+<057.000> Não está aqui.
+<057.001> Não, não está.
+<057.002> Não estou vendo.
+<057.003> Ei!
+<057.004> Aqui!
+<057.005> Está bem sujo.
+<057.006> Pode não valer muito para nós, mas para ela é muito precioso.
+<057.007> Ela amava mesmo o marido, não é?
+<057.008> Ryorin, você também devia se casar.
+<057.009> Com quem?
+<057.010> Com o Príncipe Reikan?
+<057.011> E eu me sentindo tão romântica até você dizer isso!
+<057.012> Era brincadeira!
+#### SLOT 058  livre=7544 bytes
+<058.000> Posso ajudar?
+<058.001> Você esqueceu sua marmita.
+<058.002> Muito obrigado! Tive tanto medo de não receber a tempo a marmita da minha esposa!
+<058.003> Minha esposa sempre põe tanto amor nas marmitas. São as melhores!
+<058.004> E não são só as marmitas. Ela cuida da casa, é gentil e meiga! É linda!
+<058.005> E está sempre cuidando de mim! Outro dia...
+<058.006> Desculpe, temos que seguir viagem. Com licença.
+<058.007> Que pena.
+<058.008> Bom, boa sorte no trabalho!
+<058.009> Esse homem deve amar mesmo a esposa! Acho que nunca ouvi tantos elogios!
+<058.010> Ele é um bobo!
+<058.011> O casamento é mesmo tão bom assim?
+<058.012> Depende da pessoa!
+<058.013> Acho que é verdade.
+#### SLOT 059  livre=8747 bytes
+<059.000> Descansem aqui. Já volto.
+<059.001> Vai ficar bem sozinho?
+<059.002> Não parece haver monstros por perto. Sem problema.
+<059.003> Tenha cuidado.
+<059.004> Por aqui deve servir.
+<059.005> Espero que os netos do velho fiquem felizes!
+<059.006> Pronto, deve bastar!
+<059.007> Que céu lindo! Lembra o céu sobre a Cidade Imperial.
+<059.008> Ancião Homei, e todos do Templo Dourado, estão bem?
+<059.009> Eu estou bem.
+<059.010> Não se preocupem comigo. Logo estarei em casa.
+<059.011> Ei! Você está bem?
+<059.012> Estou bem. Já vou.
+#### SLOT 060  livre=6484 bytes
+<060.000> Fiz vocês esperarem?
+<060.001> Sem problema.
+<060.002> Puxa, não me sinto bem com isso. Parece espionagem.
+<060.003> É, e o acompanhante dela também não parece má pessoa.
+<060.004> Não podemos ser duros demais com eles.
+<060.005> Talvez só um de nós devesse ir falar com eles.
+<060.006> Certo, então eu vou.
+<060.007> Quem está aí?
+<060.008> Não queremos fazer mal. O pai dela nos contratou para conhecer você.
+<060.009> Meu pai?
+<060.010> Seu pai estava preocupado com quem você andava vendo.
+<060.011> ............
+<060.012> Ele é um rapaz direito e sério.
+<060.013> Sim, ele parece bom. Mas então por que manter segredo?
+<060.014> Acho que não preciso...
+<060.015> Então voltaremos e diremos ao seu pai que não precisa se preocupar.
+<060.016> Em troca, prometa apresentar seu amigo a ele.
+<060.017> Ah, tudo bem. Obrigada.
+<060.018> Excelente trabalho!
+<060.019> Obrigado. Agora vamos voltar e dizer ao pai que não precisa se preocupar.
+#### SLOT 061  livre=8111 bytes
+<061.000> Certo, então vamos testar.
+<061.001> Ha!
+<061.002> Hã?
+<061.003> Deixe-me tentar.
+<061.004> Ugh!
+<061.005> Isto não vai funcionar.
+<061.006> Sério?
+<061.007> Deixe-me tentar.
+<061.008> Vamos voltar e dizer a ele que essa coisa não funciona?
+<061.009> Acho que é o único jeito.
+<061.010> Vamos para casa.
+<061.011> Goku!
+<061.012> Ha!
+<061.013> Tem razão. Isto não presta!
+#### SLOT 062  livre=6832 bytes
+<062.000> Certo, então vamos testar.
+<062.001> Ha!
+<062.002> Hã?
+<062.003> Deixe-me tentar.
+<062.004> Ugh!
+<062.005> Isto não presta.
+<062.006> Sério?
+<062.007> Deixe-me tentar.
+<062.008> Vamos voltar e dizer a ele que essa coisa não funciona?
+<062.009> Acho que é o único jeito.
+<062.010> Vamos para casa.
+<062.011> Goku!
+<062.012> Ha!
+<062.013> Uaaau! Que incrível. Tinha um monte de Gokus pequenos correndo por todo lado.
+<062.014> Este encanto cria sósias.
+<062.015> Você é do Grupo Aikanki!
+<062.016> Nós nos desfizemos, então não use mais esse nome, por favor.
+<062.017> E então, como foi o encanto?
+<062.018> Como você sabe disso?
+<062.019> Claro que sei disso!
+<062.020> Fui eu quem deu o serviço a vocês.
+#### SLOT 063  livre=9233 bytes
+<063.000> Cadê a pessoa a quem devemos entregar isto?
+<063.001> Podemos ajudar?
+<063.002> Você é o Sanzo, não é?
+<063.003> Sim.
+<063.004> Bom trabalho. Vim receber o pacote.
+<063.005> Deixei o pagamento no posto. Não esqueça de buscar.
+#### SLOT 064  livre=9900 bytes
+<064.000> Chegamos. É aqui que pediram para entregar.
+<064.001> Cadê a pessoa a quem devemos entregar?
+<064.002> Lá vem ele!
+<064.003> Você é o Sanzo?
+<064.004> Sim.
+<064.005> Ótimo, vou levar a mercadoria agora.
+<064.006> Deixei o pagamento no Posto. Peguem com eles, por favor.
+<064.007> Obrigado pelo trabalho.
+#### SLOT 065  livre=10226 bytes
+<065.000> A quem devemos entregar?
+<065.001> Talvez àquela pessoa ali.
+<065.002> Você é o Sanzo?
+<065.003> Sim, sou eu.
+<065.004> Ótimo, eu já estava cansado de esperar vocês.
+<065.005> Bom, vou levar as coisas agora.

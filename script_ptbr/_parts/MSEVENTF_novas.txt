@@ -1,0 +1,95 @@
+000.016	Hurry up!{n}The Emperor's messenger will be here soon!	Hurry up!{n}The emperor's messenger will be here soon!
+001.002	She said a monk from Golden Temple must be sent to Thunder Temple in India.	She said a monk of the Golden Temple must be sent to Thunder Temple in India.
+003.008	Master Sanzo, it will be our privilege to accompany you.	Mistress Sanzo, it will be our privilege to accompany you.
+004.000	Are you hungry?	Yay! We've reached a town. It's the first one since I left the temple.
+004.001	Yeah, I am. Well, it's almost noon. Let's find some place to eat.	Looks like there are stores here, too. We should get some stuff here.
+004.008	What? Oh, I'm sorry you had to see that.	What? Oh, did you see that?{n}I'm sorry you had to see that.
+005.012	But a stranger went to get water from the spring.	But a stranger went to get water from the spring himself.
+005.015	He shouldn't be confronting the hermit and his group alone.	A hermit can use magic! Not just anyone should try to take on a hermit.
+006.011	No, I couldn't. We did nothing. He already had the water when we arrived.	No, I couldn't. We hardly did anything. He already had the water when we arrived.
+007.002	The staff...it's shaking!	It's not me. It's the staff that's trembling.
+008.000	Sanzo?{n}Master Sanzo?	Sanzo?{n}Mistress Sanzo?
+009.012	But Master Sanzo, there are no towns north of here.	But Mistress Sanzo, there are no towns north of here.
+010.019	No, Master Sanzo! This must be. We are bound by fate.	No, Mistress Sanzo! This must be. We are bound by fate.
+010.026	Master Sanzo! Please take care of our sister.	Mistress Sanzo! Please take care of our sister.
+011.014	But a monk named Sanzo and his band of monsters attacked us.	But a monk named Sanzo and her band of monsters attacked us.
+011.016	What? You know him?	What? You know her?
+011.021	I don't care if he's dead or alive! Bring this Sanzo to me!	I don't care if she's dead or alive! Bring this Sanzo to me!
+011.022	If this is such a strong monk, he might even make a decent meal.	If this is such a strong monk, she might even make a decent meal.
+012.014	What? Why do you ask?	What? Why do you say that?
+014.016	Goku, you mustn't really pound him now.	Goku, you mustn't really pound him.
+015.013	Not even Nyoi and Rhinon could handle this guy!	Not even Nyoi and Rhinon could handle this one!
+015.014	Those fools? You dare to compare me to them? Just wait! I'll bring him!	Those fools? You dare to compare me to them? Just wait! I'll bring her!
+017.005	It wasn't my fault. It was his!	Please, w-a-a-a-i-t! It wasn't my fault. It was his!
+017.007	Stupid! You shouldn't have fooled around! You should have just grabbed him!	Stupid! You shouldn't have fooled around! You should have just grabbed her!
+019.026	My goodness, Master Tigra, your tail is showing.	Hey, Tigra, your tail is showing.
+019.028	My tail is not showing!{n}I mean...	My tail is not showing!{n}I mean...Darn!
+021.003	The priest, you brought him, didn't you?	The priest, you brought her, didn't you?
+021.004	Shut up! Do you see him here?	Shut up! Do you see her here?
+022.005	Along the northern road. The road we didn't take.	Right about halfway along that northern road.
+025.005	Calm down, Nagini. You think this is something we have to handle? It's just a human!	Calm down, Nagini. You think this is something we have to handle? It's just a human girl!
+025.006	It's not just the human. He has powerful friends with him.	She's not just a little girl. She has powerful friends with her.
+025.007	And as long as he has those Guardians he could cause problems!	And as long as she has those Guardians she could cause problems!
+025.008	Let him gather them all. We can take the staff then.	Let her gather them all. We can take the staff then.
+026.018	That's what you say......{n}This is hard for me...	That's what you say.....{n}This is hard for me...
+027.017	It was Sanzo, wasn't it? Just why are you travelling around with Hakkai.	It was Sanzo, wasn't it? Just why are you travelling around with Hakkai?
+027.025	We're already friends! Who needs to be worthy for that!	Yeah! We're friends. Who needs to be worthy for that?
+027.027	Anyway. It was Sanzo, wasn't it? Just why are you travelling around with Hakkai?	Anyway. It was Sanzo, wasn't it? Just why are you travelling around with Hakkai.
+027.033	I am the one that's not holding up his end.	I am the one that's not holding up her end.
+030.009	There's a priest named Sanzo who travels with a group of monsters. I want his staff.	There's a priest named Sanzo who travels with a group of monsters. I want her staff.
+034.032	It appears it will take time for the Princess to understand.	Lady Sanzo! I'm sorry, but I must be faithful to the Princess.
+036.003	....a baby...	....a little girl...
+039.014	You lost to that little boy, didn't you? And you call yourself a Devil!	You lost to that little girl, didn't you? And you call yourself a Devil!
+042.015	As long as Sanzo's all right. As long as we get him to Lady Kannon.	As long as Sanzo's all right. As long as we get her to Lady Kannon.
+044.009	Shall I stay with him? I can help with Asha.	Shall I stay with her?
+044.012	Choose Lady Kikka.	Choose Sa Gojo.
+044.013	Choose Shu Ryorin.	Choose Cho Hakkai.
+044.014	Lady Kikka will you stay?	All right then. Master Gojo will you stay?
+044.015	Thank you for choosing me.	As you wish!
+044.016	The rest of us split into two groups and start asking around.	I'm depending on you!{n}Keep them safe!
+044.018	Okay...	Okay..
+044.019	Sanzo. Can we talk a little?	You know, you have to stop doing such things, even if it is to protect that child.
+044.020	Hm? Sure...About what?	My body just started to move. I didn't think. I'm sorry for causing problems.
+044.021	At first, I thought we were a lot alike!	Don't worry about it. That's one of the things we like about you!
+044.022	You have shouldered the burden Lady Kannon placed on you. That's why you're here.	Have I told you about when I was a human?
+044.023	Well, I never really thought about it like that...	I used to hunt monsters. As a result, I became one.
+044.024	Don't worry. I used to be the same way, living for others' expectations.	For four hundred years, I cursed my existence. I killed any monster I came across.
+044.025	My mom, my grandfather, my younger sisters...	I also hated humans! I thought everyone should end up a monster...just like me.
+044.027	But you are different. You believe in yourself. You trust your conscience.	Don't look so sad. That was a long time ago.
+044.028	No...nothing so noble.	Now...I'm glad.{n}I'm actually glad I became a Were.
+044.029	You are living as your conscience tells you to. I envy you.	......you're not just saying that?
+044.030	Kikka, I'm nothing special as a human. You are reading too much into it.	If I hadn't, I would not be making this journey. I would not even have met you!
+044.031	I'm sorry, but that's how I feel. You needn't worry about it.	Then, I'm glad you became a Were as well. I'm glad we had this chance to be friends.
+044.032	I got it. There's a place to the north called Puppet's Peak. That's where the path is.	Friends...{n}Yes, friends.
+044.035	If it really is the road, that woman will be waiting for us there!	Will we be able to get through on that road?
+044.036	We have no choice. There are no other roads.	Hakkai, will you stay with me?
+044.037	Then I guess I'll ask Ryorin.	Gladly.
+044.038	Yea, you picked me! Leave it to me!	I'm depending on you!{n}Keep them safe!
+044.039	The rest of us split into two groups and start asking around.	Asha, you stay here too.
+044.041	Okay.	Sanzo, you amaze me. You don't know this kid, but you risk your life to save him.
+044.042	Sanzo, what kind of girls do you like?	Actually, my body just kind of took over.
+044.043	Why are you asking me that?	You don't even mind that we're all monsters. You're such a good person.
+044.044	Well, I'm just curious.	What's wrong, Hakkai? You seem different.
+044.045	I don't know. I've lived in a temple all my life.	Actually, my teacher once told me that I should have been born human.
+044.046	How boring!	I've always wanted to live with the humans. Always...
+044.047	Do you want me to introduce you to my sisters? They're all cute.	For four hundred years, I tried.{n}I'd almost given up.
+044.048	Sure, but what about you? What kind of men do you like?	But now, now it doesn't really matter. Human, Were, we're the same.
+044.049	That's a hard question.	You taught me that, Sanzo. Thank you.
+044.050	At the very least, Goku is out. He's too violent and he teases me all the time.	But I didn't...
+044.051	But don't they say that the best couples fight all the time?	You don't have to say anything. That's just how I feel about it.
+046.016	It was I who summoned Sanzo. In gratitude, I would like to show him the heavens.	It was I who summoned Sanzo. In gratitude, I would like to show her the heavens.
+050.003	Afloat down the river? After killing his mother? Why?	Afloat down the river? After killing her mother? Why?
+051.000	Wait a minute! You're saying Sanzo is from heaven? And this Devil saved him?	Wait a minute! You're saying Sanzo is from heaven? And this Devil saved her?
+051.017	It can't be helped. Everything he thought about himself turned out to be a lie.	It can't be helped. Everything she thought about herself turned out to be a lie.
+053.008	Homei, you have raised him well. Accept this in appreciation.	Homei, you have raised her well. Accept this in appreciation.
+053.016	Without them I would have never made it! May they stay with us for a time?	I would have never made it without them! May they stay with us for a time?
+053.018	I shall return now, but I will be watching over you.{n}Farewell.	I must return now, but I will be watching over you.{n}Farewell.
+055.009	But I'll be sure to come visit. That is, if you will have me...	But I'll be sure to come visit. If I come, will you welcome me?
+058.004	And it's not just the lunches. She keeps house, she's kind and gentle! She's beautiful!	Not just that. She keeps the house clean. She's kind and gentle! She's beautiful!
+059.007	What a beautiful sky! It reminds me of the sky over the Imperial City.	What a beautiful sky! It reminds me of the sky over Changan.
+062.015	You're from the Aikanki Group!	Aikanki Group...
+063.001	Can we help you?	Can I help you?
+063.005	I left the payment at the post. Don't forget to pick it up.	I left the payment at the Post. Don't forget to pick it up.
+064.005	Good, I'll take the goods now.	Good, I'll take the package now.
+064.006	I left the payment at the Post. Please get it from them.	I left the payment with the Post. Please get it from them.
+065.005	Well, I'll take the stuff now.	Well, I'll take the luggage now.

@@ -1,0 +1,300 @@
+#### SLOT 055  livre=9653 bytes
+<055.000> Os humanos são criaturas tão gananciosas.
+<055.001> Por que diz isso?
+<055.002> Os humanos constroem termas só para enriquecer.
+<055.003> Mesmo assim, também faz bem à saúde. Então não há nada de errado.
+<055.004> Não é como se quisessem guardar tudo para si.
+<055.005> Gojo, pare de criticar tanto.
+<055.006> Construir termas é uma coisa boa.
+<055.007> Goku!
+#### SLOT 056  livre=9275 bytes
+<056.000> Temos que cruzar este rio para chegar às Planícies das Cerejeiras.
+<056.001> Certo, vamos cruzar aqui.
+<056.002> Se não querem se machucar, entreguem as roupas e a bagagem.
+<056.003> Se querem nossas coisas, vão ter que vir buscar.
+<056.004> Não estamos numa posição muito boa. Não vamos provocá-los.
+<056.005> Deixem que eu falo com eles.
+<056.006> Com licença, poderiam nos deixar passar?
+<056.007> Está brincando? Acho que vamos tomar à força.
+<056.008> Será que é culpa deles as roupas terem descido o rio?
+#### SLOT 057  livre=9782 bytes
+<057.000> Que lindo.
+<057.001> Dá vontade de comer dango.
+<057.002> Bom, se porco agridoce servir, eu posso fazer!
+#### SLOT 058  livre=7469 bytes
+<058.000> Com licença.
+<058.001> Não tem ninguém aqui?
+<058.002> Ei!
+<058.003> O que estão fazendo aqui?
+<058.004> Desculpe! Ninguém respondia!
+<058.005> E aí vocês simplesmente entram?
+<058.006> Bom, o que querem?
+<058.007> Você é sacerdote! O que faz arrumando confusão?
+<058.008> Está causando problemas para o povo da cidade.
+<058.009> Ah, isso...desculpe.
+<058.010> O quê? Está aceitando melhor do que eu pensava.
+<058.011> Ainda não sou um bom sacerdote. Caí nos velhos hábitos.
+<058.012> Mesmo assim, quero ser um bom sacerdote.
+<058.013> Que bom. Você não parece má pessoa.
+<058.014> Finalmente te achamos, Dragão Gêmeo!
+<058.015> Sua cabeça é nossa!
+<058.016> Quem são essas pessoas?
+<058.017> Ei, deixe com a gente!
+<058.018> Obrigado. Fico em dívida com vocês.
+#### SLOT 059  livre=6594 bytes
+<059.000> É aquela a casa?
+<059.001> Com licença.
+<059.002> Um minuto. Já vou atender.
+<059.003> Em que posso ajudar?
+<059.004> Trouxemos uma carta da sua mãe.
+<059.005> Ah, obrigado.{n}Aceitam um chá? Esperem só um pouco...
+<059.006> Faz tempo que não tomamos chá. Vai ser ótimo!
+<059.007> Aqui está!
+<059.008> Hummm, que bom.
+<059.009> É chá oolong, mas está um pouco amargo.
+<059.010> Ops, derramei!
+<059.011> Você é meio desastrado.
+<059.012> ..................
+<059.013> O que aconteceu?
+<059.014> De repente fiquei com tanto sono.
+<059.015> Eu também.
+<059.016> Então o sacerdote não bebeu. Ah, ele não vai ser problema.
+<059.017> Deixo o resto com vocês.
+#### SLOT 060  livre=9313 bytes
+<060.000> Não devíamos só devolver. Vamos dar uma surra neles.
+<060.001> Mas nos pediram para devolver.
+<060.002> Com licença, trouxemos isto de volta.
+<060.003> ..................
+<060.004> Ei, esperem! Algo está muito errado!
+#### SLOT 061  livre=8951 bytes
+<061.000> Você! Pare!
+<061.001> O que vieram fazer? Vão embora!
+<061.002> Ei, você é do Bando Aikanki?
+<061.003> E se eu for, o que vão fazer?
+<061.004> Ora, impedir que cause mais problemas, é claro.
+<061.005> Eu não queria lutar, mas não me deixa escolha.
+#### SLOT 062  livre=8415 bytes
+<062.000> É isto? Aqui só tem areia e pedras.
+<062.001> Bom, gosto não se discute.
+<062.002> Não se aproximem!
+<062.003> O que fazem no nosso território?
+#### SLOT 063  livre=8440 bytes
+<063.000> Ah, não! Estou ficando com muito sono!
+<063.001> Você já ouviu falar em tensão?!
+<063.002> Esse é o Hakkai!
+<063.003> Ha ha ha...
+<063.004> Chegaram!
+<063.005> O quê? Por que estão nos atrapalhando?
+<063.006> Esperem, vamos conversar. Não precisam fazer isso!
+<063.007> Conversa não adianta. Vamos nessa!
+#### SLOT 064  livre=7973 bytes
+<064.000> Senti sua falta...
+<064.001> Eu também...
+<064.002> Isso é meio estranho.
+<064.003> Acho melhor interrompermos.
+<064.004> Muito bem! Já chega!
+<064.005> Quem são vocês?
+<064.006> Fomos contratados pela sua esposa.
+<064.007> O quê?!
+<064.008> Hohoho...{n}Vocês não são bem-vindos! Saiam já daqui!
+<064.009> Sua esposa estava em lágrimas! Devia voltar para ela!
+<064.010> Ela sabia?
+<064.011> E você? Não precisa sair com um homem que já é comprometido!
+<064.012> Com certeza tem seus motivos. Mas, por favor, deixe-o voltar para a esposa.
+<064.013> Sacerdote! Deixe-nos em paz!
+<064.014> Aaaaahhhh!!!!
+<064.015> Vocês não sairão vivos daqui!
+<064.016> Então era mesmo um monstro. Afaste-se!
+#### SLOT 065  livre=8714 bytes
+<065.000> Pare aí mesmo!
+<065.001> Você enganou o povo da cidade. Devolva o dinheiro deles.
+<065.002> Hah! Nem pensar!
+<065.003> Seu...!
+<065.004> Esmaguem esses insetos irritantes para mim.
+<065.005> Você não vai escapar.
+#### SLOT 066  livre=6422 bytes
+<066.000> A ponte devia ficar aqui.
+<066.001> Não é bem uma ponte. Só um tronco.
+<066.002> Uma daquelas árvores não serviria?
+<066.003> É, vamos procurar uma.
+<066.004> Aah!
+<066.005> Achou uma?
+<066.006> Não..
+<066.007> mas achei uns monstros.
+<066.008> Bom, então desache!
+<066.009> Vejam! Tem mais aqui.
+<066.010> Parece que primeiro temos que fazer uma limpeza.
+#### SLOT 067  livre=12056 bytes
+<067.000> ???
+<067.001> ???
+#### SLOT 068  livre=5576 bytes
+<068.000> Finalmente!
+<068.001> Andem logo e entreguem o dinheiro!
+<068.002> Certo! Já volto!!
+<068.003> Pare!
+<068.004> O quê?
+<068.005> Nós decidimos quem leva!
+<068.006> A garotinha de roxo! Ela que traga.
+<068.007> Eu?
+<068.008> É, você!
+<068.009> Por mim, tudo bem.
+<068.010> Garotinha de roxo? Não acham isso meio cruel?
+<068.011> Certo. Agora me dê o cálice!
+<068.012> Ryorin!
+<068.013> Pronto, ela é nossa refém! Se a querem de volta, deem mais 10.000 moedas.
+<068.014> Hã!?
+<068.015> Estão loucos!
+<068.016> Do que estão falando?
+<068.017> Calados! Se não trouxerem o dinheiro, ela morre!
+<068.018> Ai...
+<068.019> Covardes! Como ousam me bater!
+#### SLOT 069  livre=6729 bytes
+<069.000> O quê? O que é aquilo?
+<069.001> Aqueles não são os...?
+<069.002> Impostores! Usaram nosso nome! Graças a vocês, nossa reputação foi destruída.
+<069.003> Ai, ai, nós fazemos a mesma coisa. Então não se façam de superiores!
+<069.004> Nós não machucamos ninguém.
+<069.005> Os bandidos \Djustos\D? Não me façam rir! Não existe ladrão \Djusto\D.
+<069.006> Ladrões imundos. Vamos castigá-los!
+<069.007> Ladrões castigando ladrões?
+<069.008> Tudo bem, mas quem vai castigar somos nós!
+<069.009> Covardes!
+<069.010> Claro! Somos ladrões!
+<069.011> Goku, temos que ajudá-los!
+<069.012> Beleza, esperem aqui. Eu dou conta deste.
+<069.013> Goku, eu também vou.
+<069.014> Isso vai ser divertido!
+<069.015> Sim!
+<069.016> Boa sorte!
+#### SLOT 070  livre=8069 bytes
+<070.000> Parados aí.
+<070.001> Então resolveram dar as caras, é?
+<070.002> Se dão valor à vida, deixem tudo o que têm e vão embora.
+<070.003> Com licença, vocês são do Bando Aikanki? Ou são impostores?
+<070.004> Garoto tolo! Acha que existem ladrões de verdade e falsos?
+<070.005> Mil desculpas. Claro que tem razão.
+<070.006> Eu conheço vocês! São os que nos atrapalharam na Cidade das Estalagens!
+<070.007> Oh! Que esperto. Você se lembra mesmo!
+<070.008> Como ousam zombar de mim!
+<070.009> Vocês não sairão vivos daqui!
+#### SLOT 071  livre=8742 bytes
+<071.000> Enfim vieram! Estávamos esperando vocês!
+<071.001> Vão sossegar e viver em paz?
+<071.002> Desculpe, mas não podemos!
+<071.003> Somos o orgulhoso, o grande Grupo Aikanki!
+<071.004> Pegar as coisas dos outros é errado!
+<071.005> Exato! Então os verdadeiros vilões são os mercadores maus que tiram dinheiro dos pobres!
+<071.006> No mínimo, nós não tiramos dinheiro dos pobres!
+<071.007> Vocês nunca param, né? Desculpas e justificativas!
+<071.008> Não acreditamos na violência. Mas estamos devendo uma a vocês.
+#### SLOT 072  livre=7903 bytes
+<072.000> Este lugar não mudou nada!
+<072.001> Claro que não.
+<072.002> Onde está esse monstro?
+<072.003> E quem você está chamando de monstro?
+<072.004> Está falando de mim?
+<072.005> Uau! Vejam, uma linda mulher!
+<072.006> Hohoho...Sim, sou eu.
+<072.007> Sou Madame Beleza. É um privilégio me conhecer.
+<072.008> Mocinha! Algo engraçado?
+<072.009> Hahahaha!
+<072.010> Você mesma se deu esse nome? Não tem um pouco de vergonha?
+<072.011> O quê! Pirralha! Mal saiu das fraldas!
+<072.012> Sua bruxa!?!
+<072.013> Isso mesmo! O cara do café te chamou de bruxa horrorosa.
+<072.014> O quê!?!
+<072.015> Eu vou te matar!
+#### SLOT 073  livre=9962 bytes
+<073.000> O que há com eles?
+<073.001> Vocês! Entreguem a carta!
+<073.002> Vocês não são do Penhasco da Meia-Noite, são?
+<073.003> Não viemos conversar! Só entreguem.
+<073.004> Vocês não são muito educados!
+<073.005> Acho que palavras não bastam para vocês!
+<073.006> Assim vai ser bem mais fácil!
+#### SLOT 074  livre=7520 bytes
+<074.000> Que frio aqui!
+<074.001> É por isso que tem neve!
+<074.002> Ryorin, com essa roupa você vai pegar um resfriado!
+<074.003> Não entendo os ricos! Tudo isso por um copo de neve!
+<074.004> Ei, Ryorin! Parece que vai ter chance de se esquentar!
+#### SLOT 075  livre=9826 bytes
+<075.000> Vocês vieram! Queremos revanche desde o dia em que nos derrotaram!
+<075.001> Vamos limpar a vergonha da derrota do nosso nome!
+<075.002> Não acredito. Eles não mudaram nada.
+<075.003> Essa gente não deve ter vida amorosa!
+<075.004> Que comece a batalha.
+#### SLOT 076  livre=7751 bytes
+<076.000> Parem aí mesmo!
+<076.001> Se querem passar, primeiro terão que nos derrotar!
+<076.002> Quem são vocês?
+<076.003> Que bom que perguntou! Somos o famoso clube Corpo Jovem!
+<076.004> Só os melhores corpos abrigam os melhores espíritos.
+<076.005> Amador! Não é assim que se faz!
+<076.006> Que interessante! Talvez até fique divertido!
+<076.007> Que gente estranha!
+<076.008> À batalha!
+#### SLOT 077  livre=8549 bytes
+<077.000> Estamos quase no Refúgio Ko.
+<077.001> Esperem!
+<077.002> A sorte de vocês acabou de virar! Entraram no nosso território!
+<077.003> Se não querem se machucar, entreguem dinheiro e pertences.
+<077.004> Só bandidos. Têm certeza de que a sorte de vocês não acabou?
+#### SLOT 078  livre=8321 bytes
+<078.000> Este calor está acabando comigo.
+<078.001> Se eu ficasse aqui muito tempo, até emagreceria.
+<078.002> No seu caso, não seria bom perder uns quilinhos?
+<078.003> Goku!
+<078.004> Ei! O que é aquilo?
+<078.005> Monstros!
+#### SLOT 079  livre=7941 bytes
+<079.000> Aaah!
+<079.001> Bandidos...
+<079.002> Também estão atrás de nós.
+<079.003> Hahahaha! Vocês estão cercados. Não há onde se esconder!
+<079.004> E daí? Acham mesmo que vão vencer?
+<079.005> Vão se arrepender do dia em que se meteram conosco!
+#### SLOT 080  livre=7465 bytes
+<080.000> Inimigos!{n}Saiam todos! Chegaram inimigos!
+<080.001> O que é isso?!
+<080.002> Lá em cima!
+<080.003> Inimigos! Vamos, todos para fora!
+<080.004> Bom, eles começaram, acho que não dá para evitar.
+#### SLOT 081  livre=8411 bytes
+<081.000> Sanzo! Espere um pouco.
+<081.001> O que foi, Goku?
+<081.002> Sinto que alguém está nos observando. Um monstro.
+<081.003> !!!
+<081.004> Viu, eu disse!
+#### SLOT 082  livre=7690 bytes
+<082.000> Ei, Chefe, um sacerdote e seu grupo vêm para cá!
+<082.001> O quê?
+<082.002> Ouviram! Hora de fazer valer o pagamento!
+<082.003> É o que chamam de pato que já chega temperado.
+<082.004> Muito bem! Não baixem a guarda!
+<082.005> Vamos ver!
+#### SLOT 083  livre=8754 bytes
+<083.000> Senhora Nagini! Por quê?
+<083.001> Ryorin!
+<083.002> O...o quê?
+<083.003> O inimigo! Cuidado!
+#### SLOT 084  livre=9053 bytes
+<084.000> O inimigo!
+<084.001> Cuidado! Também estão ali.
+#### SLOT 085  livre=7301 bytes
+<085.000> Parece só um passarinho. Mas, se depenarmos, talvez renda alguma coisa.
+<085.001> Se não querem se machucar, é melhor entregarem seus pertences!
+<085.002> Como assim? Vocês estão em menor número!
+<085.003> Acham mesmo? Às posições!
+<085.004> Estamos cercados. Parece que eles planejaram isso.
+#### SLOT 086  livre=10148 bytes
+<086.000> Um ninho de monstros!
+<086.001> Todos! Cuidado!
+#### SLOT 087  livre=6622 bytes
+<087.000> Ryorin! Você está bem?
+<087.001> Que frio!
+<087.002> Só mais um pouco!
+<087.003> O que está havendo aqui? Achei ter ouvido um barulho!
+<087.004> Escutem! Lutem! E não vão sentir frio!
+<087.005> Por que há bandidos neste lugar gelado?
+<087.006> Tem cada gente estranha neste mundo.

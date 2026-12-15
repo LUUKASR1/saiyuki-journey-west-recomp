@@ -1,0 +1,89 @@
+000.009	Yeah, okay, whatever. Anyway, I helped, just as I promised. Now I'm out of here!	Yeah, whatever.{n}Anyway, I helped, just as I promised. I'm out of here!
+000.014	Goku, I told you to help Sanzo in exchange for him freeing you.	Goku, I told you to help Sanzo in exchange for her freeing you.
+000.015	And I helped him.{n}That makes us quits.{n}Now, I'm free!	And I helped her.{n}That makes us quits.{n}Now, I'm free!
+001.017	At this pace, by the time you get to India you'll be an old man.	At this pace, by the time you get to India you'll be an old woman.
+002.015	Master Sanzo!	Mistress Sanzo!
+002.022	Goku, why not?{n}The more the merrier.	All right! We have a new friend. Now we just need to see to our supplies!
+009.012	We are fine... Everything's fine now.{n}The girl found peace.	We did...{n}But everything's fine now.{n}The girl found peace.
+009.017	Don't look so glum! There's nothing you can do about it, so why worry?	Don't look so glum! There's nothing you can do about it, so why let it bother you?
+011.019	I have decided! I shall leave too. I shall pay for my crimes.	All right! I'll do it!{n}I will travel! I will pay for my crimes!
+012.012	Rhinon attacked everyone at the Mire River. Nyoi was looking for Sanzo.	Rhinon attacked anyone crossing the Mire River. Nyoi was looking for Sanzo.
+012.014	Hmm...He wasn't after the staff.{n}And it seemed different...	He wasn't after the staff.{n}And it seemed different somehow...
+013.012	Rhinon attacked everyone at the Mire River. Nyoi was looking for Sanzo.	Rhinon attacked anyone crossing the Mire River. Nyoi was looking for Sanzo.
+013.014	Hmm...He wasn't after the staff.{n}And it seemed different...	He wasn't after the staff.{n}And it seemed different somehow...
+015.014	Throw it away! Those strange creatures attack because you're carrying that staff.	Get rid of it! Those creatures attack because of that staff.
+016.009	Listen, I have found myself a boyfriend, Sanzo here. That's why I don't return!	Listen, your very existence gives me the creeps. Sanzo, you think so too, don't you?
+016.011	What are you acting surprised about?!{n}Tell him it's true!	Tell him. He'll never stop until someone tells him!
+016.012	Ryorin! Don't tell lies. You have to make him understand.	Uhhh, Ryorin is just a little bit...uhhh, startled by your single-mindedness.
+016.013	You just don't understand how annoying this guy is!	I'm certain that you truly do love her. Still--how should I say this...
+016.014	It appears I am not liked.{n}I understand.	I understand. All the heat of my love cannot melt the ice that engulfs your heart.
+016.015	What? You mean, you'll leave me alone?	Yet even now, YOU are still gentle with me.
+016.016	Today, I shall leave.	They say that words are the mirror of the soul. You are wise as well as beautiful.
+016.017	However, I shall return one day as a man who can sieze your heart and never let it go!	Lady Sanzo, someday we shall meet again. Until then, farewell.
+016.018	Wait for me, Princess! Until then, farewell.	Just what was he saying?!
+016.019	He's going to be after me my whole life! Somebody, help!	You know, I don't like the sound of that.
+016.020	There's nothing that will help with that!	If you keep doing things like that, Ryorin isn't the only one who will run away from you.
+016.021	Yeah, uh, we like each other.	You don't have the right to say such things to me!
+016.022	So, it was your fault, was it?	It appears I am not liked. I understand.
+016.023	Today, I shall withdraw, but we will settle this later.	What?{n}You mean, you'll leave me alone?
+016.025	Hey, this is really scary!	However, I shall return one day and your heart shall be mine!
+016.026		Wait for me, Princess!{n}Until then, farewell.
+016.028		There's nothing that will help with that.
+018.010	Listen, Sanzo here is my boyfriend! That's why I won't go home yet!	Listen, your very existence gives me the creeps. Sanzo, you think so too, don't you?
+018.012	What are you acting surprised about? Tell him it's true!	Tell him. Go ahead, tell him.
+018.013	Ryorin! Don't tell lies. You have to make him understand.	Uhhh, I.. No, I think Prince Reikan is a nice person, if a little strange.
+018.014	You mean you're just going to abandon me? Sanzo, do something!	I never expected to hear such from you.
+018.015	Princess, are you trying to push me away by telling me this lie?	Your words have touched my heart. Today I shall withdraw.
+018.016	Yes, please, just leave me alone!	Still, we shall settle this at a later time. Until then...{n}Farewell!
+018.017	Okay, today I will retreat.	Wait! Is he serious?
+018.018	But Princess, I will do anything to capture your heart! Don't forget that.	Ryorin, don't try to avoid it. Tell him you hate him and never want to see him again!
+018.019	I shall ponder on this. I look forward to our next meeting! Farewell.	Hey! That's a little harsh! True, but still harsh!
+018.020	Help! Somebody! Do something about him!	Princess!{n}Are you so determined to keep me away?
+018.021	Well, let's just see what he comes up with!	Yes! I'll do anything to get you to leave me alone!
+018.022	You! Just because it's not you he's after!	I understand.{n}Today I shall withdraw.
+018.023	Yeah, uh, we like each other.	But don't forget, Princess. Your heart will be mine!
+018.024	So, you are that kind of person!	I shall ponder on this. I look forward to our next meeting!{n}Farewell.
+018.025	You can never tell from the way a person looks. How could you steal my fiance?	Help!{n}Somebody! Do something about him!
+018.027	This is really scary!	You!{n}Just because it's not you he's after!
+022.007	Hahaha...{n}So that's why you didn't want to come.	Hahaha...So that's why you didn't want to come.
+022.022	Ho ho ho.{n}I win our bet. Hand over 1,000 gold.	Ho ho ho.{n}I win our bet. Hand over the 1,000 gold.
+023.004	He doesn't remember a thing. Don't worry! It's over!	She doesn't remember a thing. Don't worry! It's over!
+024.013	She bears the purest blood of the dragons. Do not say such things about her.	She bears the purest blood of the dragons. Don't say such things about her.
+024.023	Let's not sit around. Let's get to India and make Kannon tell us about it.	Let's not sit around. Let's get to India and force Kannon to tell us about it.
+025.009	I have a boyfriend. Sanzo here is my boyfriend! That's why I don't go home!	Hey, I'm not going home because I'm on a quest for Lady Kannon with Sanzo here.
+025.011	What are you acting surprised about?!{n}Tell him it's true!	Right, Sanzo? We're going to see Lady Kannon, right?
+025.012	Ryorin! Don't tell lies. You have to make him understand.	Ryorin, I'm not going to let you use Lady Kannon as an excuse.
+025.013	Sometimes lying is the only thing that works!	Lord Reikan, please calm down. You're even more of a child than Ryorin is.
+025.014	Princess, do you truly hate me that much?	Huh? What do you mean by that?
+025.023	Him? Princess, your taste leaves something to be desired.	All right, I have an idea. You should dedicate your passion to Lady Kannon.
+025.024	Let us decide which of us is worthy of the Princess!	To Lady Kannon? You mean, Lady Kannon will be my rival?
+025.025	We'll finish this later. For now, farewell.	So you're saying I should forget the princess and come with you?
+025.026	Hey, why me?	Hmmm, I like you. Lady Sanzo, our meeting was fated.
+025.027		We shall meet again. Farewell.
+025.028		What? Why me?
+026.010	You were told to capture Sanzo, weren't you?!	You were told to capture Sanzo, weren't you!
+028.008	Why? I was only saving you from those evil monsters who tried to take you from me!	Why, Princess? I was only saving you from those monsters who took you from me!
+028.010	Why, Princess? Don't you know how hard I've searched? How much I've worried?	Don't you know how hard I've searched for you? How much I've worried?
+028.011	I have been single minded! My tears have wet my pillow every night for loss of you.	I have thought only of you! My tears have wet my pillow every night for loss of you.
+028.016	I don't think he'll be back. But if he does, you can't be nice to him. He'd never leave!	I don't think he'll be back! But if he does, you can't be nice to him. He'd never leave!
+028.021	I see what the Princess sees in you.	Haha...Maybe this was fated!
+028.023	I am a man! You beat me fair and square. I shall leave.	I am a man! You beat me fair and square. I shall leave you.
+028.024	Princess... Lord Sanzo... Farewell...	Princess...Lady Sanzo...Farewell...
+028.026	Lord Sanzo, I shall be watching. You must make her happy!	I expect you all to care for these two in my place. I shall be watching.
+028.028	Oh, woe is me...	(sigh) (sigh)
+028.036	I don't think you are a bad person. But I'll never like you like that.	Neither Sanzo nor I think you are a bad person. But I'll never like you like that.
+038.009	Asha, are you okay? You weren't frightened?	Asha, are you okay? You weren't scared?
+042.012	I am sorry I had to involve the rest of you, but I ask you to help him.	I am sorry I had to involve the rest of you, but I ask you to help her.
+051.003	That's how it's been, time after time.	That's true.
+052.001	I'm sorry, I knew it was wolves ravaging my fields...	I'm sorry, I knew it was crazy wolves ravaging my fields...
+054.006	I was not scared!	Are you calling me a tomboy?
+054.007	I'm sorry, Ryorin.	Not at all. Don't worry so!
+057.001	But why did they go through all this trouble?	Why did they go through all this trouble?
+057.004	I don't know if it's true, but there are some that believe it, so you better be careful.	I don't know if it's true or not, but there are still those that believe, so be careful.
+059.000	Forgive me! It was only a joke!	Forgive me! It was only a joke.
+059.002	Look, they're all starting to wake.	Look, they're waking already.
+063.001	This Aikanki band has become a mere group of bandits.	This Aikanki gang has become a mere group of bandits.
+065.000	Please don't hurt me.	Please don't hurt me!
+065.001	Hey! What happened to your talk now?	Hey! What happened to your smart talk now?
+065.012	Isn't that an official over there?	Isn't that a policeman over there?
+077.000	That went just about how I thought it would.	That's just what I expected.

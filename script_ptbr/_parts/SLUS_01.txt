@@ -1,0 +1,346 @@
+<B3128!11> Arquivo
+<B3134!11> Tam. grupo
+<B3158!19> Nível Were agora:
+<B316C!19> Medidor Were:
+<B3180!23> Medidor Were no máximo.
+<B3198!31> {e}C5%s{e}C7 aprendeu {e}C5%s{e}C7.
+<B31B8> Objetivo
+<B31C4!11> Objetivo{n}
+<B31D0> Tire o selo da rocha
+<B31E8!19> Derrote os inimigos
+<B31FC> Derrote os inimigos
+<B3210> Derrote o Dragão
+<B3224> Ajude Gojo a fugir
+<B3238> Derrote o Velho Nyoi
+<B324C> Derrote Rhinon
+<B325C> Derrote Madame P. Ivy
+<B3274> Derrote Mahoraga
+<B3284> Limpe o sangue
+<B32A0> Derrote Yaksa
+<B32B0> Derrote o Rei Kobi
+<B32C4> Derrote os inimigos
+<B32D8> Derrote os inimigos
+<B32EC> Derrote o Mestre Tigra
+<B3300> Derrote Vala e Apsara
+<B3318> Derrote o Pr. Reikan
+<B3330> Derrote a Sra. Tessen
+<B3344> Derrote o Pr. Reikan
+<B335C> Derrote Kinkaku
+<B336C> Derrote Ginkaku
+<B337C> Derrote Windy
+<B338C> Derrote Chin Genshi
+<B33A0> Derrote o Mestre Ko
+<B33B4> Derrote Nagini
+<B33C4> Derrote o Pr. Reikan
+<B33DC> Derrote o Mestre Baa
+<B33F0> Derrote Kid Pyric
+<B3404> Derrote Mad Turtle
+<B3418> Derrote Scorpia
+<B3428> Derrote os inimigos
+<B343C> Derrote os inimigos
+<B3450> Derrote o Sr. Taurus
+<B3464> Derrote Kid Pyric
+<B3478> Derrote Mahoraga
+<B3488> Derrote Deva
+<B3494> Derrote Vala
+<B34A0> Derrote Apsara
+<B34B0> Derrote Garda
+<B34C0> Derrote Yaksa
+<B34D0> Derrote Nagini
+<B34E0> Derrote Deva
+<B34EC> Derrote Garda
+<B34FC> Derrote Asura
+<B350C> Derrote Asura
+<B351C> Derrote os inimigos
+<B3530> Derrote os inimigos
+<B3544> Derrote os inimigos
+<B3558> Derrote os inimigos
+<B356C!19> Derrote os inimigos
+<B3580!19> Derrote os bandidos
+<B3594!19> Derrote M. Bones
+<B35A8> Personagem
+<B35B4> Grupo
+<B35C0> Equip.
+<B35CC> Ataques
+<B35D8> Forma Were
+<B35E4> Equip.
+<B35F0> Ataques
+<B35FC> Forma Were
+<B3608> Equip.
+<B3614> Ataques
+<B3620> Forma Were
+<B362C> Equip.
+<B3638> Ataques
+<B3644> Forma Were
+<B3650> ATQ mágico
+<B365C> DEF mágica
+<B3668> Todos(s/ STN)
+<B3674> Fugas
+<B368C> Dano inimigo
+<B369C> Não equipável (erro)
+<B36B4!15> Obteve %s!
+<B36D0> Em linha
+<B36DC!11> Escudo tot.
+<B36E8!19> Ajuda a subir %s
+<B36FC!11> Adorno
+<B3708!19> Mov. água+, Cura
+<B371C!11> %s nível %W
+<B3728!11> Sem preço
+<B3734!11> Todos, Cura
+<B3740!11> Todos(XSTN)
+<B374C!15> Nada equipado
+<B375C!31> Trocar o equipamento?
+<B377C> Pode trocar
+<B378C> Ataque físico
+<B37A8> Poder Guardião
+<B37B8> Ataque Were
+<B37C4> Batalhas
+<B37D4> Vitórias
+<B37E0> Fugas
+<B37F0> Werechanges
+<B3800> Were/Guardião
+<B3810> Resultados
+<B3820> Info. do item
+<B382C> Usar item
+<B3838> Crescente
+<B3844> Decrescente
+<B3850> Personalizado
+<B385C> Por nível
+<B3868> Por magia
+<B3874> Por velocidade
+<B3880!11> (Guardião)
+<B388C!15> Ver página 2
+<B389C!15> Ver página 1
+<B38AC!15> Dano total
+<B38BC!15> Itens atuais
+<B38CC!59> %s já está no máximo. Escolha outro personagem.
+<B3908!47> %s não pode usar. Escolha outro personagem.
+<B3938!31> Escolher este personagem?
+<B3958!31> O atributo aumentou.
+<B3978!19> Escolha personagem
+<B398C!19> Escolha personagem
+<B39A0!11> Selec. item
+<B39AC!11> Escolha um
+<B39B8!11> personagem.
+<B39C4!15> Trocar com
+<B39D4!19> Nada usável
+<B39E8!19> Nada usável
+<B39FC> Equipamento
+<B3A08> Ataques
+<B3A14> Forma Were
+<B3A20> Som
+<B3A2C> Efeitos sonoros
+<B3A3C> Animações
+<B3A50> Legendas
+<B3A60> Girar câmera
+<B3A74> Vibração
+<B3A80> Só 1 vez
+<B3A8C!11> Capítulo 1
+<B3A98!11> Capítulo 2
+<B3AA4!11> Capítulo 3
+<B3AB0!11> Capítulo 4
+<B3ABC> Esp. Sonhos
+<B3ACC> T. da Sorte
+<B3ADC> Cav. do Tigre
+<B3AE8> Cav. do Lótus
+<B3AF4> Labirinto
+<B3B00> Labirinto
+<B3B0C> Cav. da Névoa
+<B3B18> Vento Negro
+<B3B28> Vento Negro
+<B3B38> Ilha do Falcão
+<B3B44> Refúgio Ko
+<B3B50> Cerejeiras
+<B3B60> Cerejeiras
+<B3B70> Refúgio Ko
+<B3B7C> Rio do Lodo
+<B3B88> Rio do Lodo
+<B3B94> Refúgio Ko
+<B3BA0> Vento Negro
+<B3BB0> Vento Negro
+<B3BC0> Refúgio Ko
+<B3BCC> Mt. da Névoa
+<B3BDC> Mt. da Névoa
+<B3BEC> Mt. Nuvens
+<B3BF8> Mt. Nuvens
+<B3C04> Pico do Elmo
+<B3C10> Vento Negro
+<B3C20> Vento Negro
+<B3C30> Vento Negro
+<B3C40> Rio do Lodo
+<B3C4C> Mt. Nuvens
+<B3C58> Pico do Elmo
+<B3C64> Refúgio Ko
+<B3C70> Pen. Dragão
+<B3C80> Vento Negro
+<B3C90> Refúgio Ko
+<B3C9C> Vento Negro
+<B3CAC> Pen. Dragão
+<B3CBC> Refúgio Ko
+<B3CC8> Desf. Morto
+<B3CD4> Pen. Dragão
+<B3CE4> Refúgio Ko
+<B3CF0> Tempestade
+<B3CFC> Tempestade
+<B3D08> Ilha do Falcão
+<B3D14> Rio do Lodo
+<B3D20> Rio do Lodo
+<B3D2C> Pico de Gelo
+<B3D38> Pico de Gelo
+<B3D44> Pico de Gelo
+<B3D50> Mt. Infinito
+<B3DA0> Prólogo
+<B3DAC> Capítulo 1
+<B3DB8> Capítulo 2
+<B3DC4> Capítulo 3
+<B3DD0> Capítulo 4
+<B3DDC!11> Ocupado
+<B3DE8!11> Novos dados
+<B3DF4!11> Os dados
+<B3E00!11> corrompidos
+<B3E0C!11> Mapa geral
+<B3E18!11> Pré-batalha
+<B3E24!15> Em evento
+<B3E34!11> Em batalha
+<B3E40!11> Medalhas
+<B3E4C!19> MEMORY CARD %W
+<B3E60> MEMORY CARD 1
+<B3E74> MEMORY CARD 2
+<B3E88> MEMORY CARD 1
+<B3E9C> MEMORY CARD 2
+<B3EB0> Ouvir músicas
+<B3EBC> Ver vídeos
+<B3EC8> Efeitos sonoros
+<B3ED8> A manhã em que Sanzo parte em viagem. Cheia de empolgação e expectativa.
+<B3F30> Prepare-se para a batalha! Cordas e shitarr deixam o ar eletrizante.
+<B3F74> A música de viagem de Sanzo. Bons e maus momentos, todos ficarão na memória.
+<B3FBC> Tema da loja. Um som levemente chinês.
+<B3FEC> Tema do boticário. Também tem um toque chinês.
+<B402C> Tema do dojô. Qualquer semelhança com outra música é pura imaginação sua.
+<B4080> Tema da mesa de cartas. Um som mais adulto.
+<B40B0> Tema do Posto. Animado, mas bem relaxante.
+<B40E4> Tema do ferreiro. Feito no ritmo do martelo e da tenaz.
+<B412C> Canção da vitória. Um momento de alívio em meio à pressão da aventura.
+<B4174> Réquiem da derrota. Leva à cena de fim de jogo, por isso é sombrio e triste.
+<B41C4> Tema de Son Goku. Baseado na imagem do Goku forte e despreocupado.
+<B4214> A batalha contra Taurus. A imagem da presença esmagadora de Taurus.
+<B425C> Uma melodia para quando algo estranho, misterioso ou duvidoso está acontecendo.
+<B42B0> Uma melodia para quando o grupo está num lugar novo e estranho ou diante de magia.
+<B4304> Baseado na imagem positiva do grupo unido para derrotar o inimigo.
+<B4354> Tema de Chin Genshi. Será que ele é tão avoado quanto parece?
+<B4398> Um som tenso, baseado na imagem de Sanzo lutando contra demônios ferozes.
+<B43E8> A batalha final. O clímax da história. A luta pela paz do mundo inteiro.
+<B443C> Melodia de uma rua movimentada. Crianças brincando, vendedores gritando, alegre e animada.
+<B4494> Uma melodia triste. Na verdade, um arranjo de uma das candidatas a música de abertura.
+<B44E4> Uma melodia para momentos cômicos. Eles trazem risadas a uma jornada longa e cansativa.
+<B4538> Melodia do amor. Também usada quando o grupo está totalmente seguro.
+<B4584> Uma melodia para quando Sanzo descobre seu passado. Será capaz de lidar com isso?
+<B45D8> Pela Verdade, pelo Bem e pela Justiça!
+<B45F8> O tema do mal... Esses caras são maus, muito maus. Estão tramando algo terrível.
+<B4650> O problema foi resolvido e a paz voltou. A calmaria depois da tempestade.
+<B46A0> A melodia das aparições da Senhora Kannon e dos Guardiões.
+<B46E4> Uma melodia para quando é preciso tomar uma decisão difícil. Parecida com o tema de Deva.
+<B4738> Lançados no Abismo, Sanzo e o grupo enfrentam o verdadeiro inimigo. Um clima sinistro.
+<B4794!11> Voz #%3W
+<B47A0!27> {e}ML00003Escolha um número.
+<B47BC> Boa viagem!
+<B47C8> Rumo ao Oeste!
+<B47D8> A jornada de Sanzo
+<B47E8> O Grande Macaco!
+<B47F8> Chega o Touro!
+<B4808> Melodia misteriosa
+<B481C> Mundo estranho
+<B482C> Hino de batalha
+<B483C> Velho engraçado
+<B484C> Aqui há demônios
+<B4860> Até a morte
+<B4870> Ruas agitadas
+<B4884> A tragédia chega.
+<B4898> Dias felizes
+<B48A4> Amor verdadeiro
+<B48B0> Meditação
+<B48BC> Melodia dos campeões
+<B48D0> O mal chega
+<B48DC> A tempestade cai
+<B48F0> O poema dos céus
+<B4908> Decisões, decisões
+<B4920> O abismo do inferno
+<B4934!43> {e}ML00111Escolha a música que quer ouvir.
+<B4960> Prólogo (M)
+<B4970> Capítulo 1 (M)
+<B4980> Capítulo 2 (M)
+<B4990> Capítulo 3 (M)
+<B49A0> Capítulo 4 (M)
+<B49B0> Epílogo (M)
+<B49C0> Prólogo (F)
+<B49D0> Capítulo 1 (F)
+<B49E0> Capítulo 2 (F)
+<B49F0> Capítulo 3 (F)
+<B4A00> Capítulo 4 (F)
+<B4A10> Epílogo (F)
+<B4A20> Final ruim
+<B4A2C!43> {e}ML00003Escolha o vídeo que quer ver.
+<B4A58!99> {e}ML00003Parabéns por terminar o jogo. Aqui vai um presentinho meu. Espero que goste!
+<B4ABC!39> {e}ML00003Mal posso esperar para te ver!
+<B4AE4> Treino
+<B4AF0> Iniciante
+<B4AFC> Avançado
+<B4B08> Iniciante
+<B4B14> Avançado
+<B4B20!11> Entregar %s
+<B4B2C!11> Entregar %s
+<B4B38!23> Nenhum serviço agora.
+<B4B50!27> Certo! Eis os serviços!
+<B4B6C!11> Entregar %s
+<B4B78!15> Obteve %s!
+<B4B88> Comprar medalhas
+<B4B94> Trocar
+<B4BA0!15> Em andamento!
+<B4BB0!79> O objetivo é chegar o mais perto possível de 9 na casa das unidades.{n}
+<B4C00!59> Há 4 montes. Aposte até 50 medalhas por monte.{n}
+<B4C3C!91> Feitas as apostas, sai a segunda carta e você decide se quer uma terceira.{n}
+<B4C98!51> Quando terminar, é a vez da banca.{n}
+<B4CCC!39> Depois, decide-se o vencedor.{n}
+<B4CF4!95> Se ganhar, recebe o que apostou. Se perder, perde essa mesma quantia.{n}
+<B4D54!95> Seus pontos são o dígito das unidades da soma das suas cartas.{n}
+<B4DB4!43> Estes combos multiplicam a aposta:{n}
+<B4DE0!43> 1) Sanzo + PERS. + seu WERE: aposta x10{n}
+<B4E0C!27> 2) 3 Guardiões: aposta x5{n}
+<B4E28!47> 3) Guardião + PERS. + seu WERE: aposta x3{n}
+<B4E58!35> 4) PERS. + seu WERE: aposta x2{n}
+<B4E7C!75> Se Sanzo sair sem combo, o total do monte até ali vira 0.{n}
+<B4EC8!47> No empate, a banca devolve as apostas.
+<B4EF8!11> Total ant.
+<B4F04!11> Ganhas
+<B4F10!11> Perdidas
+<B4F1C!11> Novo total
+<B4F28!63> {e}MR00105Quantas quer? O máximo é 9990.
+<B4F68!43> {e}MR00105Tem certeza de que quer trocar?
+<B4F94!15> Item atual
+<B4FA4!11> Item novo
+<B4FB0!15> Não equipável
+<B4FC0!15> Equip. atual
+<B4FD0!11> Equip. novo
+<B4FDC!23> Está bom assim?
+<B4FF4!27> Onde vai equipar isto?
+<B5010!35> {e}MR00088Qual pergaminho deseja?
+<B5034!51> {e}MR00088Você já tem demais. Não precisa de mais.
+<B5068!39> Certo. Vou pôr no seu baú.
+<B5090!27> {e}MR00102Como posso ajudar?
+<B50AC!15> Nível da arma
+<B50BC!35> %s sofreu %W pontos de dano.
+<B50E0!11> Nível de %s
+<B50EC!71> {e}MR00104Sua arma já está no máximo. Não dá para melhorar.
+<B5134!11> Pergaminhos
+<B5140!19> Sair do templo
+<B5154!19> Habilidade exigida
+<B5168!23> {e}MR00088O que houve?
+<B5180!59> {e}MR00088Volte sempre. Os anjos estão com você.
+<B51BC> Prólogo
+<B51C8> Capítulo 1
+<B51D4> Capítulo 2
+<B51E0> Capítulo 3
+<B51EC> Capítulo 4
+<B51F8> Epílogo
+<B521C!15> Mudando p/ %s
+<B522C!15> Mudando p/ %s

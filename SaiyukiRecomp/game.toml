@@ -1,0 +1,73 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Saiyuki - Journey West"
+id = "SLUS-01381"
+players = 2
+exe = "disc/SLUS_013.81"
+disc = "disc/Saiyuki - Journey West (PT-BR).cue"   # o exe tem o código traduzido: só roda com o disco PT-BR
+load_address = "0x80010000"
+entry_pc = "0x8009F684"
+text_size = "0x000DC000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Saiyuki - Journey West (USA).bin"
+cue_name = "Saiyuki - Journey West (USA).cue"
+boot_exe = "SLUS_013.81"
+known_sizes = [522226320]
+known_md5 = [
+  "244a088eb3dfba34df124826dcc4bdb9",
+]
+known_sha1 = [
+  "c945fb365b6e1407ce681d2fae64c6a29f4cb61c",
+]
+known_crc32 = [
+  "b9e0892c",
+]
+
+[recompiler]
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "build/generated/game"
+strict = true
+# 60 fps (mod saiyuki.remaster / feature fps60): entrada do GsDrawOt
+# Texto em HD: 0x80014D68 (letra 8x12) e 0x80014CBC (letra 8x8)
+mod_function_entry_funcs = ["0x800A8D48", "0x80014D68", "0x80014CBC"]
+
+[runtime]
+window_title = "Saiyuki - Journey West Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+# Baseline do remaster (o jogador muda tudo no launcher / settings.toml)
+internal_resolution = "4x"
+texture_filtering = "stable"
+antialiasing = true
+fmv_filter = "bicubic"
+antialiasing_mode = "fxaa_hq"
+dithering = "fine"
+geometry_correction = true
+perspective_texturing = true
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "4062c0cf8c9c165e12c91e4b0fc6bbba57d9d3ce187a2e4fec133e89dfde6ef6"
+
+# Widescreen (ativado pelo mod saiyuki.remaster / feature widescreen)
+[widescreen]
+hud_sprt_squash = true
+auto_ui_squash = true
+gte_game_mode = true
+nw_backdrop = true

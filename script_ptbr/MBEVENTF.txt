@@ -1,0 +1,280 @@
+# MBEVENTF.DAT - 66 eventos. Traduza apenas o texto depois de '> '. Nao mexa nas tags <slot.idx>.
+#### SLOT 000  livre=11735 bytes
+<000.000> Um conselho!
+<000.001> Depois de cruzar aquela ponte, derrube-a no vale.
+<000.002> Eles terão que dar a volta. Isso vai te dar algum tempo.
+<000.003> Cuidado para não derrubá-la antes de cruzar.
+<000.004> Certo.
+#### SLOT 001  livre=11641 bytes
+<001.000> Ah, e tem um baú de tesouro. Você também pode abri-lo.
+<001.001> Você disse baú de tesouro? O que tem dentro?
+<001.002> Não sei. Mas cuidado, você não tem muito tempo. Os monstros estão vindo!
+<001.003> Sim, preciso ter cuidado.
+#### SLOT 002  livre=11818 bytes
+<002.000> Você também deve conseguir tirar o selo desta pedra.
+<002.001> Depressa, venha quebrar o encanto.
+<002.002> Aí poderei me livrar desta pedra.
+<002.003> Tenha paciência, já estou chegando!
+#### SLOT 003  livre=11760 bytes
+<003.000> Nunca lutei antes. Preciso ter cuidado.
+<003.001> Se o HP da Sanzo chegar a 0, o jogo acaba.
+<003.002> Porém, se você salvar o jogo, pode recomeçar do ponto salvo.
+<003.003> Para salvar, entre no modo de cursor livre e aperte START. Um menu vai aparecer.
+#### SLOT 004  livre=11343 bytes
+<004.000> Escute! Tenho uma arma secreta. Posso usar Werechange!
+<004.001> Werechange... A forma que você tinha antes, na pedra?
+<004.002> Sim, se usar Werechange, assumo aquela forma!
+<004.003> Na forma Were, esmago esses insetos.
+<004.004> Quando o Son Goku e os outros usam Werechange, assumem a Forma Were.
+<004.005> Os Were têm habilidades especiais poderosas. Elas custam pontos.
+<004.006> Quando o Medidor Were chega a 0, os Were voltam à forma humana.
+<004.007> Na Forma Were, escolher Werechange faz voltar à forma humana.
+#### SLOT 005  livre=11684 bytes
+<005.000> Que felicidade! Enfim achei alguém que não tem medo, mesmo eu sendo um monstro.
+<005.001> Não vou falhar aqui! Vou protegê-la.
+<005.002> Personagens que lutam com você sem ser do grupo são chamados de Convidados.
+<005.003> Você não controla os Convidados. Porém, eles lutam contra o inimigo sozinhos.
+#### SLOT 006  livre=12045 bytes
+<006.000> (Were!?! Eles são Were!)
+#### SLOT 007  livre=11532 bytes
+<007.000> Então, vejamos...para chamar um Guardião...
+<007.001> Escolho Invocar e depois o Guardião que eu quiser. Parece fácil.
+<007.002> A Sanzo pode usar Invocar. Este comando chama Guardiões em troca de MP.
+<007.003> Por 3 turnos, o Guardião ajuda o grupo.
+<007.004> Quanto mais perto da Sanzo estiver o companheiro, mais eficaz é a ajuda.
+<007.005> A Sanzo também pode usar o poder do Guardião para fazer um ataque próprio.
+<007.006> Se a Sanzo for enfeitiçada ou petrificada, o Guardião volta ao Cajado.
+#### SLOT 008  livre=11957 bytes
+<008.000> Ha ha ha ha. Agora vocês vão provar do meu poder!
+<008.001> Tomem isto!
+#### SLOT 009  livre=11896 bytes
+<009.000> Gwahahahaha! Isso vai ser divertido! Para mim, pelo menos!
+<009.001> Para vocês não vai ser nada agradável!
+<009.002> Nem vou sentir seus golpes depois que sentirem meu IronRing.
+#### SLOT 010  livre=11974 bytes
+<010.000> Como uns vermes como vocês me feriram?
+<010.001> Vão pagar por isso com a vida!
+#### SLOT 011  livre=12008 bytes
+<011.000> Para limpar as manchas de sangue..
+<011.001> Preciso ficar ao lado delas e usar o comando Usar.
+#### SLOT 012  livre=11827 bytes
+<012.000> Aah, aah, aah....
+<012.001> Que calor. Sinto minhas forças sumindo.
+<012.002> Se ficarmos muito tempo aqui, vamos todos morrer.
+<012.003> Por causa do calor extremo, cada personagem sofre 10 pontos de dano por turno.
+#### SLOT 013  livre=11619 bytes
+<013.000> Ufa! Por que isso tinha que acontecer com a gente?
+<013.001> Rei Kobi, vai se arrepender de me transformar em pedra.
+#### SLOT 014  livre=11759 bytes
+<014.000> É estranho lutar com um oponente igual a mim.
+<014.001> Para um impostor, você tem coragem de dizer essas coisas.
+<014.002> Não imite minha voz também! Está me irritando.
+#### SLOT 015  livre=11844 bytes
+<015.000> Vou dar uma lição neste impostor!
+<015.001> Você é que está fingindo ser eu. Vai me pagar!!
+<015.002> Aaaaaaaa! Você está me deixando bravo!
+#### SLOT 016  livre=11705 bytes
+<016.000> Eca! É como bater na minha própria cabeça!
+<016.001> Logo vai acabar, então também não precisa se preocupar com isso.
+<016.002> Porque vou rachar sua cabeça agora mesmo!
+<016.003> Quero ver você tentar!
+#### SLOT 017  livre=11706 bytes
+<017.000> Ei, você! Se vai me imitar, devia fazer um trabalho melhor.
+<017.001> A verdadeira eu é um trilhão de vezes mais fofa que você.
+<017.002> Você só pode ser cega! Ou burra.
+<017.003> Vou te mostrar quem é burra.
+#### SLOT 018  livre=11751 bytes
+<018.000> Está tentando se passar por mim? Não sou tão feio assim!
+<018.001> Se vai ser como eu, não devia ser tão convencido.
+<018.002> Continue falando, moleque, só está cavando um buraco maior.
+<018.003> Quem vai parar nesse buraco é você!
+#### SLOT 019  livre=11778 bytes
+<019.000> Afinal, por que esses caras estão se passando por nós?
+<019.001> Nós é que devíamos perguntar isso. Que grosseria!
+<019.002> Não tente falar como a gente. Me dá nos nervos.
+#### SLOT 020  livre=11908 bytes
+<020.000> Nunca imaginei que me seguiriam até minha caverna.
+<020.001> Acho que vou ter que castigá-los.
+<020.002> Contemplem o poder do relâmpago!
+#### SLOT 021  livre=11816 bytes
+<021.000> Ai! Como ousam ser tão grosseiros comigo.
+<021.001> Crianças tolas! Atacaram minha esposa. Agora não haverá piedade.
+#### SLOT 022  livre=11753 bytes
+<022.000> Uhhh!
+<022.001> Meu amor, você está bem?
+<022.002> É só um arranhão. Não se preocupe.
+<022.003> Como ousam ferir meu marido? Não sairão vivos!
+#### SLOT 023  livre=11990 bytes
+<023.000> Vocês são bem bons.
+<023.001> Hora de falar sério.
+#### SLOT 024  livre=11964 bytes
+<024.000> Eu não queria mesmo fazer isto com gente tão grosseira.
+<024.001> Mesmo assim, deixem-me mostrar do que sou capaz.
+#### SLOT 025  livre=11927 bytes
+<025.000> Eu os subestimei. Apsara, vamos voltar para casa.
+<025.001> Vá na frente. Vou dar uma lição nesses grosseiros.
+<025.002> Entendo. Deixo com você.
+#### SLOT 026  livre=11901 bytes
+<026.000> Ai! Isso dói! Vou para casa!
+<026.001> Você está bem? Quer que eu vá junto?
+<026.002> Tome cuidado aqui!
+<026.003> Vou vingar você. Espere por mim em casa!
+#### SLOT 027  livre=11778 bytes
+<027.000> O que está fazendo?! Ousa me tocar!
+<027.001> Fique aí mesmo! Vou te fazer em pedaços.
+#### SLOT 028  livre=11489 bytes
+<028.000> Ryorin, o que está fazendo? Sou seu futuro marido!
+<028.001> Quem é meu futuro marido?!
+<028.002> Não precisa ter vergonha. Nosso destino...
+<028.003> Gente como você não entende nem quando explicam!
+#### SLOT 029  livre=11884 bytes
+<029.000> Nossa, vocês são mais fortes do que eu pensava. Gostei.
+<029.001> Vocês merecem meu esforço.
+#### SLOT 030  livre=11785 bytes
+<030.000> O que está fazendo, seu idiota!
+<030.001> Fique aí mesmo! Vou te fazer em pedaços.
+#### SLOT 031  livre=11489 bytes
+<031.000> Ryorin, o que está fazendo? Sou seu futuro marido!
+<031.001> Quem é meu futuro marido?!
+<031.002> Não precisa ter vergonha. Nosso destino...
+<031.003> Gente como você não entende nem quando explicam!
+#### SLOT 032  livre=11916 bytes
+<032.000> Aquele ao lado da cabaça é quem a controla!
+<032.001> Se derrotarmos aquele, ao menos não seremos sugados pela cabaça.
+#### SLOT 033  livre=11607 bytes
+<033.000> Como vamos evitar um vento tão forte?
+<033.001> Sabe, aquele vento bateu nas pedras e parou.
+<033.002> Quanto mais gente na pedra com escrita, mais pedras sobem.
+<033.003> Então, se avançarmos atrás das pedras até o Windy, podemos vencê-lo.
+#### SLOT 034  livre=11153 bytes
+<034.000> Espero que a gente possa ajudar.
+<034.001> Com certeza vão poder!
+<034.002> Ah, lembra aquilo que treinamos? Vamos fazer!
+<034.003> Eu atiro uma flecha no vilão que você estiver enfrentando.
+<034.004> Aí, se a flecha acertar, eu ataco com a espada e o corto.
+<034.005> Chamamos de ataque Eight Star. Parece forte, né?
+<034.006> Se der certo...
+#### SLOT 035  livre=11905 bytes
+<035.000> Minha magia não é como a dos outros. Cuidado!
+<035.001> Vento! Destrua meus odiados inimigos!
+<035.002> StunWind!
+#### SLOT 036  livre=12116 bytes
+<036.000> ???
+<036.001> ???
+<036.002> ???
+#### SLOT 037  livre=12056 bytes
+<037.000> Um Wind Crystal......Não sabia que ainda havia um por aí!
+<037.001> Não pense que o StunWind é tudo o que sei. Sou capaz de muito mais!
+#### SLOT 038  livre=11677 bytes
+<038.000> Ha ha ha. Vocês parecem jovens cheios de energia!
+<038.001> São jovens e fortes. Então, se eu bloquear seus encantos, não vão reclamar, né?
+<038.002> E, já que não podem usar encantos, posso muito bem pegar um pouco da sua magia!
+<038.003> Sintam meu poder! MagicSink!
+#### SLOT 039  livre=11813 bytes
+<039.000> Ora, vamos. Deviam tratar os idosos com mais gentileza!
+<039.001> Vou mostrar o que acontece quando subestimam a sabedoria da idade!
+#### SLOT 040  livre=11921 bytes
+<040.000> A Sanzo continua sendo a Sanzo, mesmo transformada em tigre.
+<040.001> Mesmo que ela nos ataque, não revidem.
+<040.002> Cuidado! Se matarem a Sanzo, acabou tudo!
+#### SLOT 041  livre=11739 bytes
+<041.000> Aaaah.
+<041.001> Sanzo, sou eu, a Ryorin.
+<041.002> Não adianta. Só nos resta derrotar o mago.
+<041.003> Nunca vou te perdoar por fazer isso com a Sanzo.
+#### SLOT 042  livre=12150 bytes
+<042.000> ????
+<042.001> ????
+#### SLOT 043  livre=11576 bytes
+<043.000> Senhora Nagini, por que tenho que lutar com você?
+<043.001> Não desejo falar com uma traidora.
+<043.002> Ao menos morra como uma Filha dos Dragões.
+<043.003> Eu, uma traidora?
+<043.004> Não entendo! Senhora Nagini, por quê...
+#### SLOT 044  livre=11785 bytes
+<044.000> O que está fazendo, seu idiota!
+<044.001> Fique aí mesmo! Vou te fazer em pedaços.
+#### SLOT 045  livre=11489 bytes
+<045.000> Ryorin, o que está fazendo? Sou seu futuro marido!
+<045.001> Quem é meu futuro marido?!
+<045.002> Não precisa ter vergonha. Nosso destino...
+<045.003> Gente como você não entende nem quando explicam!
+#### SLOT 046  livre=11973 bytes
+<046.000> Passei anos planejando esta armadilha!
+<046.001> Até quando acham que vão conseguir evitá-la?
+#### SLOT 047  livre=11963 bytes
+<047.000> Vocês são mais fortes do que eu esperava. Gostei!
+<047.001> Vou mostrar o que poucos já viram. Firebomb!
+#### SLOT 048  livre=12116 bytes
+<048.000> ???
+<048.001> ???
+<048.002> ???
+#### SLOT 049  livre=12116 bytes
+<049.000> ???
+<049.001> ???
+<049.002> ???
+#### SLOT 050  livre=11733 bytes
+<050.000> Ryorin! Dedico esta batalha a você e ao nosso amor!
+<050.001> Como ele consegue ser tão avoado numa hora tensa dessas!
+#### SLOT 051  livre=11758 bytes
+<051.000> Sanzo! Como prova da minha devoção, dedico esta batalha a você!
+<051.001> Aaahh...O que eu devo dizer a isso?
+#### SLOT 052  livre=11720 bytes
+<052.000> A bola sai daquela cabeça de dragão ali.
+<052.001> As pontezinhas que ligam os corredores longos sobem e descem.
+<052.002> Você tem que prever bem o caminho da bola antes de se mexer.
+#### SLOT 053  livre=11896 bytes
+<053.000> Desde o Refúgio Chin vocês vivem me atrapalhando.
+<053.001> Agora vou pagar por toda a humilhação!
+#### SLOT 054  livre=11976 bytes
+<054.000> É, vocês tiveram sorte no Rio do Lodo.
+<054.001> Esperem só, vou dar o troco completo!
+#### SLOT 055  livre=11955 bytes
+<055.000> Espero por este dia desde que me expulsaram do Castelo Pteron!
+<055.001> Desta vez não vão escapar da minha armadilha!
+#### SLOT 056  livre=11922 bytes
+<056.000> Agora entendo por que meus lacaios não os derrotaram.
+<056.001> Porém, vocês cometeram um grande erro.
+<056.002> Que foi... me deixar furioso!!!
+#### SLOT 057  livre=11403 bytes
+<057.000> Como ousa roubar os bens de um hóspede! É imperdoável para um filho meu.
+<057.001> Como ousa me envergonhar! Se acha que vai sair impune...
+<057.002> Ah, não me faça rir. Você passou de rei a servo de uma sacerdotisa!
+<057.003> Além disso, sempre achei que você ser meu pai foi um erro.
+<057.004> Eu vou matá-lo!
+#### SLOT 058  livre=11307 bytes
+<058.000> Mãe, por que você está aqui?
+<058.001> É meu dever de mãe cuidar do meu filho.
+<058.002> Isso, e estou em dívida com esta sacerdotisa.
+<058.003> Volte! Eu acalmo seu pai.
+<058.004> Desculpe, não posso!
+<058.005> Meu futuro depende disso!
+<058.006> Desculpe, mãe.
+<058.007> Por quê? Onde foi que eu errei?
+#### SLOT 059  livre=11827 bytes
+<059.000> Vocês podem ser fortes, mas, comparados a nós, são fracotes!
+<059.001> Sabe, não gosto de ser obrigado a lutar com quem é mais fraco que eu.
+<059.002> Mas vocês não me deixam escolha.
+#### SLOT 060  livre=12042 bytes
+<060.000> Você cresceu.
+<060.001> Do que está falando?
+<060.002> Não, nada. Esqueça o que eu disse.
+#### SLOT 061  livre=12148 bytes
+<061.000> ?????
+<061.001> ?????
+#### SLOT 062  livre=12110 bytes
+<062.000> ?????
+<062.001> ?????
+<062.002> ?????
+#### SLOT 063  livre=12148 bytes
+<063.000> ?????
+<063.001> ?????
+#### SLOT 064  livre=12007 bytes
+<064.000> Bom, quero voltar logo para o Senhor Asura.
+<064.001> Então vou acabar com esta luta rápido.
+<064.002> Venha, Eagle Strike!
+#### SLOT 065  livre=11737 bytes
+<065.000> A maioria dos humanos não chegaria tão longe.
+<065.001> Honro vocês por suas conquistas.
+<065.002> Mas, ao ver sua insolência, sinto vontade de abençoá-los.
+<065.003> De abençoá-los com dor total e morte súbita.

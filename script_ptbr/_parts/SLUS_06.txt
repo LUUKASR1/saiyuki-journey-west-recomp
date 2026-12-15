@@ -1,0 +1,402 @@
+<CABD8> {e}MR00106Para facilitar, vou dar um exemplo.
+<CAC10> {e}MR00106Digamos que você aceite um serviço de entrega.
+<CAC44> {e}MR00106Você leva a encomenda à cidade indicada. Alguém vai estar esperando.
+<CAC94> {e}MR00106Entregue o pacote a essa pessoa.
+<CACC0> {e}MR00106Depois, volte à cidade onde pegou o serviço e receba o pagamento.
+<CAD10> {e}MR00106Há bandidos por aí, então com certeza vocês serão atacados às vezes. Cuidado!
+<CAD6C> {e}MR00106Quanto mais o serviço paga, maior a chance de sofrer ataques.
+<CADBC> {e}MR00106Então não aceite nada que esteja além da sua capacidade!
+<CADFC> {e}MR00106Os outros serviços são basicamente iguais.
+<CAE28> {e}MR00106Você fica sabendo do serviço antes de decidir se aceita ou não.
+<CAE74> {e}MR00106E não esqueça de voltar para receber!
+<CAEA8> {e}MR00106É mesmo? Então vamos parar.
+<CAED0> {e}MR00106O pagamento é %w. Você aceita?
+<CAEFC> {e}MR00106Ótimo! Obrigado.
+<CAF18> {e}MR00106O quê? Não vai aceitar?
+<CAF44> {e}MR00106Você vai se sentir bem ao receber! Aceita?
+<CAF80> {e}MR00106Vá ao Posto de %s e informe o resultado.
+<CAFC0> {e}MR00106Obrigado! Aqui está o pagamento prometido.
+<CAFF4> {e}MR00106Deixei o pagamento no Posto de %s.
+<CB028> {e}MR00106Em geral, você recebe no Posto onde pegou o serviço, mas desta vez eu pago aqui.
+<CB088> {e}MR00106Receio que você esteja com dinheiro demais. Não posso lhe pagar.
+<CB0DC> {e}MR00106Volte depois de gastar um pouco do seu dinheiro. O pagamento estará pronto.
+<CB134> {e}MR00106Você está indo bem! Continue assim.
+<CB15C> {e}MR00106Obrigado. Aqui está o pagamento deste serviço.
+<CB194> {e}MR00105Você levou todos os meus prêmios, agora ninguém quer jogar. A culpa é sua.
+<CB1E8> {e}MR00105Sou o dono desta mesa. Em que posso ajudar?
+<CB224> {e}MR00105Quando cansar de viajar, passe aqui de novo.
+<CB25C> {e}MR00105Isso deve bastar.
+<CB27C> {e}MR00105Não me interesso por pobres. Precisa de ao menos 1.000 moedas para entrar.
+<CB2D8> {e}MR00105Quantas medalhas quer? Vendemos de 10 em 10. Você pode comprar até %s.
+<CB330> {e}MR00105Qual destes prêmios você quer?
+<CB360> {e}MR00105Muito bem, aqui está.
+<CB380> {e}MR00105Precisa de mais medalhas para esse prêmio.
+<CB3B0> {e}MR00105Não tenho mais prêmios!
+<CB42C> {e}MR00105Então não vai fazer nada?
+<CB45C> {e}MR00105Você atingiu o limite de medalhas. Troque algumas por um prêmio e volte.
+<CB4B0> {e}MR00105Sinto muito, mas suas medalhas acabaram. Volte depois de comprar mais.
+<CB508> {e}MR00105Muito bem, que comecem os jogos.
+<CB530> {e}MR00105Vai jogar de novo?
+<CB550> {e}MR00105Não tem jeito. Mesmo assim, você tem que voltar e jogar de novo!
+<CB594> {e}MR00105Quer que eu explique as regras?
+<CB5C0> {e}MR00105Muito bem, vamos começar.
+<CB5E8> {e}MR00105Vocês são bons. Admito a derrota desta vez.
+<CB628> {e}MR00105Acho que sou bom demais para você. Da próxima vez, vou pegar leve.
+<CB688> {e}MR00105Parece que empatamos desta vez, mas na próxima eu ganho!
+<CB6D8> {e}MR00105Quer que eu explique as regras?
+<CB704> {e}MR00105Cada tentativa custa 30 medalhas.
+<CB72C> {e}MR00105Você não tem medalhas suficientes. Compre mais e volte.
+<CB770> {e}MR00105Você decide em qual monte jogar.
+<CB79C> {e}MR00105Ha ha ha ha. Peguei você. Desta vez não escapa.
+<CB7DC> {e}MR00105Vai desistir?
+<CB7F8> {e}MR00105De agora em diante, vou chamar vocês de perdedores.
+<CB824> {e}MR00105Não pode ser! Eu não posso perder!
+<CB84C> {e}MR00105Ha ha ha ha... Moleza.
+<CB874> {e}MR00105Quase me livrei de você. Da próxima vez não erro.
+<CB8B0> {e}MR00105Muito bem, vai de novo?
+<CB8D8> {e}MR00105Certo, vamos continuar.
+<CB8F4> {e}MR00105O mundo das cartas é difícil. Pratique antes de voltar.
+<CB948> {e}MR00105Você limpou a banca. Ainda não pode ir embora!
+<CB980> {e}MR00105Parece que estamos bem equilibrados. Aguardo o nosso próximo jogo.
+<CB9C8> {e}MR00105Vamos continuar?
+<CB9E4> {e}MR00105Então vamos em frente.
+<CBA00> {e}MR00105Não tem jeito. Vamos de novo.
+<CBA2C> {e}MR00102Parece que você acabou de começar a viagem. Vou lhe contar algo importante.
+<CBA88> {e}MR00102Cada elemento tem oito pergaminhos, num total de quarenta.
+<CBAD8> {e}MR00102Mas cada pessoa só pode carregar certo número de pergaminhos. Cuidado.
+<CBB30> {e}MR00102Se o elemento do pergaminho for igual ao seu, ele funciona melhor e você evolui mais.
+<CBB98> {e}ML00001Ou seja, como meu elemento é o fogo, sou melhor com pergaminhos de fogo.
+<CBBEC> {e}MR00102Você é esperto. Por outro lado, se o seu elemento entra em conflito com o pergaminho...
+<CBC4C> {e}ML00000então eles não funcionam tão bem. Têm menos efeito e são mais difíceis de usar.
+<CBCA0> {e}ML00001O elemento do Sanzo é a madeira, então pergaminhos de metal não funcionam tão bem.
+<CBCF0> {e}ML00000Entendi. Agradeço.
+<CBD0C> {e}MR00102Amigos, vou lhes contar algo importante.
+<CBD44> {e}MR00102Lojas como a minha vendem mais que pergaminhos. Vendemos equipamentos também.
+<CBD98> {e}MR00102Há todo tipo de equipamento. Coisas para sacerdotes, adornos, o que quiserem!
+<CBDF8> {e}MR00102Temos grande variedade, então escolham com cuidado.
+<CBE38> {e}ML00003Podemos usar armaduras e elmos, mas o Sanzo não pode.
+<CBE70> {e}MR00102Há anéis, contas e outros equipamentos. Mas só dá para equipar 6 de cada vez.
+<CBED0> {e}ML00004Se tivermos equipamento demais, não poderemos levar pergaminhos e usar magia.
+<CBF28> {e}ML00002Temos que pensar nos encantos que queremos ao nos equipar.
+<CBF6C> {e}ML00000Muito bem, parece que acabamos aqui. Vamos... {n}Hakkai, o que houve?
+<CBFC0> {e}ML00002Está vindo um cheiro delicioso do prédio ao lado.
+<CC004> {e}MR00102Aqui do lado vendem os famosos rolinhos de Yuimen.
+<CC03C> {e}ML02002Preciso provar esses famosos rolinhos. Preciso! Volto já.
+<CC08C> {e}ML04000Eu não sabia que o Hakkai era tão rápido.{n}......
+<CC0C8> {e}ML01001Olha, ele já está voltando! Não acredito. Ele e a comida...
+<CC114> {e}ML00002Na minha busca pelo sabor supremo, devo provar tudo o que puder.
+<CC168> {e}ML00002Vou lembrar o sabor destes rolinhos para poder fazê-los quando quiser.
+<CC1C4> {e}ML01005Então vai poder fazer para mim sempre que eu quiser.
+<CC204> {e}MR00102Ah, falando nisso, um cavalheiro loiro veio à minha loja há pouco...
+<CC25C> {e}MR00102Disse que procurava uma garota parecida com você.
+<CC2A0> {e}MR00102Se tiver um recado para ele, eu passo da próxima vez que ele vier.
+<CC2F0> {e}ML02003Por favor, diga a ele para me deixar em paz.
+<CC328> {e}MR00102Ah, certo. Eu passo o recado.
+<CC354> {e}ML02003Queria que ele simplesmente sumisse.
+<CC380> {e}ML01008Quanto tempo. Está ganhando muito dinheiro?
+<CC3BC> {e}MR00102Bem, Chefe, é graças ao senhor que vivemos assim.
+<CC404> {e}ML00008Já disse para parar de me chamar de chefe..
+<CC434> {e}ML01007Hum, você não tinha largado essa história de Rei?
+<CC468> {e}ML00008Ah, é verdade. O costume é difícil de largar.
+<CC498> {e}ML00000Ah, vocês conhecem este lojista?
+<CC4C4> {e}ML01007Sim, esta mocinha costumava ganhar muito dinheiro para mim.
+<CC508> {e}MR00102Ahh, Senhora Tessen. Isso foi há muito tempo.
+<CC540> {e}ML01008Ela lutava até ficar coberta de sangue.
+<CC578> {e}ML02007Não diga coisas tão horríveis em voz alta.
+<CC5A8> {e}ML03002Q...que pessoa assustadora.
+<CC5CC> {e}MR00102Disse alguma coisa?
+<CC5EC> {e}ML04000Ei, Hakkai. Vamos logo!
+<CC614> {e}ML00003Ei, Sanzo, olha! Não acha esta presilha linda?
+<CC658> {e}MR01000É...combina perfeitamente com você.
+<CC684> {e}ML01011Vocês devem ser bem próximos...falando de presilhas?!
+<CC6C4> {e}ML02003Veio nos importunar de novo? Por que vive se metendo na conversa dos outros?
+<CC720> {e}ML01011Você me trata com tanta frieza. Não sabe como isso me encanta.
+<CC76C> {e}ML01011Permita-me lhe dar esta presilha para lembrar este dia juntos.
+<CC7C0> {e}MR04000Sou sacerdotisa e não acho que uma presilha tão linda seria apropriada.
+<CC818> {e}ML02003Ei, você está deixando ela sem graça. E que história é essa de 'dia especial'?
+<CC868> {e}ML01011Claro que é um dia especial. É o dia 254 desde que nos conhecemos.
+<CC8B0> {e}ML00003Ohh...você está me dando dor de cabeça.
+<CC8DC> {e}ML00010Hum, vocês têm material de costura nesta loja?
+<CC91C> {e}MR00102Com certeza. Temos agulhas, linha, tecido, quase tudo de que precisar.
+<CC970> {e}MR00000Ginrei, você vai costurar alguma coisa?
+<CC9A0> {e}ML01010Suas roupas estão rasgadas. Pensei em consertá-las para você.
+<CC9F0> {e}MR00000O quê? Eu nem tinha percebido.
+<CCA14> {e}ML00009A Ginrei sempre ajudava a mamãe com a costura em casa.
+<CCA58> {e}MR01001Kinrei, e você?
+<CCA78> {e}ML02009Um cavalheiro não faria perguntas que deixam mocinhas sem graça.
+<CCAD0> {e}MR00000Já que ofereceu, vou aceitar.
+<CCB04> {e}ML01010Ótimo. Vou começar agora mesmo.
+<CCB2C> {e}MR00103Ei, vocês não entendem muito de poções, né? Vou explicar algumas coisas.
+<CCB84> {e}MR00103Neste mundo há cinco tipos de males: paralisia, veneno, encanto, pedra e silêncio.
+<CCBE4> {e}MR00103Todos, menos a pedra, passam sozinhos. Mas, para curar rápido, use um remédio.
+<CCC48> {e}MR00103A pedra não tem cura natural. É preciso usar uma poção.
+<CCC98> {e}MR00103Mas lamento dizer que a poção contra pedra acabou.
+<CCCE4> {e}ML00001O quê? Era de esperar que vocês sempre tivessem em estoque.
+<CCD24> {e}ML00000Bem, não há o que fazer. Boticário, agradeço muito a informação.
+<CCD84> {e}MR00103Aqui vai algo que pode ser útil.
+<CCDB8> {e}MR00103Poções de cura e de cura+ restauram HP
+<CCDF0> {e}MR00103Poções de magia e de magia+ restauram MP
+<CCE1C> {e}MR00103Na Índia, há coisas que restauram todo o HP e curam todos os males.
+<CCE70> {e}ML00002Até eu sei disso, Senhor Balconista.
+<CCE98> {e}ML00000Hakkai, o senhor só estava tentando ajudar. Agradeço, senhor.
+<CCEE0> {e}MR00094Geleia chinesa! Venham comprar geleia chinesa!
+<CCF14> {e}MR00103Estou ouvindo o vendedor de geleia chinesa. Querem comprar também?
+<CCF60> {e}ML00003O que é geleia chinesa?
+<CCF80> {e}MR01002É uma geleia bem doce feita de caroço de damasco. Vou comprar um pouco.
+<CCFCC> {e}ML00005Hakkai... {n}Ele é rápido mesmo quando há doces por perto.
+<CD010> {e}ML00002Trouxe geleia para vocês. Aprendi a receita também, então podemos fazer a nossa.
+<CD070> {e}ML01003Que demais! Você vai ser o melhor chef do mundo.
+<CD0B8> {e}ML05001Tá, tanto faz.
+<CD0D0> {e}MR00103Ginrei, você vai? Tem certeza de que vai ficar bem? Você adoece tão fácil.
+<CD124> {e}ML00010Não vou exagerar. Não quero ser um peso.
+<CD15C> {e}MR00103Cuidem bem desta menina.
+<CD198> {e}ML01009Vai ficar tudo bem. Vou ficar do lado dela.
+<CD1E0> {e}ML00004Entendo um pouco de medicina. Costumo dar conta da maioria das doenças.
+<CD234> {e}MR00103É bom saber disso. Bem, cuidem-se.
+<CD268> {e}MR00103Aliás, o senhor está viajando com a sua neta?
+<CD2A8> {e}ML01006É, minha neta choraria se eu não fosse com ela.
+<CD2EC> {e}ML03005Queria que você parasse de dizer essas coisas.
+<CD324> {e}MR00103Se você for com eles, não terei com quem jogar xadrez.
+<CD364> {e}ML01006Não pretendo ficar fora tanto tempo.
+<CD394> {e}ML00006Assim que eu a convencer a parar de viajar, eu volto.
+<CD3D8> {e}ML02005Vovô!!
+<CD3EC> {e}ML03006Cadê o senso de humor... não precisa fazer essa cara assustadora.
+<CD43C> {e}ML02005Eu desisto!
+<CD450> {e}MR00103Ah, que menininhas fofas. Vocês também viajam com eles?
+<CD4A0> {e}ML01009Sim, vamos à Índia encontrar a Senhora Kannon.
+<CD4D8> {e}MR00103Nossa, a Índia. É uma longa viagem!
+<CD500> {e}MR00103Quando voltarem, já serão solteironas.
+<CD538> {e}ML02009A Índia é tão longe assim? Vamos virar solteironas?
+<CD568> {e}ML01010Kinrei... ele deve estar só brincando!
+<CD598> {e}MR00103Estou brincando, vocês vão ser só umas titias.
+<CD5E0> {e}ML02009Não quero ser titia.
+<CD608> {e}ML01010Acho que ele ainda está brincando.
+<CD62C> {e}MR00103É sempre divertido provocar crianças ingênuas como vocês.
+<CD66C> {e}ML02009Chega! Ginrei, vamos embora daqui!
+<CD6A4> {e}MR00103Hahahahaha! Tomem isto. Não queria deixar vocês bravas.
+<CD6E8> {e}MR00103Divida com a sua irmã. É bem doce.
+<CD720> {e}ML01010Bala de maçã... {n}Muito obrigada!
+<CD750> {e}ML00006Ah, é, vocês têm puxa-puxa nesta loja?
+<CD788> {e}MR00103Sim, este puxa-puxa é ótimo para dor de garganta.
+<CD7BC> {e}MR00000Mestre Genshi, está com dor de garganta?
+<CD7E8> {e}ML00006Não, só lembrei que a Kikka adora este puxa-puxa.
+<CD82C> {e}MR00005Mas isso foi quando eu era criança.
+<CD858> {e}ML01006Não quer? Bem, então vou ter que dar para a Ryorin.
+<CD8A4> {e}ML01003Ah, obrigada. Não tinha isto onde eu cresci. A gente enrola e depois come.
+<CD904> {e}MR05005...Ryorin...
+<CD91C> {e}ML01003Sim?
+<CD92C> {e}MR05005Posso pegar um pouco?
+<CD948> {e}ML00000Certo, vamos indo.
+<CD968> {e}MR00096Você, de vestes sacerdotais, espere.
+<CD990> {e}ML04000Sim, em que posso ajudar?
+<CD9B4> {e}MR00096Onde conseguiu esta armadura e este elmo?
+<CD9E8> {e}ML00000Achamos em vários lugares durante a viagem.
+<CDA18> {e}MR00096O quê, não acredito! Vocês reuniram os tesouros do Imperador.
+<CDA64> {e}MR00096Só falta um. E esse não vai ser fácil de conseguir.
+<CDAB0> {e}ML00000Senhor, sabe onde está o último?
+<CDAE4> {e}MR00096Na verdade, ele era meu. Mas...
+<CDB10> {e}MR00096O bando de Taurus invadiu minha casa e o levou à Montanha da Tempestade.
+<CDB70> {e}ML05001Ah, a Montanha da Tempestade, é? Quer que a gente o recupere para você?
+<CDBBC> {e}MR00096Não, não preciso mais dele. Era por causa dele que minha casa vivia sendo roubada.
+<CDC14> {e}ML05001Então, se acharmos, podemos ficar com ele. Tem certeza?
+<CDC50> {e}MR00096Por mim tudo bem. Mesmo assim, não vai ser fácil recuperá-lo.
+<CDCA8> {e}ML00000Agradeço o aviso.
+<CDCDC> {e}ML00003O mestre do dojô do Penhasco da Meia-Noite não é seu neto?
+<CDD18> {e}MR00103Isso mesmo. Ele era incorrigível quando criança.
+<CDD4C> {e}MR00103Odiava o trabalho de casa, então treinou artes marciais. Virou mestre de dojô.
+<CDDA8> {e}ML00005Ouvi algo do seu neto. Ele falou algo sobre a Star Ore...
+<CDDF0> {e}MR00103Star Ore?! É um nome que não ouço há muito tempo.
+<CDE34> {e}ML04000Então o senhor a conhece?
+<CDE58> {e}MR00103Sim, conheço muito bem. Posso ser um velho agora, mas...
+<CDE9C> {e}MR00103Eu era pirata e saqueava o mar do leste. Ora, quando eu era jovem......
+<CDEF0> {e}ML02001Não temos tempo para histórias! Só fale da Star Ore!
+<CDF40> {e}MR00103Que insulto! {n}Não quero mais falar com vocês. Saiam já!
+<CDF84> {e}ML05002Não pode ser! Voltamos só para ouvir sobre a Star Ore.
+<CDFD0> {e}MR00103Não me importa por que vieram. Detesto quem não tem modos.
+<CE018> {e}MR00103Se pensarem bem, talvez tirem algo do que eu disse.
+<CE060> {e}ML05000Algo...será que tem a ver com ele ter sido pirata?
+<CE0B0> {e}ML00000Bem, vamos indo?
+<CE0D4> {e}MR00095Com licença, vim buscar o remédio do meu pai...
+<CE110> {e}ML01009Ginrei, olha! Uma indiana. Uma indiana. Que linda.
+<CE14C> {e}MR03010É falta de educação ficar encarando.
+<CE16C> {e}ML00009Essas roupas são tão exóticas. Queria ter uma. Quero muito.
+<CE1B8> {e}ML01003A Kikka e eu vamos comprar uma para você depois.
+<CE1EC> {e}ML01009Oba! Obrigada! Quero uma vermelha como a dela.
+<CE224> {e}ML03010Mas...isso seria ruim.
+<CE248> {e}ML01005Ginrei, não é hora de ser tímida.
+<CE27C> {e}MR01010Certo, muito obrigada.
+<CE2A0> {e}ML01000De que cor de roupa você gosta?
+<CE2CC> {e}ML01010Eu gosto muito de lilás e azul-celeste.
+<CE2FC> {e}MR00103Ei, moça, espere um pouco!
+<CE320> {e}ML00007Eu? Precisa de algo?
+<CE344> {e}MR00103Quer uma loção para as mãos?
+<CE378> {e}MR00103Se descuidar dos cuidados, a pele fica áspera rapidinho.
+<CE3C8> {e}ML02007Está chamando as mãos de quem de ásperas? Ninguém me insulta impune.
+<CE418> {e}MR00008Tessen, calma. Eu sei muito bem como você é jovem.
+<CE458> {e}ML02007Você também vai me tratar como uma solteirona?
+<CE494> {e}MR03008Ninguém está insinuando isso, sua boba.
+<CE4C0> {e}ML02007Grrrr! Não vai me tratar assim! Que tal um gancho de direita?
+<CE510> {e}MR06008Pare! Ai! Socorro!
+<CE530> {e}ML00005Com licença, pode me dar um frasco dessa loção?
+<CE568> {e}ML00003Eu também quero comprar.
+<CE58C> {e}MR05000(Claro, todas as mulheres acabam comprando a loção.)
+<CE5CC> {e}MR00104Saibam que as armas variam em poder e alcance conforme o tipo.
+<CE620> {e}MR00104Quando melhoramos suas armas, vocês ficam bem mais fortes.
+<CE660> {e}MR00104Mas não podemos fazer nada com o cajado do sacerdote. É sagrado.
+<CE6B0> {e}ML01003O cajado do Sanzo fica mais forte a cada Guardião que achamos.
+<CE6F4> {e}ML00001Então, quanto mais rápido acharmos os Guardiões, mais poderoso o cajado fica.
+<CE74C> {e}MR00104Com licença, posso ver esse elmo?
+<CE77C> {e}ML00000Claro.
+<CE790> {e}MR00104O brilho, o trabalho, a beleza...é este!
+<CE7D4> {e}ML00005Mestre Ferreiro, está tudo bem?
+<CE800> {e}MR00104Este é o elmo do Senhor Bunchu. Ele o usava quando morreu.
+<CE844> {e}MR00104Os Céus decretaram o fim de Shou, mas o Senhor Bunchu continuou lutando.
+<CE898> {e}MR00104Diz a lenda que ele estava destinado a ser Guardião, mas foi punido pelo orgulho.
+<CE8F4> {e}ML03005Que história triste!
+<CE910> {e}MR00104Bunchu receberia no céu o nome de Imperador.
+<CE954> {e}MR00104Seu equipamento era chamado de tesouros do Imperador e acabou espalhado.
+<CE9A4> {e}MR00104Talvez, se acharem todos os tesouros, a alma dele encontre paz.
+<CE9F4> {e}ML00000Bem, já que estamos viajando, podemos juntar os tesouros que acharmos.
+<CEA4C> {e}MR00092Tio, trouxe o que o senhor pediu.
+<CEA7C> {e}MR00104Ora, obrigado! Deixe ali. Depois mando minha esposa com o dinheiro.
+<CEAD8> {e}ML00002Ah, que cheiro divino. É carne mongol?
+<CEB14> {e}MR00104Preciso do corpo em forma para trabalhar. Então ele precisa de muito alimento.
+<CEB6C> {e}ML01002Parece muito bom.
+<CEB8C> {e}ML04005Hakkai! Você está babando!
+<CEBB0> {e}ML05002Ah, desculpe. Não foi de propósito.
+<CEBDC> {e}ML00001Ai, ai. Sanzo, quando acabarmos aqui, vamos comer alguma coisa.
+<CEC2C> {e}ML01004E já que vamos, peça para te ensinarem a fazer isto.
+<CEC70> {e}ML00006Você trabalha mesmo duro. Está tão quente!
+<CECA4> {e}MR00104Bem, é o meu trabalho. Faço isso desde criança, então estou acostumado.
+<CECFC> {e}MR00104E o senhor? Ouvi dizer que vai à Índia. Não está velho demais para isso?
+<CED50> {e}ML01006Do que está falando? Ainda posso ensinar umas coisas a esses filhotes.
+<CEDA8> {e}ML01001Só espero que você aguente o ritmo, velhote.
+<CEDD8> {e}ML02006O quê? Está me chamando de velho, pirralho?!
+<CEE10> {e}ML02003Está quente demais para brigar assim! Deem um tempo!
+<CEE54> {e}MR00108No dojô, vocês podem escolher treino iniciante ou avançado.
+<CEEA0> {e}MR00108E, se mostrarem força suficiente, podem enfrentar o mestre do dojô.
+<CEF04> {e}MR00108Por isso, incentivamos que se aprimorem até alcançar o nosso nível.
+<CEF54> {e}ML00000Agradeço.
+<CEF68> {e}MR00108Lutar com quem é mais fraco não ajuda. Você não aprende.
+<CEFB4> {e}MR00108Busque sempre mais! Armas melhores! Pergaminhos melhores! Adversários melhores!
+<CF008> {e}MR00108O único jeito é seguir em frente. Não fiquem presos na rotina!
+<CF060> {e}ML00001Então não devemos passar muito tempo num lugar só.
+<CF09C> {e}MR00108No fim, o treino serve para preparar vocês para batalhas de verdade.
+<CF0EC> {e}MR00108Aliás, há pouco tempo, uma pessoa loira e bem estranha nos visitou.
+<CF13C> {e}MR00108Ele me acusou de esconder uma garota com uma espada nas costas.
+<CF18C> {e}MR00108Meus alunos e eu demos uma surra nele. Foi muito divertido.
+<CF1CC> {e}MR00108Vejo que no seu grupo há alguém assim.
+<CF210> {e}ML02003Aquele homem! Quando ele vai parar de me seguir?!
+<CF24C> {e}MR00108Estou faminto de tanto trabalhar. A comida está pronta?
+<CF28C> {e}MR00097Sim. Hoje teremos arroz frito.
+<CF2BC> {e}MR00108Ficaria feliz se comessem conosco. É a especialidade da casa.
+<CF314> {e}ML01002Bem, não posso recusar uma especialidade da casa.
+<CF348> {e}ML01002Aceito o convite. Tudo bem para você, não é, Sanzo?
+<CF390> {e}ML00000Bem na hora. Eu também estava com fome.
+<CF3C8> {e}ML00002Já que é uma ocasião tão especial, poderia me dar a receita?
+<CF414> {e}MR00097Ensino com prazer.
+<CF43C> {e}ML01009Mestre! Nós vamos à Índia!
+<CF464> {e}MR00108Índia!? Isso é muito longe...
+<CF488> {e}ML01009Ah, a Ginrei e eu damos conta! Vamos proteger essas pessoas!
+<CF4CC> {e}MR00108Bem, posso garantir a habilidade de vocês.
+<CF4F8> {e}ML00010Não vamos desonrar o seu dojô.
+<CF52C> {e}MR00108Vou rezar pela segurança de vocês!
+<CF554> {e}MR00108Mestre...ouvi dizer que vai viajar. Por favor, me leve junto.
+<CF5A4> {e}ML02006Não seja tolo! O que seria de você se deixasse esta cidade?!
+<CF5F0> {e}ML00006Você não deve descuidar do treino de artes marciais.
+<CF62C> {e}MR00108Sim, senhor. Não pensei nisso. Desculpe.
+<CF664> {e}ML00000(O avô da Senhora Kikka é incrível.)
+<CF698> {e}MR00108Mesmo assim, vai ser bem difícil com duas crianças junto.
+<CF6E0> {e}ML02009Esse cara está chamando a gente de criança. Isso me deixa tão brava.
+<CF720> {e}ML01010Mas nós somos crianças...
+<CF740> {e}ML02009Velho, acha que somos crianças comuns?
+<CF778> {e}ML02009Tome isto!
+<CF78C> {e}MR00108Nem chegou perto.
+<CF7A4> {e}ML06009Hunf!
+<CF7B4> {e}ML03010Kinrei! Ah, acho que não tem jeito.
+<CF7E4> {e}MR00108Ahh, oh, hunf...isso foi excelente.
+<CF814> {e}ML04000Só vi a Ginrei sumir.
+<CF83C> {e}ML00004Ela avançou no Mestre. De perto, acertou 3 vezes no esterno dele.
+<CF88C> {e}ML01001Aí, enquanto ele caía, ela deu duas joelhadas no queixo dele. Ela é boa.
+<CF8DC> {e}ML00003Não adiantou. Ainda não sei o que aconteceu.
+<CF920> {e}ML00000Isso cansou...
+<CF93C> {e}MR00011Não acredito que você vai desistir tão fácil.
+<CF970> {e}MR01011Não posso deixar minha preciosa Ryorin com uma desculpa de homem tão patética.
+<CF9CC> {e}MR01011Você devia desistir logo. Você e a garota não combinam.
+<CFA14> {e}ML02003Sabe, você devia calar a boca!
+<CFA40> {e}MR00011Mas, Ryorin, não fique tão brava! Bem, essa cara também é linda.
+<CFA8C> {e}ML02003Não é da sua conta, mas eu gosto de proteger homens mais fracos que eu!
+<CFADC> {e}ML02003Então não me importo nem um pouco se o Sanzo é fraco!
+<CFB10> {e}ML01003Vamos sair daqui e ir para outro lugar, Sanzo!
+<CFB50> {e}ML00000...Certo...
+<CFB64> {e}MR03011O que está havendo aqui? Não entendi o que acabou de acontecer.
+<CFBAC> {e}MR00108Vocês são bons, mas suas armas claramente não bastam.
+<CFBF0> {e}ML02001Ei, você! Se continuar dizendo essas coisas, vai se arrepender!
+<CFC3C> {e}MR00108Desculpe, desculpe. Quando vejo suas armas, lembro de uma história sobre a arma suprema.
+<CFC98> {e}MR00108Se eu disse coisas desnecessárias e magoei vocês, peço desculpas.
+<CFCE4> {e}ML00000Não se preocupe. Mas me diga, que arma suprema é essa?
+<CFD2C> {e}MR00108Não lembro direito. É um mito que ouvi do meu avô.
+<CFD74> {e}MR00108O mito diz que há um minério capaz de fazer uma arma suprema.
+<CFDC0> {e}ML00000É a Star Ore?
+<CFDE0> {e}MR00108Acho que é esse o nome.
+<CFE0C> {e}MR00108A história toda? Perguntem ao meu avô, boticário da Cidade da Fronteira.
+<CFE6C> {e}ML01000O boticário da Cidade da Fronteira, é? Agradeço!
+<CFEA4> {e}MR00108Ei, por acaso esse é o elmo e a armadura do Imperador?
+<CFEE4> {e}ML00000Ora, sim, são.
+<CFEFC> {e}MR00108São as coisas que vi no meu sonho!
+<CFF34> {e}ML00000Como assim?
+<CFF50> {e}MR00108Na verdade, ontem um homem de cabelo prateado e armadura apareceu no meu sonho.
+<CFFA8> {e}MR00108Disse que se chamava Imperador e que um sacerdote iria ao Templo do Trovão.
+<D0004> {e}MR00108O grupo levaria o elmo, a armadura, a braçadeira e o cristal dele.
+<D0050> {e}ML00003Isso com certeza parece com a gente.
+<D0078> {e}MR00108O homem disse que esperaria no Pico de Gelo. Aí eu acordei.
+<D00BC> {e}ML00000Pico de Gelo?
+<D00D0> {e}MR00004Podemos voltar e encontrar esse Imperador ou ignorar isso e seguir.
+<D0128> {e}ML01001Vamos decidir logo e sair daqui!
+<D0160> {e}MR00106Parece que vocês não estão acostumados a viajar. Vou dar um conselho.
+<D01B8> {e}MR00106Ao sair das lojas, pessoas vão abordar vocês.
+<D01F0> {e}MR00106Às vezes elas dão informações valiosas.
+<D0228> {e}ML00002Então está dizendo que devemos prestar atenção nessas pessoas.
+<D0278> {e}MR00106Sim, mas algumas conversas serão bem inúteis.
+<D02C4> {e}MR00107Ei, mocinha! A gente já não se viu? Quer ir tomar alguma coisa?
+<D0318> {e}ML02003Eu? Nunca te vi antes! Sai de perto de mim, seu bêbado!
+<D035C> {e}MR00107Ai, que medo! Tá, estou soltando. Estou soltando.
+<D039C> {e}MR00107Mas eu já te vi em algum lugar, sim.
+<D03D4> {e}MR00106Você se parece muito com um retrato que vi há pouco.
+<D0410> {e}ML04003O quê? Um retrato?
+<D042C> {e}MR00106Um loiro veio à minha loja outro dia procurando a noiva dele.
+<D0480> {e}ML04003Ah...este desenho...sou eu! Não acredito que ele veio tão longe!
+<D04D0> {e}MR00106Com licença, essa panela nas suas costas. Você é chef?
+<D050C> {e}ML00002Sim, sou. Por que pergunta?
+<D0530> {e}MR00106Desculpe, posso perguntar mais uma coisa? Você é da China?
+<D0570> {e}ML00002Sim...
+<D0580> {e}MR00106Na verdade, meu pai cozinhava no palácio, na China.
+<D05C4> {e}MR00106Lá ele ficou muito exigente. Só comia o que minha mãe fazia.
+<D0620> {e}MR00106Outro dia, minha mãe morreu. Desde então ele não come nada.
+<D066C> {e}ML00002Se a minha comida puder ajudar, farei isso com prazer.
+<D06B0> {e}MR00106Pai, achei um chef da China.
+<D06E0> {e}MR00096Da China? Já aviso: só como arroz frito, rolinhos e carne mongol.
+<D0744> {e}MR00096E, depois do jantar, quero geleia chinesa!
+<D0774!91> {e}ML01002Ho ho ho. Que coincidência! São as receitas que juntei na viagem!
+<D07D0!23> {e}ML01002Aqui está!
+<D07E8!79> {e}MR00096Estes rolinhos...foram fritos na temperatura certa!
+<D0838!91> {e}MR00096O arroz frito tem a pimenta na medida! Esta carne mongol está perfeita!
+<D0894> {e}MR00096Esta geleia chinesa é tão doce que derrete na boca!
+<D08D4!83> {e}MR00096Sou grato por estar vivo. Agradeço aos céus por esta comida.
+<D0928> {e}MR00096Quero que fique com isto.
+<D0950> {e}ML04002Este é o lendário livro de receitas, o Chef's Paradise.
+<D0994> {e}MR00096Há muito tempo, ganhei isto do próprio Imperador. Não preciso mais dele.
+<D09E4> {e}ML04002Vou guardá-lo para sempre. Serei o melhor cozinheiro da China.
+<D0A34> {e}ML00000Onde será que está essa Star Ore?
+<D0A5C> {e}MR00107Você disse Star Ore?
+<D0A80> {e}ML00000Sim, estamos procurando. Dizem que é necessária para fazer a arma suprema.
+<D0ADC> {e}MR00107Se quer um conselho, fique longe dela.
+<D0B18> {e}ML00001Parece que você sabe algo sobre ela! Por favor, conte.
+<D0B5C> {e}MR00107Eu virei este velho bêbado por causa dela.
+<D0B9C!87> {e}MR00107A uns dois dias do porto, a sudeste, há uma ilhota chamada Ceilão.
+<D0BF4> {e}MR00107Meus amigos e eu ouvimos que o minério estava escondido lá e fomos procurar.
+<D0C44> {e}MR00107Só eu voltei para casa. Nunca vou esquecer aquele medo!
+<D0C8C!63> {e}MR00107Agora só esta bebida me salva. Ai.
+<D0CCC> {e}ML00000Parece que ele dormiu.
+<D0CF0> {e}MR00106Quando fica assim, ele não acorda por cerca de um dia.
+<D0D34> {e}ML00004É, mas ouvimos o que precisávamos. Vamos cruzar o oceano e achar esse minério.

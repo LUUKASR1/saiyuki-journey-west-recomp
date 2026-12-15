@@ -1,0 +1,14 @@
+004.002	Yes, if you choose the Werechange, I will take that form!	Yes, if you use the Werechange, I will take that form!
+004.005	Were have very powerful special abilities. The abilities use points.	Were have very powerful special abilities. These abilities cost points.
+004.006	When the Were gauge(upper left corner) reaches 0, they return to human form.	When the Were Gauge reaches 0, the Were return to human form.
+004.007	While in Were form, choosing Werechange allows them to return to human form.	While in Were form, choosing Werechange returns them to human form.
+005.001	I won't mess up here! I will protect him.	I won't mess up here! I will protect her.
+007.002	Sanzo can use the Summon command to call Guardians in exchange for MP.	Sanzo can use Summon. This command calls Guardians in exchange for MP.
+007.005	Also, Sanzo is able to use the Guardian's power to perform an attack of his own.	Also, Sanzo is able to use the Guardian's power to perform an attack of her own.
+011.000	To clean the blood spots...	To clean the blood spots..
+038.003	Feel my power! Power sink!	Feel my power! MagicSink!
+040.001	Even if he attacks us, don't attack him back.	Even if she attacks us, don't attack her back.
+043.004	I don't understand! Lady Nagini, help me...	I don't understand! Lady Nagini, why...
+057.000	How dare you run off like that! That's unforgivable, especially for my son.	How dare you steal a guest's goods! That's unforgivable for a son of mine.
+064.000	Come forth, Eagle Strike!	Well, I want to hurry up and return to Lord Asura.
+064.001		So, I'm gonna finish this fight quickly.

@@ -1,0 +1,405 @@
+<C5738> Cidade Imperial
+<C5748> Rocha do Macaco
+<C5754> Rocha Mac.
+<C5760> Mt. Vento Negro
+<C5770> Refúgio Ko
+<C577C> Ilha do Falcão
+<C5788> Refúgio Chin
+<C5794> Fonte da Graça
+<C57A4> F. da Graça
+<C57B0> Rio do Lodo
+<C57BC> Pl. Cerejeiras
+<C57CC> Cerejeiras
+<C57D8> Colina da Lua
+<C57E4> Colina da Lua
+<C57F0> Cidade Infiel
+<C5800> Mt. da Névoa
+<C5810> Mt. Névoa
+<C581C> Pico do Elmo
+<C5828> Mt. Nuvens
+<C5834> Mt. do Planalto
+<C5848> Planalto
+<C5854> Pico do Vento
+<C5860> Cid. Estalagens
+<C586C> Mt. do Infinito
+<C5880> Mt. Infinito
+<C5890> Cherchen
+<C589C> Pen. do Dragão
+<C58AC> Desf. do Morto
+<C58BC> Desf. Morto
+<C58C8> Cid. Pinheiros
+<C58D4> Mt. Tempestade
+<C58E4> Mt. Tempest.
+<C58F0> Cid. Fronteira
+<C5900> Fronteira
+<C590C> Lago Jardim
+<C5918> Rio Wusun
+<C5924> Montanha Ímã
+<C5934> Mt. Ímã
+<C5940> Caverna Estelar
+<C594C> Mt. de Pedra
+<C595C> Mt. Pedra
+<C5968> Pen. Meia-Noite
+<C5978> Pico de Gelo
+<C5984> Pl. da Carroça
+<C5990> Cid. Portuária
+<C599C> Pico Fantoche
+<C59AC> P. Fantoche
+<C59B8> Mt. da Asa
+<C59C8> Mt. Asa
+<C59D4> Templo do Trovão
+<C59E4> T. Trovão
+<C59F0> Serra Maya
+<C59FC> Colina do Pastor
+<C5A0C> C. do Pastor
+<C5A1C> Porta do Céu
+<C5A2C> Porta do Céu
+<C5A3C> Escada do Mártir
+<C5A4C> Esc. Mártir
+<C5A58> Salão da Pureza
+<C5A64> T. da Verdade
+<C5A74> Sala do Nirvana
+<C5A84> S. Nirvana
+<C5A90> Restaura pontos de vida
+<C5AA8> Fortalece ataques físicos
+<C5AC8> Restaura magia (exceto Sanzo)
+<C5AEC> Fortalece a defesa física
+<C5B0C> Mais movimento/ Sanzo flutua
+<C5B30> Todos os poderes Guardiões
+<C5B44> {e}ML00077Preciso ir agora. Até a próxima.
+<C5B70> {e}ML00078Já acabou? Até a próxima!
+<C5B9C> {e}ML00079Preciso me retirar. Tenha cuidado.
+<C5BD0> {e}ML00080A luta mal começou! Ah, bem! Preciso voltar!
+<C5C10> {e}ML00081Sempre virei até você. Mas, por ora, com licença.
+<C5C4C> {e}ML00082A luta nunca vai acabar?
+<C5C74> {e}ML00077Sanzo, não sinto mais a sua presença. Preciso ir.
+<C5CB4> {e}ML00078Com o Sanzo assim, só me resta partir. Sanzo!
+<C5CF8> {e}ML00079Sanzo, acorde! Não tem jeito, preciso voltar.
+<C5D38> {e}ML00080Não acredito! Eu não quero ir embora. Aaah...
+<C5D78> {e}ML00081Esperto! Com o Sanzo assim, preciso voltar.
+<C5DAC> {e}ML00082Minha ligação foi cortada. Não tenho escolha senão voltar.
+<C5DF4> {e}ML06000Perdoem-me...eu falhei.
+<C5E18> {e}ML06001Droga. Foi mal, vocês terão que fazer o resto.
+<C5E50> {e}ML06002Me pegaram...Desculpem, boa sorte.
+<C5E7C> {e}ML06003Desculpem, não aguento mais. Deixo o resto com vocês.
+<C5EBC> {e}ML06004Não posso fazer mais nada. Lutem bem...
+<C5EE4> {e}ML06005Aah...sinto muito. Vou esperar vocês lá.
+<C5F24> {e}ML06006Desculpem, não consigo seguir. Deixo o resto com vocês...
+<C5F60> {e}ML06007Sinto muito, vou ter que me retirar.
+<C5F94> {e}ML06008Aaargh! Desculpem, para mim acabou.
+<C5FBC> {e}ML06009Doeu. Desculpem, preciso sair.
+<C5FE4> {e}ML06010Desculpem, não aguento isso. Desculpem.
+<C6010> {e}ML06011Perdoem...me...Boa sorte.
+<C6034> {e}ML06000Perdoem-me...por falhar com vocês...
+<C605C> {e}ML04000Ah, não!
+<C606C> {e}ML04001Waaaaah! Que ruim!
+<C6088> {e}ML04002Por que isso sempre acontece comigo?
+<C60B4> {e}ML01003(Ryorin não pode participar desta luta.)
+<C60E8> {e}ML00004Aqui não!
+<C60FC> {e}ML01005(Kikka não pode participar desta luta.)
+<C6130> {e}ML02006Tome isto!
+<C6144> {e}ML01007(Tessen não pode participar desta luta.)
+<C6178> {e}ML01008(Taurus não pode participar desta luta.)
+<C61AC> {e}ML00009Aaaaaaa! Estou caindo!
+<C61DC> {e}ML02011Espere, pare!
+<C6218> {e}ML00061(Ryorin não pode participar desta luta.)
+<C6260> {e}ML00063(Kikka não pode participar desta luta.)
+<C62A8> {e}ML00065(Tessen não pode participar desta luta.)
+<C62DC> {e}ML00066(Taurus não pode participar desta luta.)
+<C6350> {e}ML00042Waaaaaah! O que é isso?
+<C6384> {e}ML00044Tenho medo do escuro.
+<C63A4> {e}ML02000Odeio isso.
+<C63BC> {e}ML00052Hora de pagar a conta! Tchau!
+<C63E8> {e}ML00052Você é o próximo a ser sugado. Obrigado!
+<C6420> {e}ML00052O quê? Não funcionou! Deve ser grande demais.
+<C6454> {e}ML02000Minha vez? É melhor eu fazer algo!
+<C647C> {e}ML05001Vou te matar antes que me suguem!
+<C64AC> {e}ML04002Eu? Eu não!
+<C64C0> {e}ML02003Sério. Acho que isso não vai acontecer!
+<C64F8> {e}ML05004Interessante...esta luta tem limite de tempo.
+<C6534> {e}ML03005Eu? Nem pensar. Vou te deter antes!
+<C6560> {e}ML00000Eu? É melhor eu fazer algo rápido!
+<C658C> {e}ML04000Como assim?
+<C65A8> {e}ML02001Hunf! Isso pode mesmo acontecer?
+<C65D0> {e}ML04002O que é aquela coisa? Não quero ser sugado ali dentro!
+<C6614> {e}ML04003O quê? Eu?
+<C6628> {e}ML03004É só um breve alívio!
+<C6648> {e}ML03005Será o destino?
+<C6660> {e}ML03000Não chegamos a tempo!
+<C6684> {e}ML05000Esta rocha não vai se mover se não a empurrarmos para a beirada.
+<C66CC> {e}ML02001Idiota! Isto não vai se mover se eu não empurrar para a beirada.
+<C671C> {e}ML05002Nem com a minha força isto se move, só para a beirada.
+<C6764> {e}ML04003O quê? Não se move! Ah, é! Para a beirada!
+<C67A0> {e}ML05004Não acredito que fiz isso! Tem que ir para a beirada.
+<C67E4> {e}ML00005Claro, isto não vai se mover se eu não empurrar para a beirada.
+<C6828> {e}ML01006Que tolice a minha. Isto não se move se não for para a beirada.
+<C6878> {e}ML02007Não se move! O quê? Tenho que empurrar para a beirada?
+<C68B8> {e}ML02008Ha ha ha ha! Nem eu consigo mover, só para a beirada.
+<C68FC> {e}ML01009Ah, é! Tenho que empurrar para a beirada.
+<C692C> {e}ML03010Desculpe. Parece que só se move para a beirada.
+<C6978> {e}ML01011As coisas caem. Tenho que empurrar para a beirada.
+<C69B0> {e}ML00000Acho que só funciona se eu empurrar para a beirada.
+<C69EC> {e}ML01001Eu não nasci para ser sacerdote!
+<C6A18> {e}ML05002Acho que tem que ser o Sanzo!
+<C6A3C> {e}ML00003Quero ajudar! Mas parece que não consigo!
+<C6A74> {e}ML05004Todo mundo tem coisas que não consegue fazer!
+<C6AA4> {e}ML03005Não funciona! Parece que só o Sanzo pode limpar aqui!
+<C6AEC> {e}ML00006Talvez só o Sanzo possa limpar estas poças de sangue.
+<C6B30> {e}ML02007Isto não sai de jeito nenhum! Não consigo!
+<C6B64> {e}ML02008Como é que eu vou fazer isso?
+<C6B8C> {e}ML01009Ei, será que isto só funciona com o Sanzo?
+<C6BCC> {e}ML03010Parece que não posso ajudar com isto.
+<C6C00> {e}ML02011Isto não é algo que alguém como eu deveria fazer.
+<C6C48> {e}ML05000Metade feita. Mas ainda falta muito.
+<C6C84> {e}ML01000Só falta um lugar para limpar.
+<C6CB0> {e}ML00000Só faltam %w.
+<C6CCC> {e}ML01000Metade feita. Já está ficando bom.
+<C6D00> {e}ML00000Falta pouco para limpar, só mais um lugar.
+<C6D44> {e}ML00000Só faltam %w.
+<C6D5C> {e}ML05000O inimigo está perto demais. Não dá para atirar.
+<C6D98> {e}ML02001Esse inimigo atrapalha! Tão perto assim, o canhão é inútil!
+<C6DE8> {e}ML03002Cheguei ao canhão, mas com o inimigo tão perto não dá para lutar.
+<C6E3C> {e}ML02003O inimigo está perto demais. Não posso atirar! Saia do meu canhão!
+<C6E84> {e}ML01004Achei que ia dar um tiro. Agora o inimigo está perto demais.
+<C6EC4> {e}ML03005Que pena, com o inimigo tão perto não consigo atirar.
+<C6F14> {e}ML02006Saia do meu canhão! Você está tão perto que não posso atirar.
+<C6F54> {e}ML02007Ei, seus idiotas, estão perto demais para eu mirar! Saiam do meu canhão!
+<C6FA8> {e}ML02008Querem sair logo do meu canhão para eu poder atirar em vocês?!
+<C6FF4> {e}ML02009Ei, eu quero atirar com este canhão! Por que o inimigo está tão perto?
+<C7040> {e}ML03010Ai, o que eu faço? O inimigo está tão perto que não posso usar o canhão.
+<C708C> {e}ML02011Tolos insolentes! Saiam do meu canhão! Quando saírem, eu atiro em vocês!
+<C70E4> {e}ML05000Com o inimigo tão perto não posso usar o canhão. O que eu faço?
+<C7130> {e}ML05000O quê? O fogo apagou. Acho que só poderei usar na próxima vez.
+<C7178> {e}ML04001O quê? Acabaram de usar isto? Vou ter que esperar a próxima vez.
+<C71C8> {e}ML04002O quê? Não entendo! Como isto funciona? Tenho que esperar?
+<C7218> {e}ML04003O que é isto? Emperrou? Bem, da próxima vez deve funcionar.
+<C726C> {e}ML00004Depois de usar um canhão, é preciso esperar esfriar para usá-lo de novo.
+<C72CC> {e}ML00005Hum, este canhão acabou de ser usado. Ainda está quente. Melhor esperar.
+<C731C> {e}ML00006Se bem me lembro, isto acabou de ser usado. Melhor esperarmos.
+<C7364> {e}ML02007Hã! Alguém usou isto antes de mim! Eu queria usar neste turno!
+<C73AC> {e}ML02008Aaaaaaaa! Está quente! Vou ter que esperar esfriar.
+<C73F8> {e}ML03009Não sabia que isto ficava tão quente. Melhor esperar.
+<C743C> {e}ML00010Este canhão acabou de ser usado. Tenho que esperar esfriar.
+<C7488> {e}ML02011Canhão insolente! Como vou usar você?
+<C74C4> {e}ML05000Se atirarmos sem parar, o canhão quebra. Então vamos esperar um pouco.
+<C7514> {e}MR00102Bem-vindos! Em que posso ajudar?
+<C753C> {e}MR00102Volte sempre.
+<C7558> {e}MR00102Escolha o que deseja comprar.
+<C7580> {e}MR00102O quê? Você não pode carregar mais nada.
+<C75B0> {e}MR00102Sinto muito, mas você não tem dinheiro suficiente.
+<C75E4> {e}MR00102Para quem devo dar?
+<C7608> {e}MR00102Essa pessoa não pode equipar esse item.
+<C7634> {e}MR00102Essa pessoa já tem um item parecido equipado.
+<C7670> {e}MR00102Devo pôr na sua bagagem?
+<C769C> {e}MR00102Muito obrigado. Pus o item na sua bagagem.
+<C76DC> {e}MR00102Onde vai pôr o item?
+<C7704> {e}MR00102Certo, então me diga de novo quem vai ficar com este item.
+<C774C> {e}MR00102Este lugar está bom?
+<C7770> {e}MR00102Obrigado.
+<C7784> {e}MR00102Dou %w moedas pelo item %s.
+<C77B0> {e}MR00102Certo. Então vou pôr na sua bagagem!
+<C77E0> {e}MR00102Quantos? Você pode comprar até %w.
+<C7808> {e}MR00102Obrigado. Vou pôr o item na sua bagagem.
+<C7840> {e}MR00102Fica %w moedas. Está bom assim?
+<C787C> {e}MR00102Qual item penhorado lhe interessa?
+<C78AC> {e}MR00102Graças a você, vendemos todos os itens penhorados.
+<C78E8> {e}MR00102Parece que você não tem itens que possa vender.
+<C7920> {e}MR00102Escolha o item que gostaria de vender.
+<C7958> {e}MR00102Se não precisa do dinheiro, não precisa vender.
+<C7998> {e}MR00102Quantos vai me vender? Você pode vender até %w.
+<C79D4> {e}MR00102Certo, vou aceitar estes.
+<C79FC> {e}MR00102Dou %w moedas por isto. Fechado?
+<C7A34> {e}MR00103Bem-vindos! O que desejam?
+<C7A58> {e}MR00103Volte sempre!
+<C7A74> {e}MR00103Que tipo de item lhe interessa?
+<C7AA8> {e}MR00103Parece que você não pode carregar mais.
+<C7ADC> {e}MR00103Hum...Parece que você não tem dinheiro suficiente!
+<C7B10> {e}MR00103Quantos vai comprar? Você pode comprar até %w.
+<C7B48> {e}MR00103Vou pôr na sua bagagem.
+<C7B70> {e}MR00103Fica %w moedas. Fechado?
+<C7BA0> {e}MR00103Parece que você não tem itens que possa vender.
+<C7BD8> {e}MR00103Escolha o item que gostaria de vender.
+<C7C10> {e}MR00103Se não precisa do dinheiro, não precisa vender.
+<C7C50> {e}MR00103Quantos vai me vender? Você pode vender até %w.
+<C7C8C> {e}MR00103Obrigado, vou comprá-los.
+<C7CB0> {e}MR00103Dou %w moedas por isto. Fechado?
+<C7CE8> {e}MR00104Uau. Que item interessante!
+<C7D14> {e}MR00104Isso não é Star Ore? Por favor! Deixe-me ver!
+<C7D48> {e}MR00104É isto! A Star Ore! Igual à do meu sonho!
+<C7D88> {e}MR00104Nunca vi nada que se compare!
+<C7DB8> {e}MR00104Por favor! Deixe isto comigo!
+<C7DDC> {e}MR00104Eu tinha um sonho! Mas ultimamente só tenho me arrastado!
+<C7E28> {e}MR00104Se eu usasse isto, sinto que recuperaria aquele algo especial que eu tinha.
+<C7E84> {e}MR00104Posso refazer uma arma. Tem que ser nível 5. A do Sanzo não, claro.
+<C7ED8> {e}MR00104Então pense bem em qual arma quer fortalecer!
+<C7F1C> {e}MR00104Quando decidir, escolha alguém com uma arma de nível 5.
+<C7F60> {e}MR00104Fazia tempo que eu não ficava tão animado. É ótimo!
+<C7FA4> {e}MR00104Esta é a forja! Podemos fortalecer sua arma até o nível %w.
+<C7FF0> {e}MR00104Até mais. Cuide bem das suas armas!
+<C8028> {e}MR00104De quem é a arma que vou trabalhar?
+<C8050> {e}MR00104Não sei trabalhar com essa sua arma!
+<C8080> {e}MR00104Pode esquecer de fortalecer isso numa forja.
+<C80BC> {e}MR00104Sua arma já está o mais forte possível. Desculpe, não posso ajudar.
+<C8114> {e}MR00104Nem com essa Star Ore posso ajudar. Desculpe!
+<C8150> {e}MR00104Mesmo assim, deve haver ferreiros melhores que eu.
+<C8190> {e}MR00104É a melhor arma que já vi! Acho que não dá para melhorar.
+<C81E0> {e}MR00104Quer melhorá-la? Desculpe, não sou bom o bastante para isso.
+<C8228> {e}MR00104Um amigo me falou de uma tal Star Ore. Disse que tinha poderes especiais.
+<C828C> {e}MR00104Dizem que uma arma forjada com esse minério ganha poder ilimitado.
+<C82DC> {e}MR00104Mas ninguém nunca a viu.
+<C8310> {e}MR00104Talvez esteja num lugar remoto. Ou talvez...não, seria perigoso demais.
+<C8364> {e}MR00104O outro problema é que bons ferreiros andam escassos.
+<C83B0> {e}MR00104Mesmo com o minério, talvez não ache quem saiba usá-lo!
+<C8400> {e}MR00104As chances são poucas, mas tente achar a Star Ore primeiro.
+<C8450> {e}MR00104Talvez nunca a encontre, mas ao menos procure a Star Ore.
+<C84A0> {e}MR00104Desculpe, mas só uma arma pode chegar ao nível 6.
+<C84DC> {e}MR00104O quê? Quer uma arma mais forte? Hum...
+<C8510> {e}MR00104Há muito tempo, eu sonhava em criar a arma suprema. Era meu sonho, minha paixão...
+<C8574> {e}MR00104Ainda procuro essa arma suprema...isso não mudou.
+<C85BC> {e}MR00104Não só eu, todos os ferreiros. Mas ninguém realizou esse sonho.
+<C860C> {e}MR00104Nenhum minério comum deixaria fortalecer uma arma além disso.
+<C865C> {e}MR00104Então parti numa jornada atrás do minério necessário.
+<C869C> {e}MR00104Dizem que, na antiguidade, eremitas e magos usavam Star Ore em suas armas.
+<C86F8> {e}MR00104Procurei essa Star Ore. Viajei por toda parte. Mas nunca a achei.
+<C874C> {e}MR00104Fiquei cansado, muito cansado. Então desisti e me fixei nesta cidade.
+<C87A4> {e}MR00104Entendo seu desejo. E gostaria de ajudar, mas...É melhor esquecer.
+<C8804> {e}MR00104Faltam %w moedas para fortalecer a arma dessa pessoa.
+<C8848> {e}MR00104Podemos levar uma arma até o nível %w. Essa arma vai além.
+<C888C> {e}MR00104Escolha outra pessoa.
+<C88A8> {e}MR00104Vou trabalhar nesta arma. Posso começar?
+<C88DC> {e}MR00104Então ande logo e escolha outra pessoa.
+<C890C> {e}MR00104Certo! Vamos começar!
+<C8930> {e}MR00104Pronto! Tome!
+<C8954> {e}MR00104A arma de %s? Tem certeza?
+<C897C> {e}MR00104Última chance! Lembre-se: só uma arma pode chegar ao limite supremo.
+<C89D0> {e}MR00104Então, ainda escolhe %s?
+<C89F8> {e}MR00104Então escolha qual arma de nível 5 quer que eu trabalhe.
+<C8A38> {e}MR00104Isso! Agora dou alma a este minério que vocês tanto lutaram para achar!
+<C8A8C> {e}MR00104Hum...Parece que está pronta!
+<C8AB0> {e}MR00104Por que não a experimenta um pouco?
+<C8AD8> {e}MR00104Fi...finalmente está pronta!
+<C8AF8> {e}MR00104Esses longos anos de desilusão não levaram toda a minha habilidade!
+<C8B4C> {e}MR00104O resto é com você, %s.
+<C8B70> {e}MR00104Nem pense em desperdiçar esta arma que levei a vida toda para fazer!
+<C8BC0> {e}MR00108Vai treinar mais um pouco?
+<C8BE4> {e}MR00108Vai suar um pouco aqui?
+<C8C10> {e}MR00108Treino? Usamos batalhas reais para te fortalecer!
+<C8C4C> {e}MR00108Volte sempre!
+<C8C60> {e}MR00108Escolha seu adversário.
+<C8C80> {e}MR00108Quer me desafiar? Não me culpe se acabar se machucando.
+<C8CC4> {e}MR00108Certo! Vamos começar o treino!
+<C8CF4> {e}MR00108Não acredito que perdi!
+<C8D14> {e}MR00108Vocês são bons! Tomem isto!
+<C8D38> {e}MR00108Ei, nada mal!
+<C8D58> {e}MR00108Que pena. Talvez deva treinar mais.
+<C8D94> {e}MR00108Você venceu todos os mestres do dojô. Impressionante.
+<C8DD4> {e}MR00108Tome isto! Talvez lhe seja útil!
+<C8E08> {e}MR00106O Mestre Nuvem Branca, que mora lá atrás, procura umas tinturas.
+<C8E58> {e}MR00106Mas a tintura que ele quer só existe sob o penhasco da Rocha do Macaco.
+<C8EB0> {e}MR00106Ultimamente, viram muitos monstros por lá. Então não é muito seguro.
+<C8F0C> {e}MR00106Ultimamente, um bando de ladrões cobra pedágio nas estradas da cidade.
+<C8F60> {e}MR00106Estão dando muito trabalho ao povo. Poderiam se livrar deles para nós?
+<C8FC0> {e}MR00106Ultimamente, os campos do Mestre Ko foram pisoteados por cães selvagens.
+<C9010> {e}MR00106Ele planta batatas-doces ótimas. Mas este ano pode ficar sem nada.
+<C906C> {e}MR00106Vocês se livram desses cães para ele?
+<C90A4> {e}MR00106Ultimamente, tem chovido pouco nesta região.
+<C90E4> {e}MR00106E um bando de ladrões represou o rio.
+<C911C> {e}MR00106Querem vender essa água ao povo por um preço alto.
+<C916C> {e}MR00106Podem se livrar deles para nós?
+<C9194> {e}MR00106Ultimamente, vêm muitos ruídos estranhos da Ilha do Falcão.
+<C91E4> {e}MR00106Parece um corvo e às vezes um lobo. Outras vezes parece um bebê.
+<C9248> {e}MR00106Todo mundo aqui está com nojo. Podem investigar para nós?
+<C929C> {e}MR00106Ultimamente, os negócios vão mal. Então pensamos em fazer termas.
+<C92F8> {e}MR00106Queremos trazer água da Fonte da Graça e fazer nossas termas aqui.
+<C9344> {e}MR00106Mas ainda há muitos monstros por lá. Podem se livrar deles para nós?
+<C939C> {e}MR00106Ontem achamos umas roupas no rio.
+<C93D4> {e}MR00106Pelo jeito, vieram das Planícies das Cerejeiras.
+<C9410> {e}MR00106Queremos que procurem os donos.
+<C9444> {e}MR00106A senhora que mora fora da cidade cuida das árvores das Planícies das Cerejeiras.
+<C94A4> {e}MR00106Parece que ela machucou as costas e não consegue se mexer.
+<C94E4> {e}MR00106Ela procura alguém para regar as árvores e tirar os insetos. Vocês fazem isso?
+<C9544> {e}MR00106Planejamos reconstruir o Templo da Sorte, mas um sacerdote se mudou para lá.
+<C9598> {e}MR00106Tudo bem se fosse um bom sacerdote, mas esse bebe e causa problemas.
+<C95F4> {e}MR00106Não queremos expulsá-lo. Mas você é do clero, pode falar com ele?
+<C964C> {e}MR00106A Sra. Chang se mudou de Turfan há pouco.
+<C9680> {e}MR00106No Pico de Fogo, ela foi atacada e perdeu um objeto do falecido marido.
+<C96D4> {e}MR00106Ela quer que vocês procurem.
+<C9700> {e}MR00106Uma velha quer que entreguem uma carta ao filho dela na Cidade Infiel.
+<C9750> {e}MR00106Infelizmente, ela está muito fraca e anda de bengala.
+<C97A4> {e}MR00106Não pago muito, mas espero que vejam isso como ajudar quem precisa.
+<C97F8> {e}MR00106O marido da Sra. Mine foi trabalhar sem o almoço.
+<C9838> {e}MR00106Ela pôs muito amor nesse almoço e quer que vocês o entreguem depressa.
+<C9894> {e}MR00106O marido dela está trabalhando na Montanha da Névoa hoje. Ela diz que ele corta lenha.
+<C98E8> {e}MR00106O filho do Mestre Ro está doente. Parece que pegou algo da Caverna do Lótus.
+<C9948> {e}MR00106Ele acha que um monstro o enencantou.
+<C997C> {e}MR00106Ele quer devolver ao monstro o que pegou, mas está doente demais. Vocês levam?
+<C99E0> {e}MR00106Ladrões que se dizem o Bando Aikanki andam nos atormentando.
+<C9A34> {e}MR00106Não ferem ninguém, mas roubam e deixam 'Aikanki' num papel vermelho.
+<C9A90> {e}MR00106Até nossa cidade teve joias roubadas.
+<C9AC0> {e}MR00106Dizem que fugiram para a Montanha do Planalto. Acham que os alcançam?
+<C9B1C> {e}MR00106O Mestre Cho, o caçador, quer construir uma cabana nova no Pico do Vento.
+<C9B6C> {e}MR00106Mas, antes, precisa medir o terreno. Vocês fazem isso para ele?
+<C9BC4> {e}MR00106O Bando Aikanki ficou cruel. Agora vivem cometendo incêndios e assassinatos.
+<C9C24> {e}MR00106Há boatos de que vão atacar a Cidade das Estalagens. Vocês protegem a cidade?
+<C9C80> {e}MR00106Para saber mais, falem com a própria Senhora Ko.
+<C9CB8> {e}MR00099Ultimamente, meu marido anda estranho. Acho que tem outra mulher.
+<C9D0C> {e}MR00099Todo dia ele sai por volta desta hora. Vejam, lá vai ele!
+<C9D4C> {e}MR00099Estão esperando o quê? Sigam-no. Vejam o que está acontecendo!
+<C9D94> {e}MR00106Acabamos de perder muito dinheiro num golpe. Um sujeito nos vendeu mercadoria falsa.
+<C9DF0> {e}MR00106Queremos que devolvam a mercadoria e recuperem nosso dinheiro.
+<C9E38> {e}MR00106É só devolver tudo e dar uma lição no sujeito!
+<C9E6C> {e}MR00106Parece que, no mês que vem, o neto do Kei vai se casar.
+<C9EB0> {e}MR00106Diz a lenda que quem põe uma pedra no Penhasco do Dragão encontra a felicidade.
+<C9F08> {e}MR00106Podem levar esta pedra ao Penhasco do Dragão?
+<C9F3C> {e}MR00106A ponte do Desfiladeiro do Morto foi destruída. Queremos que a consertem.
+<C9F88> {e}MR00106Não precisa ser complicado, é só pôr um tronco por cima.
+<C9FCC> {e}MR00106Roubaram uma taça de joias da casa do Mestre Zhang.
+<CA008> {e}MR00106Os ladrões exigem 30.000 moedas em troca.
+<CA03C> {e}MR00106Queremos que levem o dinheiro e recuperem a taça.
+<CA07C> {e}MR00106Parece que aquele bando voltou. Por que não param de vez?
+<CA0CC> {e}MR00106Ultimamente, fala-se em acabar com esse bando.
+<CA114> {e}MR00106Outro dia, um sujeito veio perguntar sobre eles.
+<CA150> {e}MR00106E então, vocês participam?
+<CA178> {e}MR00106Voltaram de novo. Desta vez roubaram mulheres e crianças.
+<CA1CC> {e}MR00106Podem detê-los para nós?
+<CA1F0> {e}MR00106Eles continuam aparecendo.
+<CA214> {e}MR00106No mural da vila, há uma recompensa por sua captura.
+<CA260> {e}MR00106Se fizerem isso, a recompensa é de vocês. Topam?
+<CA2A0> {e}MR00106Não recomendo muito este serviço.
+<CA2CC> {e}MR00107Já disse que é verdade. Achei que ia fazer xixi nas calças.
+<CA31C> {e}MR00106Basicamente, ele diz que há um monstro na Montanha de Pedra.
+<CA364> {e}MR00106Não tenho certeza disso, mas, se quiserem dar uma olhada, não vou impedir.
+<CA3C4> {e}MR00106É o pedido de alguém que estava só de passagem.
+<CA408> {e}MR00106Ele pediu que entregassem isto depressa a alguém no Penhasco da Meia-Noite.
+<CA458> {e}MR00106O Mestre Sai quer um pouco de raspadinha de gelo.
+<CA490> {e}MR00106Ele quer que vocês vão ao Pico de Gelo e tragam gelo.
+<CA4D8> {e}MR00106Você não é o Sanzo? Tenho uma carta para você.
+<CA510> {e}MR04000Ei, é um desafio.
+<CA530> {e}MR05000Apostamos nosso orgulho. Lutem conosco mais uma vez! {n}Grupo Corpo Jovem
+<CA580> {e}MR00106Falando nisso, quem entregou isto estava todo suado.
+<CA5CC> {e}MR00106Ultimamente, um grupo vestido de mestres de dojô desafia todo mundo.
+<CA624> {e}MR00106Por isso, a fama do nosso dojô caiu e temos menos alunos.
+<CA67C> {e}MR00106Se o mestre do dojô vai lutar, eles não aparecem.
+<CA6B8> {e}MR00106Então queremos que vocês cuidem deles.
+<CA6E8> {e}MR00106Ultimamente, minha filha anda se encontrando com alguém perto da Colina do Pastor.
+<CA73C> {e}MR00106Não vou deixar minha filha se encontrar com um vagabundo.
+<CA778> {e}MR00106Acho que ela foi encontrá-lo hoje também.
+<CA7B4> {e}MR00106Quero que vocês vão lá e deem uma surra nele.
+<CA7E4> {e}MR00106Você parece entender bastante de magia.
+<CA81C> {e}MR00106Quero que veja se este pergaminho funciona mesmo.
+<CA85C> {e}MR00106Por via das dúvidas, por que não vai à Montanha da Asa testá-lo?
+<CA8A4> {e}MR00106Você parece entender bastante de magia.
+<CA8DC> {e}MR00106Quero que veja se este pergaminho funciona mesmo.
+<CA91C> {e}MR00106Por via das dúvidas, por que não vai à Montanha da Asa testá-lo?
+<CA964> {e}MR00106O que vai fazer?
+<CA980> {e}MR00106Volte sempre!
+<CA99C> {e}MR00106Seu serviço atual é de %s para %s.
+<CA9CC> {e}MR00106Bem, você não pode voltar lá. Vou lhe apresentar outro serviço.
+<CAA18> {e}MR00106Então vai largar este e tentar outro serviço?
+<CAA50> {e}MR00106Certo, vou lhe mostrar outro serviço.
+<CAA80> {e}MR00106Muito bem. Por favor, termine logo o serviço atual.
+<CAAC4> {e}MR00106Seu primeiro serviço, não é? Quer que eu explique como funciona?
+<CAB08> {e}MR00106Certo, lá vai.
+<CAB24> {e}MR00106Primeiro, você aceita um serviço no posto.
+<CAB54> {e}MR00106Depois, faz o que o serviço pedir.
+<CAB8C> {e}MR00106Por fim, volta ao lugar onde pegou o serviço para receber.

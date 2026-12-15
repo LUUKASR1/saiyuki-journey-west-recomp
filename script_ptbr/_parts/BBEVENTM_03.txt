@@ -1,0 +1,317 @@
+#### SLOT 033  livre=2820 bytes
+<033.000> Puxa, que calor! Tem certeza de que ele está aqui?
+<033.001> O garoto gosta de calor. É a especialidade dele.
+<033.002> Garoto tolo, se está aqui, responda! Devolva aquele cajado.
+<033.003> Ah, fale baixo, não precisa gritar. Estou ouvindo.
+<033.004> Devolva o cajado. Você não precisa dele.
+<033.005> Engano seu. Preciso dele para virar um Demônio.
+<033.006> O quê! Um Demônio! Do que está falando?
+<033.007> Idiota, como pretende virar um Demônio?
+<033.008> Não é da sua conta. Mas, se eu der este cajado a eles, vão me tornar um Demônio.
+<033.009> Não seja tolo! Devolva o cajado!
+<033.010> Ei!
+<033.011> O quê!
+<033.012> O cajado! Ganhei aquele cajado da Senhora Kannon!
+<033.013> Ah! É o cajado!
+<033.014> Nossa, estou surpreso que não derreteu.
+<033.015> Nem está quente e não quebrou. Que alívio!
+<033.016> Ei, devolva!
+<033.017> Nem é seu.
+<033.018> Vou recuperar isso custe o que custar!
+<033.019> Acham que ele estaria num lugar destes? É tão quente..
+<033.020> É perfeito para ele.
+<033.021> Filho! Se está aqui, apareça! É sua mãe.
+<033.022> Não precisa gritar, estou ouvindo tudo o que diz!
+<033.023> Devolva o cajado. Mesmo com ele, você não pode usá-lo.
+<033.024> Engano seu. Preciso dele para virar um Demônio.
+<033.025> O que está dizendo, menino?!
+<033.026> Como vai virar um Demônio?! Você não sabe do que está falando.
+<033.027> Quieta! Não sou como vocês. Cansei de ser monstro.
+<033.028> Vou virar um Demônio e ficar mais forte do que nunca.
+<033.029> Que tolice.
+<033.030> Não!
+<033.031> Você deixou cair!
+<033.032> Aquele cajado é importante. Ganhei da Senhora Kannon.
+<033.033> O cajado... Voltou para mim.
+<033.034> Nossa, que cajado. Estou surpreso que não derreteu.
+<033.035> Não quebrou e nem está quente! Que alívio!
+<033.036> Devolva!
+<033.037> Garoto idiota, não é seu.
+<033.038> Vou recuperar isso custe o que custar!
+#### SLOT 034  livre=8595 bytes
+<034.000> O quê? O terremoto foi tão forte assim?
+<034.001> Quantas pessoas morreram aqui...
+<034.002> Vamos sair logo daqui.
+<034.003> Já vão embora!
+<034.004> Mahoraga!{n}Não vou te dar o cajado!
+<034.005> Bom, parece que o garoto estragou tudo. E eu tinha tantos planos para ele.
+<034.006> Seus planos não importam nem um pouco.
+<034.007> Ah, é mesmo?{n}Lembre-se, foi ele quem quis se juntar a nós.
+<034.008> Mas não importa. Vocês viraram um estorvo. Vão morrer aqui.
+<034.009> Não está esquecendo algo? O cajado... Você não pode tocar nele!
+<034.010> Não preciso tocar no cajado. Para isso servem os outros.
+<034.011> Eu não queria fazer isto, mas não me deixam escolha.
+<034.012> Vejam minha verdadeira forma e desesperem-se!
+#### SLOT 035  livre=6859 bytes
+<035.000> Ai, que frio!{n}Não saímos do lugar.
+<035.001> Você está bem? Deixe-me ajudar.
+<035.002> Sanzo, se ajudar ela, nunca vamos chegar a lugar nenhum.
+<035.003> Tome, segure em mim.
+<035.004> Vejam! Acho que alguém está observando.
+<035.005> Ah, não! É um daqueles Demônios.
+<035.006> Quem é você? Não vou te dar o cajado.
+<035.007> Então você é o Sanzo.
+<035.008> Ele parece diferente dos outros. Tem certeza de que é um deles?
+<035.009> Meu nome é Deva. Vim pedir desculpas. O Mahoraga passou dos limites.
+<035.010> Não veio roubar o cajado?
+<035.011> Quero o cajado, mas não vou tomá-lo à força.
+<035.012> Sanzo, traga o cajado e venha comigo. Não lutemos sem necessidade.
+<035.013> Dá no mesmo! Você não vai ter o cajado!
+<035.014> Seguir em frente só vai lhe trazer dor. É melhor desistir agora.
+<035.015> Não sei do que está falando! Só sei que o cajado é meu!
+<035.016> Não há como evitar. Vou lutar com você. Vai encontrar seu descanso nesta terra gelada.
+#### SLOT 036  livre=8968 bytes
+<036.000> Estou orgulhoso. Vocês não tentaram fugir.
+<036.001> Claro que não! Por que fugiríamos?!
+<036.002> Espere, Goku! Algo está errado. A mulher não está aqui.
+<036.003> Ele tem razão!
+<036.004> Pode ser uma armadilha. Cuidado!
+<036.005> He, he, he.{n}Não precisamos de armadilhas para vencer gente como vocês.
+<036.006> Minha esposa foi garantir que vocês não fugissem por outro caminho.
+<036.007> Acho que o esforço dela foi à toa. Vocês vão morrer aqui. Todos vocês.
+<036.008> Essa deve ser a verdadeira forma dele.
+<036.009> Asha, aqui não é seguro. Vá se esconder.
+#### SLOT 037  livre=7532 bytes
+<037.000> Que lugar é este?!
+<037.001> É uma árvore. Uma árvore enorme!
+<037.002> Por que essa árvore enorme está no meio da estrada?
+<037.003> Não é uma árvore comum. Sinto algo maligno nela.
+<037.004> Falou a dríade...
+<037.005> Então é uma armadilha do inimigo?
+<037.006> Vermes desprezíveis!?! Vão pagar pelo que fizeram ao meu marido.
+<037.007> Se tivessem nos deixado em paz, nada disso teria acontecido.
+<037.008> Todos vocês vão morrer! Seu sangue vai alimentar minha árvore!
+<037.009> Que nojo!
+<037.010> Asha, venha cá.
+#### SLOT 038  livre=6822 bytes
+<038.000> Então os Demônios vão sobreviver e todos nós vamos morrer...
+<038.001> Gojo, esqueça isso. Não importa o que ela disse.
+<038.002> Depois desta colina, estaremos no Templo do Trovão. Estamos quase lá!
+<038.003> Tem razão. Finalmente chegamos! Graças a todos vocês.
+<038.004> Asha, logo você vai rever sua mãe. Não está feliz?
+<038.005> Sim.
+<038.006> Ei, aquilo ali não é um canhão? Por que está ali parado?
+<038.007> Asura...
+<038.008> Você é um dos Demônios?
+<038.009> Asha, vá se esconder!
+<038.010> Vocês viram o Asura?
+<038.011> Quem é você?{n}Não conhecemos nenhum Asura!
+<038.012> O Asura disse que só ia pegar o cajado. Onde ele está?
+<038.013> Diga quem você é! Quem é Asura?
+<038.014> Vou pegar o cajado. Assim o Asura volta para casa.
+<038.015> Ouviu alguma palavra do que eu disse?
+<038.016> Morram!
+#### SLOT 039  livre=6924 bytes
+<039.000> O que aconteceu!
+<039.001> Quase fomos enganados!
+<039.002> Tolos! Se tivessem feito o que pedi, ao menos viveriam um pouco mais.
+<039.003> Não! Senhora Nagini! Por quê?
+<039.004> Nagini... um belo espetáculo, mesmo sem minha permissão.
+<039.005> Asura! Eu não estava me opondo a você! Tentava conseguir o cajado!
+<039.006> Volte! Agora!
+<039.007> Senhora Nagini, espere! O que está havendo?
+<039.008> Asha! O Asha sumiu!
+<039.009> O quê? Logo agora!
+<039.010> Certo, todos para fora! Não adianta ficar aqui!
+<039.011> Já vão? Que falta de educação...acabaram de chegar!
+<039.012> Se não fosse a Nagini, ao menos teriam morrido felizes. Que pena...para vocês.
+<039.013> Foram vocês que fizeram isto!
+<039.014> Claro! Belo trabalho, não acham? Os sacerdotes caíram como mato.
+<039.015> O quê...como puderam?
+<039.016> Bom, vocês chegaram ao seu destino. Agora podem morrer felizes. Esta casca será seu túmulo.
+<039.017> Desta vez a sorte não vai ajudar vocês! Morram!
+#### SLOT 040  livre=7893 bytes
+<040.000> Onde estamos?
+<040.001> .....Não acredito...
+<040.002> Eu estava esperando vocês!
+<040.003> Senhora Nagini, o que é tudo isto?
+<040.004> É o que estão vendo. Há 16 anos, destruímos o céu.
+<040.005> Nós? Quer dizer os Demônios?
+<040.006> Os Oito Demônios, liderados pelo Asura. Nós, que fomos do céu, mas fomos expulsos!
+<040.007> Não pode ser! Você não! Por quê?
+<040.008> Pouco me importam os Demônios ou os céus. Só quero ajudar meu povo, os dragões.
+<040.009> Como assim? Por que os dragões precisariam de ajuda?
+<040.010> Se eu trair o Asura, os dragões serão aniquilados.
+<040.011> Filha dos Dragões. Pegue o cajado e venha comigo. Os dragões serão salvos!
+<040.012> Está dizendo que todos os meus amigos vão morrer! Nunca!
+<040.013> Não entende? Não só você, mas todo o clã dos dragões vai morrer!
+<040.014> Não quero isso! Mas também não vou trair meus amigos!
+<040.015> Por favor...me diga.{n}Por que todos vamos morrer? O que está havendo?
+<040.016> Tudo bem. Vou contar...
+<040.017> Mas antes vocês precisam provar que são dignos de saber.
+<040.018> E essa prova não será fácil!!
+#### SLOT 041  livre=8740 bytes
+<041.000> Virei Demônio por vontade própria. Por que sou atormentado por dúvidas agora?
+<041.001> O que torna este mais especial que os outros? Não consigo acreditar em mim mesmo.
+<041.002> Deva, não deve.
+<041.003> Fique quieta.
+<041.004> Deva...
+<041.005> Sanzo, você veio.{n}Vai tentar vingar a morte da sua mãe?
+<041.006> É verdade? Você matou mesmo a minha mãe?
+<041.007> Sim. Matei sua mãe. Ela foi só uma entre muitos.
+<041.008> Como pôde?!
+<041.009> Você vai pagar!
+<041.010> Vocês viram a verdade. O que vão fazer? O que podem fazer?
+<041.011> Há coisas que é melhor não saber. Para o bem de vocês, vou matá-los agora.
+#### SLOT 042  livre=6988 bytes
+<042.000> O Asura está na sala adiante.
+<042.001> Ele está criando um Mandala, o plano de um novo mundo.
+<042.002> Plano de um novo mundo?
+<042.003> Sim. Este mundo foi criado com o Mandala.
+<042.004> O Asura pretende trocar o Mandala antigo por um novo, criado por ele.
+<042.005> Se ele conseguir, o que acontece com o mundo?
+<042.006> O mundo vai virar na hora o mundo que o Asura imaginou, um mundo como o inferno.
+<042.007> Entendo. Tudo como o Asura quer.
+<042.008> E o que Buda está fazendo? Foi derrotado?
+<042.009> Não, está escondido. Se algo acontecesse a ele, toda esperança acabaria.
+<042.010> O quê, quer dizer que o Asura é mais forte que Buda?
+<042.011> O Asura absorveu os poderes de todos, exceto os meus.
+<042.012> Sanzo, você está bem? Daqui em diante vai ficar mais difícil.
+<042.013> Não posso desistir agora, não depois de tudo o que ouvi.
+<042.014> Não sei se podemos vencer o Asura, mas temos que tentar.
+<042.015> Os outros Demônios estão presos neste cristal. Só restam o Asura e a Garda.
+<042.016> A Garda era a garota com asas nas costas.
+<042.017> O Asura é poderoso. Temos alguma chance contra ele?
+<042.018> Não precisam derrotá-lo. Só precisam detê-lo. Nós o conteremos.
+<042.019> Vamos ver o Asura. Saia do nosso caminho.
+<042.020> Nunca! Vocês querem atrapalhar o Asura. Nunca vou deixar.
+<042.021> Vocês não passarão! Não verão o Asura!
+#### SLOT 043  livre=8047 bytes
+<043.000> Asura, chegamos. Você é o único que resta.
+<043.001> Hmph...{n}Mandei a Garda recebê-los. Onde está aquela menina?
+<043.002> Não pretendo lutar com você. Eu disse que contaria a verdade.
+<043.003> Já sabemos, a Nagini e a Kannon nos contaram.
+<043.004> O quê, a Kannon?! O Deva nunca me trairia! Vocês não podiam vencê-lo, não ele!
+<043.005> O Deva e o resto dos Demônios estão todos neste cristal.
+<043.006> Tolos, como ousam!
+<043.007> Ah, bom, não importa. Vai acabar do mesmo jeito.
+<043.008> Vejam minha obra-prima, meu Mandala. Vejam meu belo mundo novo.
+<043.009> Não me faça vomitar.
+<043.010> Digam o que quiserem. Toda a vida vai renascer.
+<043.011> Toda a razão será banida. Só restarão feras lutando por comida.
+<043.012> Mas, se quiserem, posso dar a vida eterna a vocês... como pedaços de carne imóveis!
+<043.013> Vamos te deter!
+<043.014> Nunca vou te perdoar pelo que fez à Senhora Nagini!
+<043.015> Quanta garra! O que os move?
+<043.016> Esperança? Não me façam rir! Vocês não têm esperança!
+<043.017> Não há esperança! Seu destino está decidido. Eu o decidi.
+<043.018> Você não pode decidir nosso destino!!
+<043.019> (Certo, onde estão as quatro pedras de que o Deva falou?)
+<043.020> (Lá estão. Certo, primeiro temos que dar um jeito nelas.)
+#### SLOT 044  livre=6937 bytes
+<044.000> A...aah....
+<044.001> Vocês estão bem?
+<044.002> Goku! Goku! Está vivo? Responda!
+<044.003> Aaahh...Sanzo?...Estou bem...
+<044.004> Uuuh. Acho que também estou vivo.
+<044.005> Estou com um pressentimento muito ruim.
+<044.006> O Abismo! Como saímos daqui?
+<044.007> Senhora Kannon! A Senhora Kannon não está aqui!
+<044.008> Sanzo, estou no cajado. Neste mundo...o Asura é tão forte que não consigo sair.
+<044.009> Asura?
+<044.010> Vejam. Algo está brilhando!
+<044.011> He he he he.
+<044.012> Aaaaaaaa!
+<044.013> O que é isto?
+<044.014> Fracotes! Bem-vindos à escuridão. Contemplem sua ruína total.
+<044.015> Não pode ser.
+<044.016> Este é o verdadeiro Asura? Ele se fundiu ao Abismo.
+<044.017> Uaaaa!
+<044.018> Se não o derrotarmos, tudo estará perdido.
+<044.019> É, esse é o tipo de luta que eu gosto!
+#### SLOT 045  livre=7222 bytes
+<045.000> Esta montanha está sempre tão fria.
+<045.001> Esse Imperador está mesmo aqui?
+<045.002> Bem-vindos, vocês que reuniram meus tesouros.
+<045.003> O quê? Quem está aí?
+<045.004> Hã? O cajado está reagindo. Está tremendo.
+<045.005> Ei! Ali na montanha! Algo brilhou.
+<045.006> Acham que o Guardião está ali?
+<045.007> Exato.
+<045.008> Quem é você?
+<045.009> Sou o Imperador. Sou o Guardião aprisionado aqui nesta prisão de gelo.
+<045.010> Com os tesouros que reuniram para mim, posso viver de novo.
+<045.011> Como assim?
+<045.012> Devolvam-nos a mim e sairão ilesos. Desobedeçam e sofram as consequências.
+<045.013> Quem você pensa que é!
+<045.014> Venham, meus lacaios! Por mim, livrem-me de tanta insolência.
+<045.015> Uma armadilha! Então era isso?
+<045.016> Não sei o que pretende, mas, se começar isto, nós terminamos!
+<045.017> Parece que é isso mesmo.
+#### SLOT 046  livre=8950 bytes
+<046.000> Senhora Kikka, você está pálida. Está bem?
+<046.001> Sim, ainda estou meio tonta, mas estou bem.
+<046.002> Ficamos dois dias no navio. Eu mesmo ainda estou enjoado.
+<046.003> Não vai ser fácil procurar entre todas essas pedras.
+<046.004> Agora entendo por que aquele velho bêbado desistiu de procurar.
+<046.005> E não é só isso, parece que temos companhia.
+<046.006> Parece que vamos continuar depois. Primeiro, vamos espantar esses aí!
+#### SLOT 047  livre=9980 bytes
+<047.000> Bom, vamos voltar ao mundo humano e nos preparar.
+<047.001> Bom, se eles deixarem.
+<047.002> Cuidado, Sanzo!
+<047.003> Não temos tempo a perder. Vamos!
+#### SLOT 048  livre=9933 bytes
+<048.000> Bom, vamos voltar ao mundo humano e nos preparar.
+<048.001> Parece que eles não vão deixar.
+<048.002> É, mas eles não parecem querer deixar.
+<048.003> Nada de lamentar. Nosso inimigo nos espera!
+#### SLOT 049  livre=9941 bytes
+<049.000> Bom, vamos voltar ao mundo humano e nos preparar.
+<049.001> É, mas, mesmo que a gente queira, parece que eles não vão deixar.
+<049.002> Eles estão vindo!
+<049.003> Parece que não temos escolha. Vamos!
+#### SLOT 050  livre=8840 bytes
+<050.000> Quanto tempo!
+<050.001> Este lugar traz lembranças, Goku?
+<050.002> Bom, eu podia ter passado sem ficar preso numa pedra, mas fiquei aqui 500 anos.
+<050.003> Aqui, neste lugar, hein.
+<050.004> Enfim, vamos pegar a tinta.
+<050.005> Devemos conseguir naquela pedra.
+<050.006> Parece que temos que cuidar desses caras primeiro.
+#### SLOT 051  livre=8234 bytes
+<051.000> Então é aqui que os bandidos ficam.
+<051.001> Se querem passar, paguem o pedágio! 5000 moedas.
+<051.002> Por que acham que temos que pagar alguma coisa?
+<051.003> É. Esta estrada é pública.
+<051.004> Por que não deixam as pessoas em paz?! Parem com esse negócio de pedágio!
+<051.005> Vocês já causaram problemas demais! Desistam!
+<051.006> Calados! Paguem ou tomamos à força.
+#### SLOT 052  livre=9304 bytes
+<052.000> Eles não aparecem.
+<052.001> Não gosto muito de ficar só esperando.
+<052.002> Hakkai, acorde!
+<052.003> Comida, gloriosa comida.
+<052.004> Chegaram!
+<052.005> Não parecem cães selvagens. Parecem mais homens-lobo.
+#### SLOT 053  livre=8278 bytes
+<053.000> Não vejo nenhum bandido.
+<053.001> Devem estar escondidos em algum lugar.
+<053.002> Enfim, vamos pegar a água.
+<053.003> Aah!
+<053.004> Eu sabia que iam aparecer. Vejam!
+<053.005> Tem razão! Uau!
+<053.006> Ai, ai! Parem logo com isso!
+<053.007> ............
+#### SLOT 054  livre=9443 bytes
+<054.000> Está quieto demais...
+<054.001> Tem razão.
+<054.002> Ei! Ei! Vamos para casa.
+<054.003> Acabamos de chegar. Não é tão assustador.
+<054.004> Ryorin, às vezes você é tão fofa.
+<054.005> Mas você não ficou aqui um tempo?
+<054.006> Fiquei, mas não ouvi nada naquela época.
+<054.007> Tem algo ali.
+<054.008> aaaaaaaagh!
+<054.009> Aquela boba! Ela fugiu!
+<054.010> Cuidado! Sinto monstros por perto.

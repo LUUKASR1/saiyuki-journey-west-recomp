@@ -1,0 +1,108 @@
+# EBEVENTM.DAT - 43 eventos. Traduza apenas o texto depois de '> '. Nao mexa nas tags <slot.idx>.
+#### SLOT 000  livre=11714 bytes
+<000.000> Isso. Finalmente posso sair desta pedra!
+<000.001> Afaste-se da pedra, é perigoso. Lá vou eu.
+#### SLOT 003  livre=11932 bytes
+<003.000> Vocês três contra uma garota.... se sentindo muito machos?
+<003.001> A culpa é sua...
+<003.002> Que frustrante!
+#### SLOT 004  livre=11198 bytes
+<004.000> Ótimo! Parece que ele fugiu.
+<004.001> Vocês! Vocês são monstros!?!
+<004.002> O quê?
+<004.003> Hmmmph! Receber ajuda de um bando de monstros! Que humilhação.
+<004.004> Ei, espere!
+#### SLOT 005  livre=11860 bytes
+<005.000> Nããão! Como ousam fazer isso comigo, não vou esquecer.
+<005.001> Da próxima vez que nos virmos, será seu fim. Lembrem-se disso!
+#### SLOT 006  livre=11996 bytes
+<006.000> Vou contar de vocês ao velho Boi!
+<006.001> Ele vai fazê-los pagar por atacar o território dele.
+#### SLOT 007  livre=11912 bytes
+<007.000> As Planícies das Cerejeiras são minhas. São minhas!
+#### SLOT 008  livre=11907 bytes
+<008.000> Para peões, vocês lutam bem.
+<008.001> Vocês lutaram bem hoje. Por ora, eu cedo.
+<008.002> Aguardo com ansiedade nosso próximo encontro. Preparem-se!
+#### SLOT 009  livre=12152 bytes
+<009.000> ???
+<009.001> ???
+#### SLOT 010  livre=12097 bytes
+<010.000> Pego leve com vocês e é assim que me retribuem?
+#### SLOT 011  livre=12152 bytes
+<011.000> ???
+<011.001> ???
+#### SLOT 012  livre=12192 bytes
+#### SLOT 013  livre=12192 bytes
+#### SLOT 014  livre=12116 bytes
+<014.000> Seu moleque!
+#### SLOT 015  livre=12192 bytes
+#### SLOT 016  livre=12081 bytes
+<016.000> Nunca me insultaram tanto na vida. Quem pensam que eu sou!
+#### SLOT 017  livre=12102 bytes
+<017.000> Vocês são os primeiros a me vencer!
+#### SLOT 018  livre=12077 bytes
+<018.000> Nunca me insultaram tanto na vida. Quem pensam que eu sou!
+#### SLOT 019  livre=11916 bytes
+<019.000> Hummmph!
+<019.001> O quê? Uma garota?
+#### SLOT 020  livre=11774 bytes
+<020.000> Enfim, saí!
+<020.001> Estou meio cansada.
+<020.002> Kinrei!
+#### SLOT 021  livre=12111 bytes
+<021.000> Não posso ter perdido! Eu não!
+#### SLOT 022  livre=12031 bytes
+<022.000> Não acredito que bateram num velho!
+#### SLOT 023  livre=12152 bytes
+<023.000> ???
+<023.001> ???
+#### SLOT 024  livre=12152 bytes
+<024.000> ???
+<024.001> ???
+#### SLOT 025  livre=12099 bytes
+<025.000> Que insolência! Não sabem quem eu sou?
+#### SLOT 026  livre=12054 bytes
+<026.000> Mas aquela era minha maior armadilha!
+<026.001> Não acredito! Não pode ser!
+#### SLOT 027  livre=12092 bytes
+<027.000> Vocês são os primeiros a se sair tão bem contra mim.
+#### SLOT 028  livre=12033 bytes
+<028.000> Nunca me insultaram tanto na vida.
+#### SLOT 029  livre=12024 bytes
+<029.000> Perder duas vezes para as mesmas pessoas? Devo estar ficando velho.
+#### SLOT 030  livre=12152 bytes
+<030.000> ???
+<030.001> ???
+#### SLOT 031  livre=12152 bytes
+<031.000> ???
+<031.001> ???
+#### SLOT 032  livre=12050 bytes
+<032.000> Ainda não acabou!
+#### SLOT 033  livre=12152 bytes
+<033.000> ???
+<033.001> ???
+#### SLOT 034  livre=11360 bytes
+#### SLOT 035  livre=12100 bytes
+<035.000> Sanzo! Vejo que tem bons amigos.
+#### SLOT 036  livre=11640 bytes
+<036.000> Não pode ser! Nunca perdi para ninguém.
+<036.001> Vocês ainda não venceram. Sua morte logo virá!
+<036.002> Mas não só vocês ... toda a vida ... será perdida.
+<036.003> Aaaaaaaa!
+#### SLOT 037  livre=11608 bytes
+<037.000> Isso não devia acontecer! Como pude perder para esses vermes?
+<037.001> Ha ha, chegará a hora em que todos vocês serão destruídos.
+<037.002> Nós ficaremos bem! Mas vocês vão morrer. Ha ha ha ha...
+<037.003> Hmmmph!
+#### SLOT 038  livre=12113 bytes
+<038.000> Que humilhação!
+#### SLOT 039  livre=11360 bytes
+#### SLOT 040  livre=11360 bytes
+#### SLOT 041  livre=11360 bytes
+#### SLOT 042  livre=11360 bytes
+#### SLOT 043  livre=12152 bytes
+<043.000> ???
+<043.001> ???
+#### SLOT 044  livre=11830 bytes
+<044.000> Uaaa ha ha...

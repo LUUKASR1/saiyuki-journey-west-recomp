@@ -1,0 +1,420 @@
+<017.012> Sacerdote? Quer dizer que tudo isso é por causa de um sacerdote?
+<017.013> Hahahahah! Quer dizer que não consegue pegar nem um sacerdotezinho?
+<017.014> Idiota! Você ignora a mim e ao seu filho só para pegar um sacerdote?
+<017.015> Entendo como se sente, mas eles são incrivelmente poderosos.
+<017.016> Calados, seus idiotas! Se depender de vocês, nunca vai ficar pronto!
+<017.017> Seria mais fácil aceitar se você estivesse me traindo!
+<017.018> Como pode pensar isso! Eu nunca...
+<017.019> Claro que não! Agora! Eu vou pegar esse sacerdote! Espere só!
+<017.020> Hã?
+<017.021> Ufa...ela foi embora.
+#### SLOT 018  livre=4628 bytes
+<018.000> O que houve? Esta cidade está num silêncio mortal.
+<018.001> Será que fizeram todos dormirem de novo?
+<018.002> Ah, tem alguém ali.{n}Com licença....
+<018.003> Hã? Tem algo errado! Os olhos daquela mulher estavam quase vermelhos de sangue.
+<018.004> Que pote é esse? Tem algo dentro?
+<018.005> Aaaaaaaa!!{n}Tem uma criança morta aí dentro.
+<018.006> Não, ele ainda está vivo!{n}Parece estar dormindo.
+<018.007> O que está acontecendo aqui?{n}O que pretendem fazer com essas crianças?
+<018.008> Ei! Apareçam!! O que estão fazendo com essas crianças? Por que estão nesses potes?
+<018.009> Goku! Eles não vão sair com você gritando desse jeito!
+<018.010> ... Vocês... Vocês são forasteiros...
+<018.011> Só queríamos entender uma coisa.
+<018.012> Vocês olharam dentro das urnas.{n}Devem nos achar cruéis. É...ordem do Rei...
+<018.013> O rei?! O Rei mandou colocar as crianças aí? Por quê?
+<018.014> Ele vai usar os fígados delas para curar a doença dele.
+<018.015> Senhora Kikka!{n}Ela desmaiou!
+<018.016> Ele mata crianças para curar a própria doença?!
+<018.017> Se não entregarmos nossos filhos, a família inteira é condenada à morte.
+<018.018> Somos impotentes...{n}Só nos resta obedecer!
+<018.019> Tirem essas crianças daí! Vamos resolver isso com esse monstro que se diz Rei!
+<018.020> Se ele está mesmo doente, vamos achar outro jeito de curá-lo.
+<018.021> Certo! Vamos ao castelo dizer que temos uma cura.
+<018.022> Gojo! Contamos com você!
+<018.023> Ei, eu não sou médico.{n}...Bom, ao menos posso dar uma olhada!
+<018.024> Kikka, você está bem?
+<018.025> Sim. Desculpem. Só fiquei um pouco chocada. Vamos.
+#### SLOT 019  livre=4197 bytes
+<019.000> O rei está descansando. Sou o representante dele, Tigra, o mago.
+<019.001> Então acham que podem curar a doença do rei, é?
+<019.002> Só vou saber quando examinar. Mas não creio que seja preciso usar crianças!
+<019.003> (Risadinha)...{n}Vocês não sabem do que estão falando.
+<019.004> Aaaaa!! Minha cabeça! Que dor!{n}Cadê meu remédio?
+<019.005> Ouviram? A doença do rei é mortal. Remédios comuns são inúteis.
+<019.006> Só o meu remédio especialíssimo pode curá-lo!
+<019.007> Sanzo, esse cara tem cheiro de monstro. Aposto que está tramando algo!
+<019.008> Acha que usar as crianças foi ideia dele...e até o rei?
+<019.009> Isso pode ser divertido.{n}Deixa comigo.
+<019.010> Ei, aprendiz!{n}Você se acha habilidoso?{n}Que piada!
+<019.011> Como ousa dizer uma coisa dessas!
+<019.012> Primeiro, sou um mago sem igual! Não sou aprendiz. Sou um Mestre.
+<019.013> Se é assim, desafio você para uma disputa. O perdedor vai embora na hora.
+<019.014> Goku! E se você perder? O que faremos?
+<019.015> Não se preocupe. Só observe!
+<019.016> Seu tolo. Vai pagar pela insolência.
+<019.017> Vamos ver sua habilidade em mudar de forma. Vamos nos transformar...nela.
+<019.018> Hã? Eu?
+<019.019> Eu primeiro. Lá vai.
+<019.020> Que tal? Estou bonita? Ho ho ho...
+<019.021> Goku! Que maldade! Eu não rio desse jeito!
+<019.022> Você não pode me vencer! Veja!
+<019.023> E que tal isto?
+<019.024> ..........
+<019.025> Ei, você, está zombando da Senhora Kikka?
+<019.026> Minha nossa, Mestre Tigra, seu rabo está aparecendo.
+<019.027> O quê?
+<019.028> Meu rabo não está aparecendo!{n}Quer dizer...
+<019.029> Droga!
+<019.030> Acabou a farsa! Peguem o cabeça-oca!!
+<019.031> Goku! Não fale assim antes de voltar a ser você!
+<019.032> Vocês me pagam!
+<019.033> Ele está fugindo!
+<019.034> Não o deixem escapar!
+#### SLOT 020  livre=6045 bytes
+<020.000> Majestade, estamos radiantes com sua recuperação!
+<020.001> Soubemos do ocorrido. Lamentamos muito ter sido a causa..
+<020.002> Não foi culpa sua, Majestade.
+<020.003> Hum...Soubemos também das crianças. Não fazíamos ideia...
+<020.004> Que bom, temíamos que tivesse ordenado aquilo!
+<020.005> Nosso povo sofreu terrivelmente. Sentimo-nos péssimos.
+<020.006> Os monstros podem voltar. Ficariam para ajudar a proteger Nossa terra?
+<020.007> Mas... nós....nós.....
+<020.008> Desculpe, estamos a caminho da Índia. Temos que recusar sua gentil oferta.
+<020.009> Índia! É uma estrada perigosíssima.{n}Fiquem aqui.
+<020.010> Agradecemos sua preocupação. Mas precisamos seguir.
+<020.011> Aconteça o que acontecer, temos que chegar à Índia.
+<020.012> Entendemos. Parece que não há como impedi-los.
+<020.013> Por favor, aceitem isto como símbolo de Nossa gratidão.
+<020.014> Não posso aceitar...
+<020.015> Sanzo, aceite!{n}Deixe ele mostrar sua gratidão.
+<020.016> Então... Agradecemos sua generosidade!!
+<020.017> Aah, quase esqueci. Pedimos sua ajuda.
+<020.018> Procuramos meteoros caídos. Sabe de algum?
+<020.019> Meteoros? Há mais de 10 anos, um caiu no Pico do Elmo.
+<020.020> Sério! Obrigado por nos contar!
+<020.021> Rezaremos pela segurança de vocês. Tenham cuidado.
+<020.022> Hakkai...
+<020.023> Hakkai, desculpe por te impedir. Não quero esconder que você é Were. É só que..
+<020.024> Tudo bem. Ele provavelmente teria nos expulsado se você contasse.
+<020.025> VOCÊ entende. Para mim, basta.
+<020.026> ..................
+#### SLOT 021  livre=7945 bytes
+<021.000> Ei, voltei!
+<021.001> O quê? Já voltou?{n}E aí?
+<021.002> O quê?
+<021.003> O sacerdote, você o trouxe, não trouxe?
+<021.004> Cale a boca! Está vendo ele aqui?
+<021.005> Não, mas...
+<021.006> Ah, é! Taurinho! O Son Goku está com aquele sacerdote. Que macaco irritante!
+<021.007> O quê? Ele saiu da rocha?
+<021.008> O que foi? Não está com medo, está?
+<021.009> Por que eu teria medo de alguém que dormiu por 500 anos?
+<021.010> Enfim, vou para casa. Estou preocupada com nosso menino.
+<021.011> Espere um pouco...
+<021.012> O quê? Volto logo. Não se preocupe! Eu cuido daquele sacerdote.
+<021.013> Não, não é isso. É sobre o menino.
+<021.014> O quê? O que tem nosso menino?
+<021.015> Veio alguém de casa. Disse que o menino não aparece faz um tempo.
+<021.016> O quê? O que está fazendo aqui? Por que não está procurando por ele?!
+<021.017> Calma! Ele não é um bebê. Não se preocupe tanto.
+<021.018> Que coisa mais tola de se dizer. E se ele foi sequestrado? O que você faria?
+<021.019> Se algo acontecer a ele, eu te mato. E você se diz pai. Vou te deixar!
+<021.020> Espere!!
+<021.021> Chefe, não devia ir atrás dela?
+<021.022> Nah, ela voa mais rápido que eu.
+<021.023> Além disso, eu queria ver quem conseguiria sequestrar nosso menino!
+#### SLOT 022  livre=8627 bytes
+<022.000> A estrada se divide de novo. Vamos perguntar sobre os caminhos.
+<022.001> Pergunte também sobre os meteoros.
+<022.002> Ah, é, tem razão.
+<022.003> Dizem que um meteoro caiu no cume do Pico de Fogo há alguns anos!
+<022.004> Onde fica isso?
+<022.005> Na estrada do norte. A estrada que não pegamos.
+<022.006> Aaah, Pico de Fogo...
+<022.007> Vai fazer calor. É melhor levar bastante água.
+<022.008> Devíamos pegar suprimentos em Yuimen também. Enfim, vamos ao Pico de Fogo.
+<022.009> Má notícia! Um meteoro caiu num lugar chamado Pico do Elmo.
+<022.010> Onde fica isso?
+<022.011> Disseram que fica na estrada do sul, a que não pegamos. Acho que não é tão longe.
+<022.012> Aproveitando, podemos explorar a região também.
+<022.013> Aquela Montanha da Névoa é sinistra! Não quero ir lá!
+<022.014> Já devia estar acostumada, depois do Templo da Sorte. Pare de agir feito criança.
+<022.015> Não sou criança! Pronto!
+<022.016> Tudo bem. Nós entendemos.
+#### SLOT 023  livre=8434 bytes
+<023.000> Oba! Uma cidade.{n}Onde vamos ficar?
+<023.001> Antes de decidir, quero perguntar sobre a estrada adiante. Ela se divide de novo.
+<023.002> Eu vou perguntar.
+<023.003> Que horror. Estão procurando duas garotas perdidas.
+<023.004> Não era isso que você devia perguntar!
+<023.005> Mas as duas foram para as colinas e nunca voltaram. Não está preocupado?
+<023.006> Há quanto tempo sumiram?
+<023.007> Faz oito dias. São irmãs, e só têm 10 anos. Espero que estejam bem.
+<023.008> Difícil dizer.{n}Não conseguiram achá-las?
+<023.009> Bom, dizem que ultimamente há monstros. Têm medo demais de ir procurar!
+<023.010> Não podemos abandoná-las! Sanzo?
+<023.011> Certo! Vamos procurar!
+#### SLOT 024  livre=2407 bytes
+<024.000> Oba! Chegamos em casa!
+<024.001> Sanzo, é melhor dizer a elas que não são mais humanas.
+<024.002> Sim, mas o que eu digo? Elas são só crianças.
+<024.003> Por que essa cara triste? É porque agora somos monstros?
+<024.004> Hã?
+<024.005> Vocês já sabiam?
+<024.006> Claro que sabíamos!{n}É o nosso corpo!
+<024.007> Mas eu continuo sendo eu. A Ginrei e eu somos quem éramos. Nada mudou.
+<024.008> Mas, Kinrei...
+<024.009> Ginrei! Se você se vir como monstro, vai virar um de verdade.
+<024.010> O que mudou em nós? Somos as mesmas de antes! Não é?
+<024.011> ............
+<024.012> Não se preocupe! Elas vão ficar bem. Vão dar conta.
+<024.013> É, parece que vão.
+<024.014> Mãe! Mãe!
+<024.015> Ginrei! Kinrei! Vocês estão a salvo. Ah, que felicidade!!!!
+<024.016> Essas pessoas nos ajudaram.
+<024.017> Não tenho como agradecer por encontrá-las! Com todos aqueles monstros...
+<024.018> É, e eles deram uma surra em todos! Agora não tem mais monstro.
+<024.019> Obrigada, muito obrigada.
+<024.020> Só estamos felizes que as duas estejam a salvo.
+<024.021> Não é muito, mas por favor aceite isto...
+<024.022> Não posso...Nós não...
+<024.023> Por favor! Deixe-nos mostrar nossa gratidão...
+<024.024> Então devo aceitar! Obrigado!
+<024.025> Para onde vão agora?
+<024.026> Estamos a caminho da Índia.
+<024.027> É muito longe. Quando saírem da cidade, peguem a estrada do norte.
+<024.028> Ao sul fica o Penhasco do Dragão. Há 16 anos a montanha desabou. É um deserto.
+<024.029> Há 16 anos? Foi porque um meteoro caiu lá?
+<024.030> Sim, é uma história assustadora, mas uma estrela caiu do céu e partiu a montanha.
+<024.031> Acho que já sabemos para onde ir.
+<024.032> Tchau, vocês duas, não se metam em encrenca! Tá?
+<024.033> Mesmo se nos metermos, damos conta!
+<024.034> Kinrei!
+<024.035> Ah, desculpe. Vamos ficar longe de encrenca, não se preocupe!
+<024.036> Ah, ainda fico um pouco preocupada.
+<024.037> Ela não está sozinha. Tenho certeza de que vai ficar bem!
+<024.038> Até mais. Cuidem-se.
+<024.039> Para onde vão daqui?
+<024.040> Estamos a caminho da Índia. Ainda é muito longe.
+<024.041> É muito longe. Quando saírem da cidade, peguem a estrada do norte.
+<024.042> Ao sul fica o Penhasco do Dragão. Há 16 anos a montanha desabou. É um deserto.
+<024.043> Há 16 anos? Foi porque um meteoro caiu lá?
+<024.044> Sim, é uma história assustadora, mas uma estrela caiu do céu e partiu a montanha.
+<024.045> Acho que já sabemos para onde ir.
+<024.046> Ei, Ginrei, por que não vamos com eles?
+<024.047> O quê? Por quê?
+<024.048> Talvez a gente possa ajudar. Afinal...bom, você sabe.
+<024.049> Mas...
+<024.050> Quem sabe o que teria nos acontecido se eles não tivessem vindo?
+<024.051> Não quer retribuir?
+<024.052> Sim, se pudermos ajudar...
+<024.053> Bom, então está decidido! Vamos!
+<024.054> Como assim, \DVamos\D?
+<024.055> O que está dizendo?{n}Essa menina...
+<024.056> Tudo bem, mãe. Não vou esquecer de trazer um presentinho ou dois.
+<024.057> Por favor, deixe-as vir. Nós as protegeremos.
+#### SLOT 025  livre=9303 bytes
+<025.000> O que está havendo? Por que não se esforçam mais para pegar aquele cajado?!
+<025.001> Como assim?
+<025.002> Vala e Yaksa não estão levando isso a sério. Por isso desistiram tão cedo.
+<025.003> Bom, não tem jeito. Não é a função deles.
+<025.004> Deva! Se fôssemos nós mesmos, já teria acabado. Por que não vamos?
+<025.005> Calma, Nagini. Acha que é algo que nós precisamos resolver? É só um humano!
+<025.006> Não é só o humano. Ele tem amigos poderosos.
+<025.007> E, enquanto tiver aqueles Guardiões, pode causar problemas!
+<025.008> Deixe que ele reúna todos. Aí pegamos o cajado.
+<025.009> Quem manda aqui sou eu. Você vai esperar minhas instruções.
+<025.010> Não vou mais te ouvir.{n}Vou eu mesma.
+<025.011> Espere, Nagini! Não me desafie!
+<025.012> Cale a boca! Para você tanto faz! Não tem nada a perder se falharmos!
+<025.013> Mas eu, se falhar, todo o clã dos dragões será exterminado!
+<025.014> ..................
+<025.015> A Nagini nem me mencionou! Então ela acha que eu não valho nada, é?!
+<025.016> Vou mostrar a ela. Vou resolver isso sozinha.
+#### SLOT 026  livre=7191 bytes
+<026.000> Bom dia, pessoal!
+<026.001> Ei! Que surpresa. Você nunca é o primeiro a acordar.
+<026.002> Hoje deve chover.
+<026.003> Que grosseria! É que vocês acordam cedo demais!
+<026.004> Ei! Venham cá!{n}A Kikka não está nada bem.
+<026.005> O que houve?
+<026.006> Ela respira, mas não acorda. O corpo está frio. Gojo, não pode fazer algo?
+<026.007> Não sou médico. Mas acho que um médico humano não adiantaria.
+<026.008> Você pode ajudá-la?
+<026.009> Não sei. Não sei por onde começar.
+<026.010> Aaah...tenho uma ideia ....
+<026.011> O quê?{n}Hakkai, sabe o que ela tem?
+<026.012> Não, mas meu mestre mora aqui perto e entende muito de remédios.
+<026.013> Que ótimo. Mas por que essa cara de relutância?
+<026.014> Não quero muito vê-lo agora...
+<026.015> Não é hora para isso! A Kikka está doente!
+<026.016> Certo, mas todos vocês têm que vir comigo. Não quero ir sozinho.
+<026.017> O quê!{n}Controle-se, isso não é do seu feitio.
+<026.018> Falar é fácil......{n}Isso é difícil para mim...
+#### SLOT 027  livre=1274 bytes
+<027.000> Acha que aquela fruta vai curá-la?
+<027.001> Se meu mestre diz que vai, pode ter certeza.
+<027.002> Desculpem ter preocupado todos.
+<027.003> Nossa, ela parece ótima, não? Aquela fruta é poderosa.
+<027.004> Kikka! Ficamos tão preocupados... Achamos que você ia morrer.
+<027.005> Obrigada por tudo, vovô.
+<027.006> O quê!?
+<027.007> Como assim, vovô?
+<027.008> A Kikka é minha neta.
+<027.009> ...Algum problema?
+<027.010> Eu nunca soube que você era aluno do meu avô.
+<027.011> Mestre! Por que nunca me contou?
+<027.012> Nós, espíritos das árvores, quase nunca saímos do lugar onde nascemos.
+<027.013> A Kikka nasceu depois que você partiu em suas viagens.
+<027.014> Então posso te chamar de irmão daqui em diante?
+<027.015> Não, não! Não faça isso! Não ia parecer certo!
+<027.016> E eu achando que finalmente tinha ganhado um irmão mais velho...
+<027.017> Era Sanzo, não era? Por que você viaja com o Hakkai?
+<027.018> Você é humano, não é? Não tem medo de nós? Ou está tentando nos usar?
+<027.019> Jamais! Isso nunca me passou pela cabeça.
+<027.020> Sério? Então você é diferente dos outros humanos que conheço.
+<027.021> O Hakkai é um bom rapaz. Eu garanto. Por favor, trate-o bem!
+<027.022> Claro! Na verdade, é ele quem me trata bem.
+<027.023> Agora, não sou digno nem de ser chamado de companheiro.
+<027.024> Sanzo! Não é verdade!
+<027.025> Já somos amigos! Quem precisa ser digno disso!
+<027.026> Bom, parece que não há com o que se preocupar. Adeus!
+<027.027> Enfim. Era Sanzo, não era? Por que você viaja com o Hakkai?
+<027.028> Você é humano, não é? Não tem medo de nós? Pode me dizer por quê?
+<027.029> Eu conto com eles!
+<027.030> Eles são meus amigos!
+<027.031> Pode ser verdade.
+<027.032> É, mas eles são tão bons e confiáveis.
+<027.033> Sou eu quem não está fazendo a minha parte.
+<027.034> Sei que preciso melhorar.
+<027.035> Entendo. Você é diferente dos outros humanos.
+<027.036> Hakkai, Kikka. Parece que acharam bons amigos. Boa sorte!
+<027.037> Deixa comigo!
+<027.038> Eu sei, vovô.
+<027.039> Bom, devo dar uns presentes de despedida à minha neta e ao meu aluno?
+<027.040> Certo, levem isto com vocês!
+<027.041> Esta não é a Fruta Angelical? Posso mesmo aceitar?
+<027.042> É minha! Se eu digo que pode, então pode!
+<027.043> Mestre, podia ter feito isso antes!
+<027.044> Ho ho ho. Cuidem-se e boa viagem. Nós, velhos, vamos para casa!
+<027.045> Jamais! Nunca achei que eles fossem assustadores!
+<027.046> Talvez só eu pense assim, mas os considero amigos.
+<027.047> O que me assusta é que eles se cansem de mim.
+<027.048> Tenho muita sorte de eles virem comigo.
+<027.049> É mesmo.... Amigos....
+<027.050> É só a minha opinião.
+<027.051> Sanzo, não diga só! Você não é o único que pensa assim!
+<027.052> Isso é motivo para chorar? Se não somos amigos, somos o quê?
+<027.053> É verdade, mas ninguém nunca me chamou de amigo antes.
+<027.054> Não é algo que se diga em voz alta. Somos amigos. Para que dizer?
+<027.055> Desculpem, estou ficando meio sem graça.
+<027.056> Hmmm...amigos...que bom.....
+<027.057> O quê! Agora ele está chorando!
+<027.058> Viu, até o Mestre se emocionou.
+<027.059> Hakkai, decidi! Tenho que ir com vocês.
+<027.060> Mestre!
+<027.061> Hã... Será um prazer ter você conosco....
+#### SLOT 028  livre=8552 bytes
+<028.000> Ainda está claro, mas vamos ficar nesta cidade esta noite.
+<028.001> Oba!{n}Posso ir brincar?
+<028.002> Pode, mas não sozinha. É perigoso demais.
+<028.003> Não sou criança!
+<028.004> Sanzo, você não devia dizer essas coisas.
+<028.005> Posso ir com você? Queria comer alguma coisa.
+<028.006> Eu também quero ir.
+<028.007> Certo, vamos! Vamos!
+<028.008> Este lugar é enorme...
+<028.009> Pode se impressionar, mas o próximo é o Penhasco do Dragão. Melhor estarmos prontos.
+<028.010> O quê?
+<028.011> Um meteoro caiu no Penhasco do Dragão, certo?
+<028.012> Com certeza alguém vai aparecer lá. Então é melhor estarmos preparados.
+<028.013> Ah, quase esqueci.
+<028.014> Não. Você tinha esquecido, né?
+#### SLOT 029  livre=7294 bytes
+<029.000> Certo. Daqui em diante volta a ser uma estrada só.
+<029.001> Não devíamos ao menos perguntar sobre as condições da viagem?
+<029.002> Tem razão.
+<029.003> Eu vou. Eu vou perguntar!
+<029.004> Não esqueça de perguntar sobre os meteoros.
+<029.005> Por que será que a Senhora Kannon não me contou nada sobre tudo isso?
+<029.006> Ela é sempre assim! Sempre guardando segredos...
+<029.007> Goku, o que está dizendo? Não devia falar assim da Senhora Kannon!
+<029.008> Tá, tá. Desculpe!
+<029.009> A pessoa disse que há um reino chamado Pteron logo adiante.
+<029.010> Que tipo de lugar é?
+<029.011> Bom, ele não disse nada específico.
+<029.012> Também disse que não dá para passar pela Montanha das Nuvens, na fronteira da Índia.
+<029.013> Não dá para passar? Por quê?
+<029.014> Ele não sabe. Disse que ninguém que foi por lá ultimamente voltou.
+<029.015> Ou seja, você não descobriu nada útil!
+<029.016> Não precisa ficar bravo! O cara não sabia mais nada!
+<029.017> E os meteoros?
+<029.018> Ele disse que um caiu no Penhasco do Dragão.
+<029.019> Já estivemos lá. Isso não ajuda.
+<029.020> Goku, tudo bem. Agora sabemos que é preciso cuidado na Montanha das Nuvens.
+<029.021> Viu, foi útil.
+<029.022> Você chama isso de útil!{n}Isso nem...
+#### SLOT 030  livre=8570 bytes
+<030.000> Como eu viro um Demônio?
+<030.001> Todo mundo a quem pergunto sai correndo!
+<030.002> É só me ensinarem como. Tem que haver um jeito.
+<030.003> Não é que não haja um jeito...
+<030.004> Hã? Quem é você? Há quanto tempo está aí?
+<030.005> Você parece melhor que o resto do lixo por aqui. Talvez tenha potencial.
+<030.006> Você? Você é um Demônio?
+<030.007> Sou. O que está disposto a fazer por mim para eu te tornar um Demônio?
+<030.008> Faço qualquer coisa! Qualquer coisa, sério!
+<030.009> Há um sacerdote chamado Sanzo que viaja com um bando de monstros. Quero o cajado dele.
+<030.010> Só isso? Você mesmo não conseguiria?
+<030.011> Espera que eu faça algo tão servil?
+<030.012> Não me importa o que faça com o sacerdote e os outros. Só me traga o cajado!
+<030.013> Entendido. Deixe comigo.
+<030.014> Espere!{n}Antes de ir, vou despertar seu poder adormecido.
+<030.015> Em nome de Asura, invoco as chamas ardentes do Abismo para banhar esta criança!
+<030.016> Que poder é este crescendo dentro de mim?
+<030.017> É o seu verdadeiro poder. Estava trancado no fundo de você.
+<030.018> Ah, é, quem é Asura? Amigo seu?
+<030.019> Não diga esse nome à toa! Ele é o mestre de todos os Demônios.
+<030.020> Oh! Queria conhecê-lo. Agradeça a ele por mim!
+<030.021> Hum, ele vai ser um ótimo peão.
+<030.022> Vou mostrar ao Asura que meu jeito é melhor que o da Nagini.
+<030.023> Serpentes não são mais fracas que dragões. Que ela e seus dragões sejam destruídos.
+<030.024> Se eu fizer esse garoto tomar o lugar da Nagini, tudo fica mais fácil para mim.
+<030.025> Ha ha ha haha! Ha ha ha!
+#### SLOT 031  livre=7230 bytes
+<031.000> Que estranho você não conseguir dormir!
+<031.001> Não sei por quê. Desculpe incomodar. É que sozinho não há nada para fazer.
+<031.002> Ah, eu estou bem. Você também parece bem, mas não está muito cansado?
+<031.003> Dizem que, quando se está cansado demais, não se consegue dormir.
+<031.004> É mesmo?{n}Então talvez devêssemos ir mais devagar amanhã.
+<031.005> Iaaaaaaa!
+<031.006> Parece a Ryorin!
+<031.007> Veio lá de fora!
+<031.008> Ryorin! O que houve?{n}Controle-se.
+<031.009> Um fantasma...
+<031.010> Sanzo! Vi um fantasma no poço!!
+<031.011> Então você consegue me ver...
+<031.012> Iaaaaa!! Lá está ele de novo!
+<031.013> Ele está muito bem vestido, quase como um rei.
+<031.014> Sou o rei deste reino. Agora preso nesta forma...
+<031.015> Rei? Quando você foi rei?
+<031.016> Até o mês passado. Meu Ministro me aconselhou a explorar a cidade em segredo.
+<031.017> Eu descansava nesta estalagem quando meu Ministro virou monstro e tomou meu corpo!
+<031.018> Ele expulsou minha alma, e agora devo vagar como espírito.
+<031.019> Então o Rei do castelo é falso!
+<031.020> Eu imploro, recuperem meu corpo para mim. Darei o que pedirem.
+<031.021> Não precisa nos dar nada. Cuidaremos do monstro. Deixe conosco.
+<031.022> Eu sabia que você diria isso. Amanhã vamos ao castelo.
+<031.023> Por favor...Serei grato...
+<031.024> Como podem estar tão calmos?{n}Não estão com medo?
+<031.025> Não. Se ele não é má pessoa, por que teríamos medo?
+<031.026> Você é só uma criança!
+<031.027> Não sou criança!{n}Seu malvado!
+#### SLOT 032  livre=7033 bytes
+<032.000> E? É só isso que tem a dizer, Baa?
+<032.001> Por favor! Ninguém imaginaria que a armadilha não os pegaria!
+<032.002> Seu tolo! O fato é que não funcionou!
+<032.003> E que direito vocês dois têm de gritar com ele? Nyoi? Rhinon?
+<032.004> Pelo que me lembro, vocês dois também falharam!!!!
+<032.005> P..p..por favor, nos perdoe!

@@ -1,0 +1,2503 @@
+<B3128!11> Arquivo
+<B3134!11> Tam. grupo
+<B3158!19> Nível Were agora:
+<B316C!19> Medidor Were:
+<B3180!23> Medidor Were no máximo.
+<B3198!31> {e}C5%s{e}C7 aprendeu {e}C5%s{e}C7.
+<B31B8> Objetivo
+<B31C4!11> Objetivo{n}
+<B31D0> Tire o selo da rocha
+<B31E8!19> Derrote os inimigos
+<B31FC> Derrote os inimigos
+<B3210> Derrote o Dragão
+<B3224> Ajude Gojo a fugir
+<B3238> Derrote o Velho Nyoi
+<B324C> Derrote Rhinon
+<B325C> Derrote Madame P. Ivy
+<B3274> Derrote Mahoraga
+<B3284> Limpe o sangue
+<B32A0> Derrote Yaksa
+<B32B0> Derrote o Rei Kobi
+<B32C4> Derrote os inimigos
+<B32D8> Derrote os inimigos
+<B32EC> Derrote o Mestre Tigra
+<B3300> Derrote Vala e Apsara
+<B3318> Derrote o Pr. Reikan
+<B3330> Derrote a Sra. Tessen
+<B3344> Derrote o Pr. Reikan
+<B335C> Derrote Kinkaku
+<B336C> Derrote Ginkaku
+<B337C> Derrote Windy
+<B338C> Derrote Chin Genshi
+<B33A0> Derrote o Mestre Ko
+<B33B4> Derrote Nagini
+<B33C4> Derrote o Pr. Reikan
+<B33DC> Derrote o Mestre Baa
+<B33F0> Derrote Kid Pyric
+<B3404> Derrote Mad Turtle
+<B3418> Derrote Scorpia
+<B3428> Derrote os inimigos
+<B343C> Derrote os inimigos
+<B3450> Derrote o Sr. Taurus
+<B3464> Derrote Kid Pyric
+<B3478> Derrote Mahoraga
+<B3488> Derrote Deva
+<B3494> Derrote Vala
+<B34A0> Derrote Apsara
+<B34B0> Derrote Garda
+<B34C0> Derrote Yaksa
+<B34D0> Derrote Nagini
+<B34E0> Derrote Deva
+<B34EC> Derrote Garda
+<B34FC> Derrote Asura
+<B350C> Derrote Asura
+<B351C> Derrote os inimigos
+<B3530> Derrote os inimigos
+<B3544> Derrote os inimigos
+<B3558> Derrote os inimigos
+<B356C!19> Derrote os inimigos
+<B3580!19> Derrote os bandidos
+<B3594!19> Derrote M. Bones
+<B35A8> Personagem
+<B35B4> Grupo
+<B35C0> Equip.
+<B35CC> Ataques
+<B35D8> Forma Were
+<B35E4> Equip.
+<B35F0> Ataques
+<B35FC> Forma Were
+<B3608> Equip.
+<B3614> Ataques
+<B3620> Forma Were
+<B362C> Equip.
+<B3638> Ataques
+<B3644> Forma Were
+<B3650> ATQ mágico
+<B365C> DEF mágica
+<B3668> Todos(s/ STN)
+<B3674> Fugas
+<B368C> Dano inimigo
+<B369C> Não equipável (erro)
+<B36B4!15> Obteve %s!
+<B36D0> Em linha
+<B36DC!11> Escudo tot.
+<B36E8!19> Ajuda a subir %s
+<B36FC!11> Adorno
+<B3708!19> Mov. água+, Cura
+<B371C!11> %s nível %W
+<B3728!11> Sem preço
+<B3734!11> Todos, Cura
+<B3740!11> Todos(XSTN)
+<B374C!15> Nada equipado
+<B375C!31> Trocar o equipamento?
+<B377C> Pode trocar
+<B378C> Ataque físico
+<B37A8> Poder Guardião
+<B37B8> Ataque Were
+<B37C4> Batalhas
+<B37D4> Vitórias
+<B37E0> Fugas
+<B37F0> Werechanges
+<B3800> Were/Guardião
+<B3810> Resultados
+<B3820> Info. do item
+<B382C> Usar item
+<B3838> Crescente
+<B3844> Decrescente
+<B3850> Personalizado
+<B385C> Por nível
+<B3868> Por magia
+<B3874> Por velocidade
+<B3880!11> (Guardião)
+<B388C!15> Ver página 2
+<B389C!15> Ver página 1
+<B38AC!15> Dano total
+<B38BC!15> Itens atuais
+<B38CC!59> %s já está no máximo. Escolha outro personagem.
+<B3908!47> %s não pode usar. Escolha outro personagem.
+<B3938!31> Escolher este personagem?
+<B3958!31> O atributo aumentou.
+<B3978!19> Escolha personagem
+<B398C!19> Escolha personagem
+<B39A0!11> Selec. item
+<B39AC!11> Escolha um
+<B39B8!11> personagem.
+<B39C4!15> Trocar com
+<B39D4!19> Nada usável
+<B39E8!19> Nada usável
+<B39FC> Equipamento
+<B3A08> Ataques
+<B3A14> Forma Were
+<B3A20> Som
+<B3A2C> Efeitos sonoros
+<B3A3C> Animações
+<B3A50> Legendas
+<B3A60> Girar câmera
+<B3A74> Vibração
+<B3A80> Só 1 vez
+<B3A8C!11> Capítulo 1
+<B3A98!11> Capítulo 2
+<B3AA4!11> Capítulo 3
+<B3AB0!11> Capítulo 4
+<B3ABC> Esp. Sonhos
+<B3ACC> T. da Sorte
+<B3ADC> Cav. do Tigre
+<B3AE8> Cav. do Lótus
+<B3AF4> Labirinto
+<B3B00> Labirinto
+<B3B0C> Cav. da Névoa
+<B3B18> Vento Negro
+<B3B28> Vento Negro
+<B3B38> Ilha do Falcão
+<B3B44> Refúgio Ko
+<B3B50> Cerejeiras
+<B3B60> Cerejeiras
+<B3B70> Refúgio Ko
+<B3B7C> Rio do Lodo
+<B3B88> Rio do Lodo
+<B3B94> Refúgio Ko
+<B3BA0> Vento Negro
+<B3BB0> Vento Negro
+<B3BC0> Refúgio Ko
+<B3BCC> Mt. da Névoa
+<B3BDC> Mt. da Névoa
+<B3BEC> Mt. Nuvens
+<B3BF8> Mt. Nuvens
+<B3C04> Pico do Elmo
+<B3C10> Vento Negro
+<B3C20> Vento Negro
+<B3C30> Vento Negro
+<B3C40> Rio do Lodo
+<B3C4C> Mt. Nuvens
+<B3C58> Pico do Elmo
+<B3C64> Refúgio Ko
+<B3C70> Pen. Dragão
+<B3C80> Vento Negro
+<B3C90> Refúgio Ko
+<B3C9C> Vento Negro
+<B3CAC> Pen. Dragão
+<B3CBC> Refúgio Ko
+<B3CC8> Desf. Morto
+<B3CD4> Pen. Dragão
+<B3CE4> Refúgio Ko
+<B3CF0> Tempestade
+<B3CFC> Tempestade
+<B3D08> Ilha do Falcão
+<B3D14> Rio do Lodo
+<B3D20> Rio do Lodo
+<B3D2C> Pico de Gelo
+<B3D38> Pico de Gelo
+<B3D44> Pico de Gelo
+<B3D50> Mt. Infinito
+<B3DA0> Prólogo
+<B3DAC> Capítulo 1
+<B3DB8> Capítulo 2
+<B3DC4> Capítulo 3
+<B3DD0> Capítulo 4
+<B3DDC!11> Ocupado
+<B3DE8!11> Novos dados
+<B3DF4!11> Os dados
+<B3E00!11> corrompidos
+<B3E0C!11> Mapa geral
+<B3E18!11> Pré-batalha
+<B3E24!15> Em evento
+<B3E34!11> Em batalha
+<B3E40!11> Medalhas
+<B3E4C!19> MEMORY CARD %W
+<B3E60> MEMORY CARD 1
+<B3E74> MEMORY CARD 2
+<B3E88> MEMORY CARD 1
+<B3E9C> MEMORY CARD 2
+<B3EB0> Ouvir músicas
+<B3EBC> Ver vídeos
+<B3EC8> Efeitos sonoros
+<B3ED8> A manhã em que Sanzo parte em viagem. Cheia de empolgação e expectativa.
+<B3F30> Prepare-se para a batalha! Cordas e shitarr deixam o ar eletrizante.
+<B3F74> A música de viagem de Sanzo. Bons e maus momentos, todos ficarão na memória.
+<B3FBC> Tema da loja. Um som levemente chinês.
+<B3FEC> Tema do boticário. Também tem um toque chinês.
+<B402C> Tema do dojô. Qualquer semelhança com outra música é pura imaginação sua.
+<B4080> Tema da mesa de cartas. Um som mais adulto.
+<B40B0> Tema do Posto. Animado, mas bem relaxante.
+<B40E4> Tema do ferreiro. Feito no ritmo do martelo e da tenaz.
+<B412C> Canção da vitória. Um momento de alívio em meio à pressão da aventura.
+<B4174> Réquiem da derrota. Leva à cena de fim de jogo, por isso é sombrio e triste.
+<B41C4> Tema de Son Goku. Baseado na imagem do Goku forte e despreocupado.
+<B4214> A batalha contra Taurus. A imagem da presença esmagadora de Taurus.
+<B425C> Uma melodia para quando algo estranho, misterioso ou duvidoso está acontecendo.
+<B42B0> Uma melodia para quando o grupo está num lugar novo e estranho ou diante de magia.
+<B4304> Baseado na imagem positiva do grupo unido para derrotar o inimigo.
+<B4354> Tema de Chin Genshi. Será que ele é tão avoado quanto parece?
+<B4398> Um som tenso, baseado na imagem de Sanzo lutando contra demônios ferozes.
+<B43E8> A batalha final. O clímax da história. A luta pela paz do mundo inteiro.
+<B443C> Melodia de uma rua movimentada. Crianças brincando, vendedores gritando, alegre e animada.
+<B4494> Uma melodia triste. Na verdade, um arranjo de uma das candidatas a música de abertura.
+<B44E4> Uma melodia para momentos cômicos. Eles trazem risadas a uma jornada longa e cansativa.
+<B4538> Melodia do amor. Também usada quando o grupo está totalmente seguro.
+<B4584> Uma melodia para quando Sanzo descobre seu passado. Será capaz de lidar com isso?
+<B45D8> Pela Verdade, pelo Bem e pela Justiça!
+<B45F8> O tema do mal... Esses caras são maus, muito maus. Estão tramando algo terrível.
+<B4650> O problema foi resolvido e a paz voltou. A calmaria depois da tempestade.
+<B46A0> A melodia das aparições da Senhora Kannon e dos Guardiões.
+<B46E4> Uma melodia para quando é preciso tomar uma decisão difícil. Parecida com o tema de Deva.
+<B4738> Lançados no Abismo, Sanzo e o grupo enfrentam o verdadeiro inimigo. Um clima sinistro.
+<B4794!11> Voz #%3W
+<B47A0!27> {e}ML00003Escolha um número.
+<B47BC> Boa viagem!
+<B47C8> Rumo ao Oeste!
+<B47D8> A jornada de Sanzo
+<B47E8> O Grande Macaco!
+<B47F8> Chega o Touro!
+<B4808> Melodia misteriosa
+<B481C> Mundo estranho
+<B482C> Hino de batalha
+<B483C> Velho engraçado
+<B484C> Aqui há demônios
+<B4860> Até a morte
+<B4870> Ruas agitadas
+<B4884> A tragédia chega.
+<B4898> Dias felizes
+<B48A4> Amor verdadeiro
+<B48B0> Meditação
+<B48BC> Melodia dos campeões
+<B48D0> O mal chega
+<B48DC> A tempestade cai
+<B48F0> O poema dos céus
+<B4908> Decisões, decisões
+<B4920> O abismo do inferno
+<B4934!43> {e}ML00111Escolha a música que quer ouvir.
+<B4960> Prólogo (M)
+<B4970> Capítulo 1 (M)
+<B4980> Capítulo 2 (M)
+<B4990> Capítulo 3 (M)
+<B49A0> Capítulo 4 (M)
+<B49B0> Epílogo (M)
+<B49C0> Prólogo (F)
+<B49D0> Capítulo 1 (F)
+<B49E0> Capítulo 2 (F)
+<B49F0> Capítulo 3 (F)
+<B4A00> Capítulo 4 (F)
+<B4A10> Epílogo (F)
+<B4A20> Final ruim
+<B4A2C!43> {e}ML00003Escolha o vídeo que quer ver.
+<B4A58!99> {e}ML00003Parabéns por terminar o jogo. Aqui vai um presentinho meu. Espero que goste!
+<B4ABC!39> {e}ML00003Mal posso esperar para te ver!
+<B4AE4> Treino
+<B4AF0> Iniciante
+<B4AFC> Avançado
+<B4B08> Iniciante
+<B4B14> Avançado
+<B4B20!11> Entregar %s
+<B4B2C!11> Entregar %s
+<B4B38!23> Nenhum serviço agora.
+<B4B50!27> Certo! Eis os serviços!
+<B4B6C!11> Entregar %s
+<B4B78!15> Obteve %s!
+<B4B88> Comprar medalhas
+<B4B94> Trocar
+<B4BA0!15> Em andamento!
+<B4BB0!79> O objetivo é chegar o mais perto possível de 9 na casa das unidades.{n}
+<B4C00!59> Há 4 montes. Aposte até 50 medalhas por monte.{n}
+<B4C3C!91> Feitas as apostas, sai a segunda carta e você decide se quer uma terceira.{n}
+<B4C98!51> Quando terminar, é a vez da banca.{n}
+<B4CCC!39> Depois, decide-se o vencedor.{n}
+<B4CF4!95> Se ganhar, recebe o que apostou. Se perder, perde essa mesma quantia.{n}
+<B4D54!95> Seus pontos são o dígito das unidades da soma das suas cartas.{n}
+<B4DB4!43> Estes combos multiplicam a aposta:{n}
+<B4DE0!43> 1) Sanzo + PERS. + seu WERE: aposta x10{n}
+<B4E0C!27> 2) 3 Guardiões: aposta x5{n}
+<B4E28!47> 3) Guardião + PERS. + seu WERE: aposta x3{n}
+<B4E58!35> 4) PERS. + seu WERE: aposta x2{n}
+<B4E7C!75> Se Sanzo sair sem combo, o total do monte até ali vira 0.{n}
+<B4EC8!47> No empate, a banca devolve as apostas.
+<B4EF8!11> Total ant.
+<B4F04!11> Ganhas
+<B4F10!11> Perdidas
+<B4F1C!11> Novo total
+<B4F28!63> {e}MR00105Quantas quer? O máximo é 9990.
+<B4F68!43> {e}MR00105Tem certeza de que quer trocar?
+<B4F94!15> Item atual
+<B4FA4!11> Item novo
+<B4FB0!15> Não equipável
+<B4FC0!15> Equip. atual
+<B4FD0!11> Equip. novo
+<B4FDC!23> Está bom assim?
+<B4FF4!27> Onde vai equipar isto?
+<B5010!35> {e}MR00088Qual pergaminho deseja?
+<B5034!51> {e}MR00088Você já tem demais. Não precisa de mais.
+<B5068!39> Certo. Vou pôr no seu baú.
+<B5090!27> {e}MR00102Como posso ajudar?
+<B50AC!15> Nível da arma
+<B50BC!35> %s sofreu %W pontos de dano.
+<B50E0!11> Nível de %s
+<B50EC!71> {e}MR00104Sua arma já está no máximo. Não dá para melhorar.
+<B5134!11> Pergaminhos
+<B5140!19> Sair do templo
+<B5154!19> Habilidade exigida
+<B5168!23> {e}MR00088O que houve?
+<B5180!59> {e}MR00088Volte sempre. Os anjos estão com você.
+<B51BC> Prólogo
+<B51C8> Capítulo 1
+<B51D4> Capítulo 2
+<B51E0> Capítulo 3
+<B51EC> Capítulo 4
+<B51F8> Epílogo
+<B521C!15> Mudando p/ %s
+<B522C!15> Mudando p/ %s
+<B523C> Tudo começou com um sonho.
+<B5258> Meu nome é Chin Genjo. Quando criança, fui encontrado pelo Ancião Homei, do Templo Dourado, que me criou lá. Um dia, quando nos preparávamos para receber um mensageiro do Imperador, a Senhora Kannon surgiu diante dos meus olhos.
+<B5334> A missão
+<B5340> O mensageiro do Imperador nos mandou enviar um monge do Templo Dourado ao Templo do Trovão, na Índia. Como ninguém mais queria ir, eu me ofereci. Tinha certeza de que isso tinha a ver com a minha visão da Senhora Kannon.
+<B5420> Meditação ao entardecer
+<B5434> À noite, o Ancião Homei veio falar comigo enquanto eu dormia. Parece que a Kannon lhe disse num sonho para me mandar à Índia. Que estranho! Ele disse que era o destino.
+<B54F0> O poema da despedida
+<B5508> O dia da partida. O Ancião Homei me ordenou monge e me deu o nome de Sanzo. Todos estavam muito preocupados comigo. Mesmo assim, eu estava animado para ir aonde nunca fui. Seria a primeira vez que eu sairia da Cidade Imperial.
+<B55FC> O dia do renascimento
+<B5610> Numa montanha chamada Rocha do Macaco, fomos atacados por monstros e todos os meus guardas morreram. Achei que eu também morreria. Mas fui salvo por Son Goku, que saiu de uma grande rocha no topo da montanha.
+<B56EC> Aprisionado
+<B56F8> Goku me contou por que estava preso na rocha. Não acreditei que alguém invadiria o Céu na marra e seria pego por Buda. Afinal, o que é o Goku? Mesmo assim, ele aceitou me acompanhar na viagem. Obrigado, Goku.
+<B57D4> O cozinheiro errante
+<B57E8> No Refúgio Ko, vimos um cozinheiro chamado Cho Hakkai sendo expulso. Descobri que ele era um monstro. Mesmo assim, não precisavam expulsá-lo. Ele não fez nada de errado. Monstros são mesmo tão ruins?
+<B58B4> O javali furioso
+<B58C4> Achamos o Hakkai na beira de um desfiladeiro. Achei que ele ia pular e corri para impedi-lo. Mas eu estava errado, e acabei fazendo ele cair. Desculpe!
+<B5964> A garota que chama a tempestade
+<B5984> Na Ilha do Falcão, uma garota nos desafiou para uma luta. Era Shu Ryorin. Ela nos confundiu com os homens do pai dela, que a perseguiam. Não queríamos lutar com uma garota, mas aí ela se transformou.
+<B5A58> A vila adormecida
+<B5A70> Chegamos a uma cidade chamada Refúgio Chin. Era meio-dia e todos dormiam. Pelo visto, era obra de um eremita maligno. Tínhamos que ajudar!
+<B5B00> O guerreiro solitário
+<B5B14> Para acordar os moradores, precisávamos da água da Fonte da Graça, ali perto. Na fonte, Sa Gojo estava cercado por monstros, e o ajudamos. Mas, quando soube que éramos Were, ele ficou bravo e foi embora. Devia ter seus motivos.
+<B5C08> Graças à água que o Gojo trouxe, o povo do Refúgio Chin acordou. Talvez o Gojo seja um bom sujeito! Perguntamos ao prefeito sobre meteoros, e ele nos levou a um santuário próximo.
+<B5CB0> A dama dos céus
+<B5CCC> Guiados pelo prefeito do Refúgio Chin, visitamos o santuário. O cajado brilhou de repente e Mãe, uma Guardiã, apareceu. Era uma pessoa calma e linda. Era o primeiro Guardião que eu via, então fiquei nervoso.
+<B5DA8> Em sonhos rasos
+<B5DBC> Tive um sonho estranho. Uma dama elegante apareceu e disse que havia um Guardião perto dela também. Tentei saber mais, mas o Goku gritou 'Estamos sendo atacados!' e acordei. Hum...fico pensando.
+<B5E8C> Ataque noturno!
+<B5E9C> O Refúgio Chin foi atacado pelo Velho Nyoi e seus monstros. Corremos para ajudar e vimos um grande homem-peixe atacando. Ou assim pensamos. Era o Gojo. Por que será que ele não gosta de monstros?
+<B5F78> Os bandidos do rio
+<B5F8C> Ao cruzar o Rio do Lodo, uns monstros apareceram e me capturaram. Era um bando de bandidos liderado por um monstro com chifre chamado Rhinon. Eu não podia deixar que me pegassem! Minha viagem mal tinha começado.
+<B606C> Para o norte à meia-noite
+<B6080> A dama apareceu de novo no meu sonho. Mas parecia diferente, como se estivesse em apuros. Tínhamos que correr. Saímos da Colina da Lua rumo aos bosques do norte.
+<B6134> A princesa da cerejeira adormecida
+<B6154> Chegamos a uma grande cerejeira seca. Várias fadas das árvores eram atacadas por monstros. Depois que os espantamos, as fadas contaram o que houve. Soube que a dama do meu sonho se chamava Senhora Kikka.
+<B6238> Presa no pesadelo
+<B6250> Após a luta com Mahoraga, que se dizia mestre dos sonhos, escapamos do mundo dos sonhos com a Senhora Kikka. Soubemos que o Guardião Guerreiro tinha causado o longo sono dela.
+<B6300> Quando as cerejeiras florescem
+<B631C> Foi a Senhora Kikka, em forma de borboleta, que nos tirou do mundo dos sonhos que desabava. Com a volta dela, a cerejeira floresceu. Ela se ofereceu para entrar no nosso pequeno grupo. Foi como se a cerejeira gigante abençoasse a nossa jornada.
+<B641C> A boca dos monstros
+<B6430> Quando saímos dos bosques de cerejeiras, Nyoi e seus homens tinham voltado ao esconderijo. O chefe deles, furioso, mandou que me capturassem. As coisas só pioravam.
+<B64E0> Na fronteira da China, em Yuimen, encontramos o Príncipe Reikan, que dizia ser noivo da Ryorin. Ela não queria vê-lo, então desconversamos. Mas não sei, não.
+<B65A8> Uma tragédia de amor
+<B65BC> O cheiro de sangue tomava o ar quando chegamos a Turfan. Uma jovem tinha se matado num templo próximo depois que seu amado morreu. Desde então, o cheiro de sangue não saía, e tinha atraído vários monstros.
+<B66A8> Inesquecível
+<B66B8> No Templo da Sorte, fomos atacados por vários monstros. Enquanto os outros lutavam, limpei com cuidado as poças de sangue. Quando acabei, achei ter ouvido a voz da jovem.
+<B6784> O guerreiro em chamas
+<B679C> Soube que, há muito tempo, um meteoro caiu no Pico de Fogo. Lá achamos outro Guardião numa caverna. Mas, ao tentar libertá-lo, fomos atacados por um homem alado chamado Yaksa. Fiquei preso sozinho numa rocha quando a luta começou.
+<B6894> A lei do rei
+<B68A4> Entramos num reino de nome estranho: Cidade Infiel. Assim que me viram, os cidadãos me atacaram e tentaram me prender. Quando perguntei por quê, disseram que o rei detestava monges.
+<B6968> O vento do carrasco
+<B697C> Seguindo o plano do Goku, fomos ao castelo. Eu tinha um mau pressentimento desde que o Goku disse que tinha um plano. Mesmo assim, nunca imaginei que ele faria aquilo com o rei. Ele não tem nenhum senso de decoro!
+<B6A54> A tempestade de areia vermelha
+<B6A6C> Enquanto endireitávamos o Rei Kobi, o rei dos bandidos, Taurus, reunia seus capangas e planejava me capturar. Nesse momento, a esposa dele, a Madame Tessen, apareceu.
+<B6B1C> Sentimentos sombrios
+<B6B30> Numa vila ao pé da Montanha da Névoa, nos falaram da montanha onde íamos entrar. Não acreditei que a Ryorin tivesse tanto medo de fantasmas. Pode ser filha do Rei Dragão, mas ainda é uma garota. Como homem, eu tinha que protegê-la.
+<B6C30> Quem é o Goku de verdade?
+<B6C50> Ao entrar na Montanha da Névoa, fomos confrontados por um grupo idêntico a nós. Para saber quais eram meus amigos de verdade, recitei o encanto que a Senhora Kannon me ensinou. Era o único jeito, mas mesmo assim...desculpe, Goku!
+<B6D4C> A tempestade de areia vermelha
+<B6D64> Quem se passou por nós foi Roku Jiko, um dos capangas de Taurus. Parece que Taurus planejava me capturar, e a Madame Tessen, esposa dele, apareceu.
+<B6E18> O remédio do homem mau
+<B6E2C> Chegamos à cidade do castelo de Biku. Era meio-dia, mas a cidade estava quieta e vazia. No centro, vimos vários recipientes enfileirados. Tive uma sensação ruim e olhei dentro deles...
+<B6F14> Um plano doentio
+<B6F28> Fomos ao rei de Biku durante a audiência para descobrir quem ele era de verdade. Goku o desafiou num duelo de magia e começou a mudar de forma. Mas eu não esperava que ele virasse a Senhora Kikka.
+<B7004> Na caverna do tigre
+<B7018> Era o Mestre Tigra que controlava o rei. Depois que o expulsamos, ele fugiu para a Caverna do Tigre, bem mais sólida e temível que o castelo de Biku. Mas era só aparência. Toda força injusta tem uma fraqueza.
+<B7108> Gratidão
+<B7114> Depois de derrotarmos o Mestre Tigra, fomos recebidos de volta no castelo de Biku. O rei pediu que ficássemos com ele. Agradeci a generosidade, mas eu tinha o dever de chegar à Índia. Precisava seguir em frente.
+<B71E0> A Mãe Terra
+<B71F4> Uma montanha de pedra chamada Pico do Elmo surgiu de repente nas planícies de areia. Pelo visto, apareceu quando a Guardiã Luna caiu do céu. Enfim, achamos outro Guardião. Então o inimigo chegou...
+<B72CC> Perseguidos de novo
+<B72DC> No Pico do Elmo, reencontramos o noivo da Ryorin, o Príncipe Reikan. Ele conversou um pouco com ela, mas de algum jeito virou briga. Entendo a paixão do Príncipe, mas ele devia ouvir mais a Ryorin!
+<B73D4> A dança do fogo
+<B73E8> Perto do topo da Montanha das Nuvens, encontramos uma mulher de roupas vistosas chamada Madame Tessen. Parece que o alvo dela era eu. Mas, por algum motivo, mesmo sendo esposa de um inimigo, não consegui odiá-la.
+<B74BC> O coração de uma mãe
+<B74D0> Derrotada na Montanha das Nuvens, a Madame Tessen voltou à sua caverna. Mas uma má notícia a esperava: o filho dela tinha sumido. Mãe é mãe, monstro ou não. Como será que era a minha mãe?
+<B75C0> Perseguidos de novo
+<B75D0> Na Montanha das Nuvens, reencontramos o noivo da Ryorin, o Príncipe Reikan. Ele conversou um pouco com ela, mas de algum jeito virou briga. Entendo a paixão do Príncipe, mas ele devia ouvir mais a Ryorin!
+<B76C4> O caminho dos Guardiões
+<B76D8> Numa encruzilhada, achamos a cidade de Kucha. Começamos a ouvir o povo sobre outras estrelas que caíram do céu. Isso nos levaria a outros Guardiões.
+<B777C> Gêmeas desaparecidas
+<B778C> Em Kucha, ouvimos boatos sobre duas gêmeas que foram brincar na Montanha do Planalto e se perderam. Ficamos preocupados e fomos procurá-las.
+<B782C> O monstro dourado
+<B7840> Na Montanha do Planalto, encontramos um grande monstro dourado chamado Kingaku e lutamos. Era um monstro estranho, que usava um enfeite no cabelo. Não podia ser que esse monstro fosse...
+<B7900> A cabaça das trevas
+<B7918> A So Kinrei nos contou que a irmã, Gin, tinha entrado na Caverna do Lótus e não saíra. Mas o que apareceu na caverna foi um grande monstro prateado, Ginkaku, e uma cabaça que sugava as pessoas.
+<B79E4> Reunidas
+<B79F0> Levamos as irmãs Gin e Kin de volta a Kucha. Elas aceitaram fácil o fato de não serem mais humanas. Isso seria difícil até para um adulto.
+<B7AA4> A dama dos dragões
+<B7AB4> Enquanto levávamos as gêmeas de volta a Kucha, outro grupo estava atrás de nós. Mais precisamente, atrás do meu cajado.
+<B7B3C> Vento, areia e pedra
+<B7B54> Fomos ao Pico do Vento, onde há pedras especiais chamadas pedras flutuantes. Quem pisa na pedra com inscrição faz outras pedras saltarem do chão. A Ryorin adorou o lugar. Como será que funciona?
+<B7C38> Na estalagem de Kosha, a Senhora Kikka adoeceu e desmaiou. Não conhecíamos ninguém que pudesse ajudar. Médicos humanos não serviriam. O Hakkai disse que o mestre dele morava perto, então decidimos visitá-lo. Que tipo de pessoa será?
+<B7D34> Ah, Mestre!
+<B7D44> Na Serra do Infinito, conhecemos o mestre do Hakkai, Chin Genshi. Ele prometeu nos dar um fruto sagrado que cura todos os males. Mas não ia simplesmente nos dar. Bem o que se espera do mestre do Hakkai.
+<B7E18> O fruto do Céu
+<B7E28> Chin Genshi voltou conosco à estalagem de Kosha. Ao ver a Kikka, ficou surpreso. Parece que a Kikka é neta dele. Ela ficou tímida porque não via o avô havia muito tempo.
+<B7F00> Tigre! Tigre!
+<B7F10> Não lembro bem, mas perto de Cherchen encontramos um homem chamado Ko, que lançou algum encanto em mim. É só disso que me lembro. Ninguém me conta o que houve depois. O que será que aconteceu?
+<B7FE0> O ataque do dragão
+<B7FF8> Enfim chegamos ao Penhasco do Dragão. Parecia que estávamos sobre as nuvens. Tudo ia bem até encontrarmos o Guardião Cavaleiro. Então uma mulher chamada Nagini apareceu e nos desafiou. A Ryorin parecia conhecê-la.
+<B80EC> Perseguidos de novo
+<B80FC> Voltamos ao Penhasco do Dragão. Lá fomos confrontados de novo pelo Príncipe Reikan. Ele conversou um pouco com a Ryorin, mas de algum jeito virou briga. Entendo a paixão do Príncipe, mas ele devia ouvir mais a Ryorin!
+<B81FC> A voz de Deus
+<B8210> Em Tokhara, soubemos de uma estrela que caiu num penhasco a leste da cidade, o Penhasco do Dragão.
+<B8288> A longa estrada à frente
+<B829C> Em Tokhara, perguntamos o caminho para a Índia e soubemos que a maioria dos viajantes não passava da Montanha da Tempestade. Mesmo assim, tínhamos que ir.
+<B8324> Quando saímos de Tokhara, Mahoraga, o demônio que assombrava os sonhos da Kikka, tentava usar uma criança chamada Kid Pyric para roubar meu cajado. Como alguém usa uma criança para fazer o mal?
+<B83E4> O espírito fala
+<B83F8> Passamos a noite na estalagem de Pteron. À noite, o espírito do rei apareceu no poço do jardim. Um monstro roubou o corpo dele, e ele nos pediu para recuperá-lo. Nesse caso, tínhamos que correr! O país estava em perigo!
+<B84F4> O poço sem fundo
+<B8508> Foi um monstro-carneiro chamado Mestre Baa que roubou o corpo do rei de Pteron. Parece que ele passou o tempo como rei construindo uma armadilha gigante só para nos pegar. Por que ir tão longe?
+<B85CC> Pelo visto, o Mestre Baa voltou para Taurus depois de ser expulso de Pteron. O filho da Senhora Tessen continuava sumido, mas o pai estava ocupado demais tentando me capturar para se preocupar. Homem estranho.
+<B8698> O silêncio dos deuses
+<B86B0> Mahoraga e Nagini eram só dois de um grupo que tentava roubar meu cajado. O líder se chamava Deva, e a Senhora Kannon o conhecia bem. Deva citou o nome Asura. Afinal, quem é esse Asura?
+<B8780> O príncipe da terra queimada
+<B8798> Kid Pyric me esperava no Desfiladeiro do Morto, querendo roubar meu cajado. Perguntei se ele era do bando de Taurus, e ele fez cara de nojo. Deve haver algo aí.
+<B8860> Sequestrada
+<B886C> Chegamos a uma cidade ao pé da Montanha da Tempestade, a Cidade dos Pinheiros. Soubemos mais sobre Taurus e partimos para a montanha. Mas fomos emboscados pelo Príncipe Reikan, que raptou a Ryorin e fugiu para o norte.
+<B893C> A tartaruga louca de amor
+<B8954> Enfim alcançamos o Reikan no Desfiladeiro do Morto. Ele virou uma tartaruga gigante e nos atacou. Eu não queria lutar, mas, pelo que a Ryorin sentia, tínhamos que fazer isso.
+<B8A08> Rompendo as defesas
+<B8A20> Enfim chegamos à Montanha da Tempestade de Taurus. Primeiro, demos com a Senhora Tessen. Sua forma verdadeira era um escorpião Were. Desta vez ela falava sério. Será que achou o filho?
+<B8AD4> Grandes bolas de metal!
+<B8AEC> Entramos nas cavernas sob a Montanha da Tempestade. Lá, o Velho Nyoi e outros que já tínhamos vencido nos esperavam. Montaram uma armadilha no salão, de onde saía uma enorme bola de aço para nos esmagar.
+<B8BC8> O rugido do touro
+<B8BD8> Enfim chegamos à sala onde Taurus esperava. Como o nome diz, ele virou um enorme touro Were. Depois de uma luta difícil, vencemos. Quando relaxamos, algo estranho aconteceu.
+<B8CA4> O segredo
+<B8CB0> Perseguimos Kid Pyric até a Índia para recuperar meu cajado. Nessa época, o líder inimigo, Deva, falou com a Senhora Kannon, sua prisioneira. O que Deva queria afinal?
+<B8D64> Mãos ensanguentadas
+<B8D74> Há muito tempo, Deva matou uma mulher. E essa mulher...essa mulher...era...era a minha mãe!
+<B8DD0> Na palma das mãos dele
+<B8DEC> Deva matou a minha mãe! E agora estava atrás de mim. Queria me matar ou outra coisa?
+<B8E4C> A perseguição
+<B8E58> Seguindo Kid Pyric desde a Montanha da Tempestade, entramos na primeira cidade da Índia, a Cidade da Fronteira. Enfim chegamos à Índia, mas sem o cajado, o motivo da viagem. Não havia o que comemorar. Tínhamos que achar Kid Pyric. Para onde ele foi?
+<B8F50> Filho do purgatório
+<B8F64> Achamos Kid Pyric ao sul da Cidade da Fronteira, na Caverna Estelar. Pode ser um monstro, mas ainda é uma criança. Foi enganado...Recuperamos o cajado e seguimos viagem.
+<B901C> Serpente alada das trevas
+<B9038> Mahoraga apareceu de novo quando cruzávamos a Montanha de Pedra. Era ele quem manipulava Kid Pyric. Como pôde usar uma criança assim? Não gosto de lutar, mas isso eu nunca perdoaria.
+<B9108> Decisões
+<B9114> Parece que o grupo de Deva ficou furioso quando derrotamos Mahoraga. O próprio Deva decidiu nos fazer uma visita. Será que temos chance contra ele?
+<B91A4> Na Montanha do Céu
+<B91BC> Ao chegar ao Penhasco da Meia-Noite, o frio nos assustou. Não esperávamos tanto frio. Uma garota contou que o Pico de Gelo, ali perto, tem neve o ano todo. Nunca pensei que escalaria a neve na Índia.
+<B92A8> Um vento gelado
+<B92B8> Deva apareceu quando cruzávamos o Pico de Gelo. Ofereceu proteção e mandou que eu fosse com ele. Impossível. Mesmo assim, ele me olhou de um jeito estranho. Por quê?
+<B9370> Demônio da destruição
+<B9388> Depois da luta, Deva voltou à sua base. Pelo visto, Asura, o verdadeiro mentor disso tudo, esperava por ele. Asura deu ordens. Deva deu ordens. Quem nos alcançaria primeiro?
+<B9448> Criança em perigo
+<B945C> Nas Planícies da Carroça, encontramos um menino perseguido por monstros. Ele disse que se chamava Asha e morava no Templo do Trovão. Não podíamos deixá-lo, então decidimos levá-lo conosco.
+<B9518> Declaração de guerra
+<B952C> Na Cidade Portuária, encontramos Vala e Apsara. Achamos que teríamos de lutar, mas disseram que nos esperariam na Montanha da Asa e foram embora. Não havia como evitá-los.
+<B95F4> A caçada ao rato
+<B9604> Vala nos esperava na Montanha da Asa. Assumiu a forma de Demônio e nos atacou. Parece que enfim iam falar sério. Tudo dependia de nós, não podíamos perder!
+<B96B0> Tempo no porto
+<B96C4> Por causa de Vala, a estrada para o Templo do Trovão foi destruída. Voltamos à Cidade Portuária e procuramos outro caminho para o templo. Tinha que haver outro caminho! Não podíamos desistir.
+<B9780> O banquete da aranha
+<B9794> No Pico do Fantoche, achamos uma árvore gigante que parecia ocupar a montanha toda. Lá, Apsara apareceu querendo vingar o marido, Vala, que derrotamos. O amor dá muita força. Até aos Demônios.
+<B9868> O pássaro Were dançante
+<B9880> Faltava pouco para o Templo do Trovão. Subimos até Kannaoj, onde uma Demônio alada chamada Garda nos atacou. Tinham até um canhão. Chega de bonzinho!
+<B992C> Solo sagrado
+<B9938> Foi uma longa jornada. Atravessamos a terra toda lutando contra monstros, Demônios e homens maus. Enfim estávamos no destino: o Templo do Trovão. A viagem acabou. Agora só faltava encontrar a Senhora Kannon.
+<B9A24> Castelos de areia
+<B9A34> O Templo do Trovão era uma armadilha. A Senhora Kannon que apareceu era falsa. Que monge terrível eu era! Nem percebi que não era a verdadeira Kannon. Se o Goku não estivesse lá, não sei o que teria acontecido.
+<B9B1C> O começo do fim
+<B9B38> Depois que a falsa Kannon, Nagini, partiu, fomos atacados pelo Demônio Yaksa. Depois de vencê-lo, nosso verdadeiro inimigo, Asura, apareceu e nos convidou ao céu. Tínhamos que ir. Tínhamos que saber!
+<B9BF4> Prelúdio da guerra
+<B9C08> Há muito tempo, Asura e Deva foram confinados no Abismo. Mas Asura não esperou pelo perdão. Planejou uma rebelião e rompeu os selos que o prendiam. Deva não teve coragem de impedi-lo.
+<B9CD0> Deva se arrependeu da escolha. Sofreu com ela. Ela virou seu inferno particular.
+<B9D24> A paixão do dragão
+<B9D38> O céu caiu há dezesseis anos, pelas mãos de Asura e seus oito Demônios. Foi o que nos contou Nagini, que nos esperava na Porta do Céu. Para saber mais, tínhamos que derrotá-la em sua forma verdadeira.
+<B9E14> Pacto com o Demônio
+<B9E28> Quando ainda era gente, Deva foi traído e apunhalado por um dos seus supostos amigos. À beira da morte, Asura o visitou e o transformou em Demônio. Em troca, Deva jurou lealdade eterna.
+<B9EE4> Anjo ou Demônio
+<B9EF4> Foi Deva quem matou a minha mãe. Era meu dever vingá-la. Eu tinha que derrotá-lo! Ele não estava mais brincando. Nem eu!
+<B9F80> Deva matou a minha mãe. Mas também salvou a minha vida. E não tinha tentado me matar? E eu era do céu. Não era um humano comum. Afinal, o que eu era?
+<BA024> A verdade revelada
+<BA034> Eu quase me perdi. Só a ajuda dos meus amigos me fez superar isso. Goku, Hakkai, Gojo, todos os meus amigos. Talvez eu fosse quem precisava se encontrar.
+<BA0D8> O pássaro Were dançante 2
+<BA0EC> A ambição de Asura não parou na destruição do céu. Com o Mandala, ele queria refazer o mundo inteiro. Tínhamos que detê-lo! Mas, antes de chegarmos a ele, Garda nos barrou.
+<BA1A8> Batalha final, enquanto houver vida
+<BA1C8> Enfim! A última batalha contra Asura ia começar. Tínhamos que detê-lo, custasse o que custasse, e aprisioná-lo de novo. Pelos meus amigos, pelas pessoas que me esperam, eu vou lutar!
+<BA288> Tudo começou com um sonho.
+<BA2A4> Meu nome é Chin Genjo. Quando criança, fui encontrada pelo Ancião Homei, do Templo Dourado, que me criou lá. Um dia, a Senhora Kannon surgiu diante dos meus olhos. Quando ela partiu, achei um cajado brilhante no jardim.
+<BA374> A missão
+<BA380> Um mensageiro do Imperador veio e nos mandou enviar um monge do Templo Dourado ao Templo do Trovão, na Índia. Como ninguém mais queria ir, eu me ofereci. Tinha certeza de que isso tinha a ver com a minha visão da Senhora Kannon.
+<BA46C> Meditação ao entardecer
+<BA480> À noite, o Ancião Homei veio falar comigo enquanto eu varria a entrada. Parece que a Kannon lhe disse num sonho para me mandar à Índia.
+<BA528> O poema da despedida
+<BA540> Minha jornada começa. O Ancião Homei me deu o nome de Sanzo. Mesmo sendo um nome de menino, sou grata por ele. Estou tão animada para ir aonde nunca fui! Será a primeira vez que saio da Cidade Imperial.
+<BA630> O dia do renascimento
+<BA644> Na Rocha do Macaco, fomos atacados por monstros e meus guardas morreram. Achei que eu também estava perdida. Mas fui salva por Son Goku, que saiu de uma grande rocha no topo da montanha. Ele dá muito medo!
+<BA71C> Aprisionado
+<BA728> Goku me contou por que estava preso na rocha. Não acredito que alguém invadiria o Céu na marra e seria pego por Buda. Pelo menos agora entendo um pouco mais quem são os Guardiões e o que a Kannon quer que eu faça.
+<BA810> O cozinheiro errante
+<BA824> No Refúgio Ko, vimos um cozinheiro chamado Cho Hakkai sendo expulso. Descobri que ele era um monstro. Mesmo assim, não precisavam expulsá-lo. Ele não fez nada de errado. Fiquei com pena dele.
+<BA8E8> O javali furioso
+<BA8F8> Achamos o Hakkai na beira de um desfiladeiro. Achei que ele ia pular. Por sorte, eu estava errada, mas da próxima vez não vou tirar conclusões apressadas. Desculpe, Hakkai.
+<BA9A8> A garota que chama a tempestade
+<BA9C8> Na Ilha do Falcão, uma garota nos desafiou para uma luta. Era Shu Ryorin. Ela nos surpreendeu virando um dragão, e de novo ao pedir para vir conosco. Uma garota estranha. Bom, vai se encaixar bem.
+<BAAB0> A vila adormecida
+<BAAC8> Chegamos ao Refúgio Chin. Era meio-dia, mas todos dormiam. Pelo visto, o sono era obra de um eremita maligno. Tínhamos que ajudar! Decidimos ir à Fonte da Graça buscar a água que livraria a vila da maldição.
+<BABB0> O guerreiro solitário
+<BABC4> Na Fonte da Graça, Sa Gojo, o viajante que foi antes de nós, estava cercado por monstros, e o ajudamos. Mas, quando soube que havia Were entre nós, ele ficou bravo e foi embora. Foi estranho. Fiquei preocupada com ele.
+<BACC4> Graças à água da Fonte da Graça, o povo do Refúgio Chin se curou. Perguntamos ao prefeito sobre os Guardiões, e ele falou de um santuário próximo onde uma estrela caiu do céu. Decidimos ir ver.
+<BADA8> A dama dos céus
+<BADC4> No santuário, o cajado brilhou de repente e Mãe, uma Guardiã, apareceu. Foi aí que entendi que o cajado serve para me guiar até os Guardiões.
+<BAE70> Em sonhos rasos
+<BAE84> O prefeito do Refúgio Chin nos convidou para ficar em sua casa. Lá tive um sonho estranho. Uma dama elegante apareceu e disse que havia um Guardião perto dela também. Tentei saber mais, mas o Goku me acordou.
+<BAF60> Ataque noturno!
+<BAF70> O Refúgio Chin foi atacado pelo Velho Nyoi e seus monstros. Corremos para ajudar e vimos um grande homem-peixe lutando. Ou assim pensamos. Era o Sa Gojo. Por que será que ele odeia tanto os monstros?
+<BB054> Os bandidos do rio
+<BB068> Ao cruzar o Rio do Lodo, uns monstros apareceram e me capturaram. Era um bando de bandidos liderado por um monstro com chifre chamado Rhinon. Eu não podia deixar que me pegassem! Minha viagem mal tinha começado.
+<BB138> Para o norte à meia-noite
+<BB14C> A dama apareceu de novo no meu sonho. Mas parecia diferente. Ela me implorou que fosse. Não pude ignorar o pedido, então seguimos o caminho que vi no sonho, rumo à floresta do norte.
+<BB214> A princesa da cerejeira adormecida
+<BB234> Ao norte ficam as Planícies das Cerejeiras. Lá achamos uma grande cerejeira seca. Várias dríades eram atacadas por monstros. Depois que os espantamos, as dríades contaram que a mulher dos meus sonhos estava presa num sono.
+<BB31C> Presa no pesadelo
+<BB334> A Senhora Kikka era uma dríade. Para ajudá-la, tínhamos que entrar nos sonhos dela. Lá dentro, fomos desafiados por alguém que se chamava Mahoraga.
+<BB3D0> Quando as cerejeiras florescem
+<BB3EC> Libertamos o Guerreiro, o Guardião que tinha se fundido à Senhora Kikka, e ele entrou no cajado. Com a volta da Senhora Kikka, a cerejeira floresceu. Ela se ofereceu para entrar no nosso pequeno grupo. Estou tão feliz.
+<BB4B4> A boca dos monstros
+<BB4C8> Quando saímos dos bosques de cerejeiras, Nyoi e seus homens tinham voltado ao esconderijo. O chefe deles, furioso, mandou que me capturassem. As coisas só pioravam.
+<BB578> Na fronteira da China, em Yuimen, encontramos o Príncipe Reikan, que dizia ser noivo da Ryorin. Parecia um cavalheiro educado. Mas, pelo que a Ryorin diz, eu devia ficar longe dele. Por quê?
+<BB64C> Uma tragédia de amor
+<BB660> O cheiro de sangue me atingiu quando chegamos a Turfan, uma vila ao norte das montanhas. Uma jovem tinha se matado num templo próximo depois que seu amado morreu. Desde então, o cheiro de sangue não saía. Que história triste.
+<BB758> Inesquecível
+<BB768> Deixei os monstros com os outros e limpei com cuidado as poças de sangue. Quando acabei, achei ter ouvido a jovem me agradecer. Desta vez, tenho certeza de que ela se juntou ao amado.
+<BB824> O guerreiro em chamas
+<BB83C> Procuramos o Guardião nas cavernas do Pico de Fogo. O calor quase nos derrubou. Depois de achar o Tolo, fomos atacados por um homem alado chamado Yaksa. Fiquei presa sozinha numa rocha quando a luta começou.
+<BB920> A lei do rei
+<BB930> Tive um mau pressentimento desde que soube que o próximo lugar se chamava Cidade Infiel. Quando chegamos, o povo viu meu manto e me atacou. Pelo visto, o rei tinha mandado caçar todos os sacerdotes. Por que essas coisas acontecem comigo?
+<BBA28> O vento do carrasco
+<BBA3C> No dia seguinte, o Goku me arrastou até o castelo. Disse que tinha um plano, mas os planos do Goku dão medo. Mesmo assim, nunca pensei que ele faria aquilo com a cabeça do rei!
+<BBAE8> A tempestade de areia vermelha
+<BBB00> Enquanto endireitávamos o Rei Kobi, o rei dos bandidos, o Senhor Taurus, reunia seus capangas e planejava me capturar. Nesse momento, a esposa dele, a Senhora Tessen, apareceu.
+<BBBBC> Sentimentos sombrios
+<BBBD0> Numa vila ao pé da Montanha da Névoa, nos falaram do caminho onde íamos entrar. A Ryorin ficou apavorada com os boatos de fantasmas. Talvez devêssemos ter ido pelo norte. Desculpe, Ryorin. Vou fazer o meu melhor!
+<BBCC0> Quem é o Goku de verdade?
+<BBCE0> Há monstros estranhos por aqui. Nunca pensei que algo pudesse se passar por nós daquele jeito. Não tive escolha senão recitar o encanto. Desculpe, Goku! Sei que alguém quer meu cajado, mas quem?
+<BBDA4> A tempestade de areia vermelha
+<BBDBC> Enquanto derrotávamos nossos impostores na Montanha da Névoa, o rei dos bandidos, Taurus, reunia seus capangas e planejava me capturar. Nesse momento, a esposa dele, a Senhora Tessen, apareceu.
+<BBE90> O remédio do homem mau
+<BBEA4> Chegamos à sonolenta cidade do castelo de Biku. Era meio-dia, mas a cidade estava quieta e vazia. No centro, vimos vários recipientes enfileirados. Quando olhei dentro...
+<BBF6C> Um plano doentio
+<BBF80> Fígados de crianças...como remédio...quem pensaria numa coisa tão horrenda? Não podia ser humano. Nós o desmascaramos na audiência do castelo de Biku. Mas foi hilário quando o Goku virou a Senhora Kikka.
+<BC058> Na caverna do tigre
+<BC06C> Era o Mestre Tigra que controlava o rei. Depois que o expulsamos, ele fugiu para a Caverna do Tigre, bem mais sólida e temível que o castelo de Biku. Mas era só aparência. Toda força injusta tem uma fraqueza.
+<BC15C> Gratidão
+<BC168> Depois de derrotarmos o Mestre Tigra, fomos recebidos de volta no castelo de Biku. O rei pediu que ficássemos com ele. Agradeci a generosidade, mas eu tinha o dever de chegar à Índia. Precisava seguir em frente.
+<BC230> A Mãe Terra
+<BC244> O Pico do Elmo fica no meio de uma planície de areia. Ao pé da montanha, encontramos o próximo Guardião: a inteligente e elegante Luna. Queria que não tivéssemos sido interrompidos bem naquela hora.
+<BC304> Perseguidos de novo
+<BC314> No Pico do Elmo, reencontramos o noivo da Ryorin, o Príncipe Reikan. Ele estava muito bravo e começou uma briga. Ele não consegue esquecer a Ryorin. É triste, mas não há o que fazer.
+<BC3DC> A dança do fogo
+<BC3F0> Encontramos uma mulher de roupas vistosas na subida suave da Montanha das Nuvens. Ataques de fogo na boca dos campos de lava...ela não deve sentir calor.
+<BC484> O coração de uma mãe
+<BC498> Derrotada na Montanha das Nuvens, a Senhora Tessen voltou à caverna do Rei Taurus. Mas uma má notícia a esperava: o filho dela tinha sumido. Mãe é mãe, monstro ou não.
+<BC570> Perseguidos de novo
+<BC580> Na Montanha das Nuvens, reencontramos o noivo da Ryorin, o Príncipe Reikan. Ele estava tão bravo. Simplesmente não desiste. É uma pena, mas não posso fazer nada.
+<BC624> O caminho dos Guardiões
+<BC638> Numa encruzilhada, achamos a cidade de Kucha. Começamos a perguntar ao povo sobre outras estrelas que caíram do céu. Onde estariam esses Guardiões?
+<BC6CC> Gêmeas desaparecidas
+<BC6DC> Em Kucha, ouvimos boatos sobre gêmeas que foram brincar na Montanha do Planalto e se perderam. Ficamos preocupados e fomos procurá-las.
+<BC77C> O monstro dourado
+<BC790> Na Montanha do Planalto, lutamos contra um grande monstro dourado chamado Kingaku. Achei estranho ele usar um enfeite de cabelo. Nunca pensei que seria... E, se era ela, então a irmã...
+<BC854> A cabaça das trevas
+<BC86C> A Kinrei nos levou à Caverna do Lótus, onde estava a irmã, Ginrei. Como esperávamos, um grande monstro prateado, Ginkaku, estava lá. E uma cabaça estranha no meio sugou a Kinrei.
+<BC930> Reunidas
+<BC93C> Levamos as irmãs Gin e Kin de volta a Kucha. Elas aceitaram fácil o fato de não serem mais humanas e sorriram para nós. Essas meninas vão ficar bem.
+<BC9F0> A dama dragão ataca
+<BCA08> Taurus e seu bando não tinham sorte tentando nos capturar. Mas parecia haver outro grupo atrás do cajado. Será que eram Mahoraga e Yaksa que mexiam os pauzinhos?
+<BCAD8> Vento, areia e pedra
+<BCAF0> Em Kucha, a estrada se dividiu de novo. No Pico do Vento, achamos pedras especiais chamadas pedras flutuantes. Quem pisa na pedra com inscrição faz outras saltarem do chão. Lá, Windy apareceu num furacão de vento.
+<BCBCC> Na Cidade das Estalagens, a Senhora Kikka adoeceu e desmaiou. A viagem deve tê-la esgotado. Decidimos pedir ajuda ao mestre do Hakkai e partimos para a montanha onde ele mora. Espero que ele tenha algo que ajude.
+<BCCB0> Ah, Mestre!
+<BCCC0> Na Serra do Infinito, conhecemos o mestre do Hakkai, Chin Genshi. Ele prometeu nos dar um fruto que cura todos os males. Mas, em troca, queria... Algo tão caro deve funcionar mesmo.
+<BCD7C> O fruto do Céu
+<BCD8C> Quem diria que a Senhora Kikka era neta de Chin Genshi! Coisas estranhas acontecem mesmo. A Senhora Kikka ficou meio tímida de rever o avô depois de tanto tempo.
+<BCE5C> Tigre! Tigre!
+<BCE6C> Na estrada ao sul de Kucha, perto de Cherchen, encontramos um mago chamado Ko, que lançou algum encanto em mim. É só disso que me lembro. Ninguém me conta o que houve depois. Estou tão curiosa.
+<BCF3C> Ataque duplo
+<BCF4C> Enfim chegamos ao Penhasco do Dragão. A Ryorin mudou de forma e me levou nas costas até o topo. Achamos o Cavaleiro. Depois, uma mulher chamada Nagini apareceu e nos desafiou. A Ryorin parecia conhecê-la.
+<BD02C> Perseguidos de novo
+<BD03C> Voltamos à Montanha das Nuvens. Lá fomos confrontados de novo pelo Príncipe Reikan, e de algum jeito virou briga. Sei que ele não quer desistir, mas ele tem escolha?
+<BD0F0> A voz de Deus
+<BD104> Em Tokhara, soubemos de uma estrela que caiu num penhasco a leste da cidade, o Penhasco do Dragão.
+<BD17C> A longa estrada à frente
+<BD190> Em Tokhara, perguntamos o caminho para a Índia e soubemos que muitos viajantes têm se perdido na Montanha da Tempestade. Mesmo assim, tínhamos que ir.
+<BD218> Quando saímos de Tokhara, Mahoraga, o demônio que assombrava os sonhos da Kikka, tentava usar uma criança chamada Pyric para roubar meu cajado. Como alguém usa uma criança para fazer o mal?
+<BD2D0> O espírito fala
+<BD2E4> Passamos a noite na estalagem de Ukei. À noite, o espírito do rei apareceu no poço do jardim. Um monstro roubou o corpo dele, e ele nos pediu para recuperá-lo. Nesse caso, tínhamos que correr! O país estava em perigo!
+<BD3DC> O poço sem fundo
+<BD3F0> Foi um monstro-carneiro chamado Mestre Baa que roubou o corpo do rei de Pteron. Parece que esse vilão transformou a sala de audiências numa armadilha gigante. Por quê?
+<BD48C> Pelo visto, o Mestre Baa voltou para Taurus depois de ser expulso de Pteron. Ao saber que nos aproximávamos, o Rei Taurus ficou muito animado. Não quero lutar. O que eu faço?
+<BD54C> O silêncio dos deuses
+<BD564> Mahoraga e Nagini eram só dois de um grupo liderado por Deva, que a Senhora Kannon conhecia bem. Deva citou o nome Asura. Afinal, quem é esse Asura?
+<BD600> O príncipe da terra queimada
+<BD618> Kid Pyric me esperava no Desfiladeiro do Morto. Ele queria meu cajado. Ainda é uma criança, mesmo sendo monstro. Achei que era do bando de Taurus, mas parece que não. Mesmo assim, deve haver alguma ligação.
+<BD6DC> Sequestrada
+<BD6E8> Falta pouco para a Índia. Na Cidade dos Pinheiros, fomos emboscados pelo noivo da Ryorin, o Príncipe Reikan. Ele raptou a Ryorin e fugiu para o norte. Fomos atrás dele.
+<BD790> A tartaruga louca de amor
+<BD7A8> Enfim alcançamos o Reikan no Desfiladeiro do Morto. Ele virou uma tartaruga gigante e nos atacou. Eu não queria lutar, mas, pelo que a Ryorin sentia, tínhamos que fazer isso.
+<BD85C> Rompendo as defesas
+<BD874> Enfim chegamos à Montanha da Tempestade de Taurus. Primeiro, demos com a Senhora Tessen. Sua forma verdadeira era um escorpião Were. Desta vez ela falava sério. Será que achou o filho?
+<BD928> Grandes bolas de metal!
+<BD940> Entramos nas cavernas sob a Montanha da Tempestade. Lá, o Velho Nyoi e outros que já tínhamos vencido nos esperavam. Montaram uma armadilha no salão, de onde saía uma enorme bola de aço para nos esmagar.
+<BDA1C> O rugido do touro
+<BDA2C> Enfim chegamos à sala onde Taurus esperava. Como o nome diz, ele virou um enorme touro Were. Depois de uma luta difícil, vencemos. Agora enfim podíamos ir para a Índia.
+<BDAE0> O segredo
+<BDAEC> Perseguimos Kid Pyric até a Índia para recuperar meu cajado. Nessa época, o líder inimigo, Deva, falou com a Senhora Kannon, sua prisioneira. O que Deva queria afinal? E o que a Senhora Kannon planejava?
+<BDBC4> Mãos ensanguentadas
+<BDBD4> Há muito tempo, Deva matou uma mulher. E essa mulher...essa mulher...era...era a minha mãe!
+<BDC30> Na palma das mãos dele
+<BDC4C> Deva matou a minha mãe! E agora estava atrás de mim. Queria me matar ou outra coisa?
+<BDCAC> A perseguição
+<BDCB8> Entramos na primeira cidade da Índia, a Cidade da Fronteira. Enfim chegamos à Índia! Mas, sem o cajado, de nada adiantava. Tínhamos que recuperar os Guardiões e achar Kid Pyric. Para onde ele foi?
+<BDD8C> Filho do purgatório
+<BDDA0> Achamos Kid Pyric ao sul da Cidade da Fronteira, na Caverna Estelar. A luta foi inevitável, mas recuperamos o cajado. Criança é criança. É difícil desobedecer aos pais.
+<BDE5C> Serpente alada das trevas
+<BDE78> Mahoraga apareceu de novo quando cruzávamos a Montanha de Pedra. Era ele quem manipulava Kid Pyric. Como pôde usar uma criança assim? Nunca vou perdoá-lo.
+<BDF28> Decisões
+<BDF34> Parece que o grupo de Deva ficou furioso quando derrotamos Mahoraga. O próprio Deva decidiu nos fazer uma visita. Medo...não, vamos vencer! Claro que vamos vencer! ...
+<BDFD4> Na Montanha do Céu
+<BDFEC> Ao chegar ao Penhasco da Meia-Noite, o frio nos assustou. Disseram que ali perto há uma montanha, o Pico de Gelo, com neve o ano todo. Tínhamos que cruzar essa montanha, não é?
+<BE0BC> Um vento gelado
+<BE0CC> Deva apareceu quando cruzávamos o Pico de Gelo. Ofereceu proteção e mandou que eu fosse com ele. Impossível. Eu não podia confiar nele.
+<BE154> Demônio da destruição
+<BE16C> Deva voltou à sua base. Haveria mais alguém por trás dele? Asura? Ele é um anjo? ...Ou outra coisa?
+<BE1D8> Criança em perigo
+<BE1EC> Nas Planícies da Carroça, encontramos um menino perseguido por monstros. Ele disse que se chamava Asha e morava no Templo do Trovão. Não podíamos deixá-lo, então decidimos levá-lo conosco.
+<BE2A8> Declaração de guerra
+<BE2BC> Na Cidade Portuária, encontramos Vala e Apsara. Disseram que nos esperariam no Pico do Fantoche e foram embora. Quando as lutas vão parar? Pelo menos não lutamos no meio da cidade.
+<BE394> A caçada ao rato
+<BE3A4> Vala nos esperava na Montanha da Asa, como prometeu. Assumiu a forma de Demônio e nos atacou. Parece que enfim iam falar sério. Tudo dependia de nós, não podíamos perder!
+<BE464> Tempo no porto
+<BE478> Por causa de Vala, tivemos que voltar à Cidade Portuária e procurar outro caminho para o templo. Tinha que haver outro caminho! Não podíamos desistir.
+<BE50C> O banquete da aranha
+<BE524> Soubemos de uma velha trilha na montanha até o Templo do Trovão. No Pico do Fantoche, achamos uma árvore gigante que parecia ocupar a montanha toda. Lá, Apsara apareceu como uma aranha enorme, querendo vingar o marido, Vala.
+<BE618> O pássaro Were dançante
+<BE630> Faltava pouco para o Templo do Trovão. Mesmo assim, parecia que éramos sempre atacados. Subimos até Kannaoj, onde uma Demônio alada chamada Garda nos atacou. Tinham até um canhão.
+<BE6F8> Solo sagrado
+<BE704> Enfim chegamos ao Templo do Trovão. Meu corpo cansado se animou. Eu finalmente ia ver a Senhora Kannon!
+<BE778> Castelos de areia
+<BE788> O Templo do Trovão era uma ilusão. Então quem era aquela Senhora Kannon? Para que vim até a Índia?
+<BE7F0> O começo do fim
+<BE80C> Foi Nagini quem se passou pela Senhora Kannon. E ainda sabíamos pouco sobre esse tal Asura. Mas, por ora, tínhamos que derrotar o Demônio Yaksa. Precisávamos ficar mais fortes.
+<BE8C0> Prelúdio da guerra
+<BE8D4> Há muito tempo, Asura e Deva foram confinados no Abismo. Mas Asura não esperou pelo perdão. Planejou uma rebelião e rompeu os selos que o prendiam. Deva não teve coragem de impedi-lo.
+<BE99C> Deva se arrependeu da escolha. Sofreu com ela. Ela virou seu inferno particular.
+<BE9F0> A paixão do dragão
+<BEA04> O céu caiu há dezesseis anos, pelas mãos de Asura e seus oito Demônios. Foi o que nos contou Nagini, que nos esperava na Porta do Céu. Para saber mais, tínhamos que derrotá-la em sua forma verdadeira.
+<BEAE0> Pacto com o Demônio
+<BEAF4> Quando ainda era gente, Deva foi traído e apunhalado por um dos seus supostos amigos. À beira da morte, Asura o visitou e o transformou em Demônio. Em troca, Deva jurou lealdade eterna.
+<BEBB0> Anjo ou Demônio
+<BEBC0> Foi Deva quem matou a minha mãe. Era meu dever vingá-la. Eu tinha que derrotá-lo! Ele não estava mais brincando. Nem eu!
+<BEC4C> Deva matou a minha mãe. Mas também salvou a minha vida. E não tinha tentado me matar? E eu era do céu. Não era uma humana comum. Afinal, o que eu era?
+<BECF0> A verdade revelada
+<BED00> Eu quase me perdi. Só a ajuda dos meus amigos me fez superar isso. Goku, Hakkai, Gojo, todos os meus amigos. Talvez eu fosse quem precisava se encontrar.
+<BEDA4> O pássaro Were dançante 2
+<BEDB8> A ambição de Asura não parou na destruição do céu. Com o Mandala, ele queria refazer o mundo inteiro. Tínhamos que detê-lo! Mas, antes de chegarmos a ele, Garda nos barrou.
+<BEE74> Batalha final, enquanto houver vida
+<BEE94> Enfim! A última batalha contra Asura ia começar. Tínhamos que detê-lo, custasse o que custasse, e aprisioná-lo de novo. Pelos meus amigos...pelas pessoas que me esperam, eu vou lutar!
+<BEF58> Colher Tinturas
+<BEF64> Expulsar Ladrões
+<BEF7C> Espantar Cães Bravos
+<BEF90> Vencer Represadores
+<BEFA8> Investigar Ruídos
+<BEFC4> Fontes Termais
+<BEFD0> Devolver Roupas
+<BEFE0> Proteger Cerejeiras
+<BEFF4> Acalmar Monge
+<BF000> Carta ao Filho
+<BF018> Recuperar Cristal
+<BF02C> Vencer Bando Aikanki
+<BF040> Medir Terreno
+<BF04C> Vencer Bando Aikanki
+<BF060> Pegar Falso Mercador
+<BF074> Construir Ponte
+<BF084> Escoltar Noiva
+<BF094> Negociações
+<BF0A4> Vencer Bando Aikanki
+<BF0B8> Vencer Bando Aikanki
+<BF0CC> Vencer Bando Aikanki
+<BF0E0> Ver Conto do Bêbado
+<BF0F8> Carta ao Prefeito
+<BF110> Colher Neve
+<BF11C> Enfrentar Falso Mestre
+<BF130> Vencer Falso Mestre
+<BF144> Seguir Marido
+<BF154> Achar Item Perdido
+<BF168> Levar Almoço
+<BF178> Colocar Pedra
+<BF184> Investigar Namorado
+<BF19C> Testar Pergaminho
+<BF1AC> Testar Pergaminho
+<BF1BC> Remédio
+<BF1C8> Mogno
+<BF1D4> Tinturas
+<BF1E0> Ladrões
+<BF1F0> Cães Bravos
+<BF1FC> Represadores
+<BF20C> Ruídos
+<BF21C> Termas
+<BF228> Roupas
+<BF238> Cerejeiras
+<BF248> Monge
+<BF254> Carta ao Filho
+<BF264> Bando Aikanki
+<BF274> Terreno
+<BF280> Bando Aikanki
+<BF290> Falso Mercador
+<BF2A0> Ponte
+<BF2B0> Noiva
+<BF2C0> Negociações
+<BF2D0> Bando Aikanki
+<BF2E0> Bando Aikanki
+<BF2F0> Bando Aikanki
+<BF300> Conto Bêbado
+<BF310> Carta Prefeito
+<BF320> Colher Neve
+<BF32C> Falso Mestre
+<BF33C> Falso Mestre
+<BF34C> Seguir Marido
+<BF35C> Item Perdido
+<BF368> Levar Almoço
+<BF378> Pôr Pedra
+<BF384> Namorado
+<BF390> Pergaminho
+<BF3A0> Pergaminho
+<BF3B0> Cajado dado pela Senhora Kannon
+<BF3D0> Cajado dado pela Senhora Kannon
+<BF3F0> Cajado dado pela Senhora Kannon
+<BF410> Cajado dado pela Senhora Kannon
+<BF430> Cajado dado pela Senhora Kannon
+<BF450> Cajado dado pela Senhora Kannon
+<BF470> Bastão que muda de tamanho e largura
+<BF498> Bastão que muda de tamanho e largura
+<BF4C0> Bastão que muda de tamanho e largura
+<BF4E8> Bastão que muda de tamanho e largura
+<BF510> Bastão que muda de tamanho e largura
+<BF538> O Nyoibo supremo
+<BF550> Ancinho de nove dentes
+<BF568> Ancinho de nove dentes
+<BF580> Ancinho de nove dentes
+<BF598> Ancinho de nove dentes
+<BF5B0> Ancinho de nove dentes
+<BF5C8> O IronRake supremo
+<BF5E0> Haste com meia-lua numa ponta
+<BF608> Haste com meia-lua numa ponta
+<BF630> Haste com meia-lua numa ponta
+<BF658> Haste com meia-lua numa ponta
+<BF680> Haste com meia-lua numa ponta
+<BF6A8> O MoonPole supremo
+<BF6C0> Espada curta de dois gumes
+<BF6DC> Espada curta de dois gumes
+<BF6F8> Espada curta de dois gumes
+<BF714> Espada curta de dois gumes
+<BF730> Espada curta de dois gumes
+<BF74C> A Golden Sword suprema
+<BF768> Arco longo lilás
+<BF780> Arco longo lilás
+<BF798> Arco longo lilás
+<BF7B0> Arco longo lilás
+<BF7C8> Arco longo lilás
+<BF7E0> O HeartSeeker supremo
+<BF7FC> Cajado que aumenta o poder da Vida
+<BF820> Cajado que aumenta o poder da Vida
+<BF844> Cajado que aumenta o poder da Vida
+<BF868> O WaterStick supremo
+<BF884> Cimitarra que dizem vencer tigres
+<BF8A8> Cimitarra que dizem vencer tigres
+<BF8CC> Cimitarra que dizem vencer tigres
+<BF8F0> A TigerBlade suprema
+<BF90C> Barra de ferro de mais de 45 kg
+<BF938> Barra de ferro de mais de 45 kg
+<BF964> Barra de ferro de mais de 45 kg
+<BF990> O Leveler supremo
+<BF9A8> Espada com Órion gravado na lâmina
+<BF9D0> Espada com Órion gravado na lâmina
+<BF9F8> Espada com Órion gravado na lâmina
+<BFA20> A StarBless suprema
+<BFA38> Arco curto com corda de metal
+<BFA58> Arco curto com corda de metal
+<BFA78> Arco curto com corda de metal
+<BFA98> O WingFlight supremo
+<BFAB4> Lança com lâmina de prata
+<BFAD8> Lança com lâmina de prata
+<BFAFC> Lança com lâmina de prata
+<BFB20> O MistStave supremo
+<BFB38> Pano comum
+<BFB48> Roupa comum
+<BFB58> Armadura de couro leve e flexível
+<BFB78> Anéis de aço, bem leves, mas fortes
+<BFBA4> Placas de aço sobrepostas
+<BFBD4> Roupa tecida com encantos de proteção
+<BFC00> Ferro forte e pesado. Limita movimentos
+<BFC30> Armadura de aço inquebrável.
+<BFC54> Armadura de escamas de dragão negro
+<BFC80> Um tesouro dos Dragões do Oeste
+<BFCA4> Só alguém cruel veste esta armadura
+<BFCD0> Só quem deixou o caminho veste esta armadura
+<BFD08> Casca de inseto
+<BFD18> Casca dura de inseto
+<BFD2C> Casca duríssima de inseto
+<BFD48> Veste sacerdotal de algodão
+<BFD6C> Manto com correntes tecidas
+<BFD90> Manto que repele a sujeira
+<BFDAC> Manto que dizem curar feridas
+<BFDD0> Manto que repele o mal e acalma o coração
+<BFE00> Manto de algodão brilhante
+<BFE18> Armadura que aumenta a força mágica
+<BFE44> Armadura que aumenta a força de luta
+<BFE70> Armadura que dizem curar feridas
+<BFE94> Armadura que dizem acalmar quem a usa
+<BFEBC> Armadura de um senhor da guerra. Sem dúvidas
+<BFEEC> Manto de eremita com poder de cura
+<BFF14> Manto de eremita que aumenta a força de luta
+<BFF44> Pano para usar na cabeça
+<BFF60> Elmo de couro
+<BFF7C> Elmo de ferro
+<BFF94> Chapéu tecido com encantos de proteção
+<BFFC4> Elmo de aço
+<BFFDC> Elmo de ferro inquebrável
+<C0000> Adorno de cabeça com asas de fênix
+<C0028> Elmo banhado em sangue
+<C0050> Elmo que evita ser enfeitiçado
+<C0088> Elmo que evita a paralisia
+<C00BC> Elmo que evita o silêncio
+<C00F4> Elmo usado por um guerreiro demônio.
+<C011C> Gorro sacerdotal
+<C012C> Gorro sacerdotal resistente
+<C0144> Gorro sacerdotal de fibra de lótus
+<C0168> Gorro sacerdotal que evita o silêncio
+<C01A4> Gorro de sumo sacerdote abençoado por Buda
+<C01D8> Gorro de sumo sacerdote da iluminação
+<C0200> Poção que restaura HP
+<C021C> Poção que restaura muito HP
+<C0248> Poção que cura e revigora por completo
+<C0274> Poção que restaura MP
+<C0290> Poção que restaura muito MP
+<C02BC> Poção que cura tudo, menos petrificação
+<C02EC> Poção que cura petrificação
+<C0308> Poção que aumenta a força de luta
+<C032C> Poção que aumenta a força mágica
+<C0350> Poção que aumenta a velocidade
+<C036C> Poção que aumenta a sorte
+<C0388> Fruto que restaura todo HP e cura todos os males
+<C03B8> Turbante que traz boa sorte
+<C03D8> Amuleto que protege de dano físico
+<C0408> Amuleto que protege de dano físico
+<C0438> Amuleto que protege de dano mágico
+<C0464> Amuleto que protege de dano mágico
+<C0490> Bracelete que aumenta a força
+<C04B4> Livro que dá inteligência e força mágica
+<C04E8> Anel que reduz o seu peso
+<C050C> Pedra que traz sorte a quem a carrega
+<C0538> Sapatos para andar mais rápido
+<C055C> Pano que permite flutuar
+<C0580> Amuleto que restaura HP a cada turno
+<C05A4> Amuleto que restaura muito HP por turno
+<C05D0> Amuleto que restaura MP a cada turno
+<C05F4> Amuleto que restaura muito MP por turno
+<C0620> Compressa que restaura HP em batalha
+<C064C> Contas que fortalecem você na água
+<C067C> Anel que aumenta a sua velocidade
+<C06A0> Sandálias para andar mais rápido
+<C06C8> Cinto que aumenta a sua força mágica
+<C06F4> Rosário que aumenta a força de luta
+<C0718> Rosário que aumenta a força mágica
+<C0740> Rosário que reduz o peso
+<C0760> Rosário que aumenta a sorte
+<C0780> Joia que evita a paralisia
+<C07A0> Amuleto que acelera o elemento Espírito
+<C07D0> Amuleto que acelera o elemento Fogo
+<C07FC> Amuleto que acelera o elemento Terra
+<C082C> Amuleto que acelera o elemento Ouro
+<C0858> Amuleto que acelera o elemento Água
+<C0888> Enfeite de cabelo tocado pelo amor de uma menina
+<C08B8> Um enfeite caro
+<C08D0> Um enfeite caro para mulheres
+<C08F0> Um enfeite caro
+<C0908> Um cajado comum
+<C091C> Ingrediente da arma suprema
+<C0948> Jarro pesado com água da Fonte da Graça
+<C0978> O elmo usado pelo Imperador herói
+<C099C> A armadura usada pelo Imperador herói
+<C09C0> A braçadeira usada pelo Imperador herói
+<C09E8> A joia com o espírito do Imperador
+<C0A14> Uma língua bem comprida
+<C0A28> Uma língua bem comprida
+<C0A3C> Presas que atravessam qualquer coisa
+<C0A68> Presas que atravessam qualquer coisa
+<C0A94> Uma espada de ferro
+<C0AA4> Uma espada de ferro
+<C0AB4> Uma espada de ferro
+<C0AC4> Uma espada de ferro
+<C0AD4> Lança, a arma principal dos guardas
+<C0AFC> Lança, a arma principal dos guardas
+<C0B24> Lança, a arma principal dos guardas
+<C0B4C> Lança, a arma principal dos guardas
+<C0B74> Arco longo comum de madeira
+<C0B94> Arco longo comum de madeira
+<C0BB4> Arco longo comum de madeira
+<C0BD4> Arco longo comum de madeira
+<C0BF4> Clava pesada de madeira e couro
+<C0C1C> Clava pesada de madeira e couro
+<C0C44> Cajado de metal bem pesado
+<C0C68> Cajado de metal bem pesado
+<C0C8C> Um braço de ferro
+<C0C98> Um braço de ferro
+<C0CA4> Pergaminho do encanto de Vida {e}C5Heal{e}C7
+<C0CD4> Pergaminho do encanto de Vida {e}C5Bramble{e}C7
+<C0D08> Pergaminho do encanto de Vida {e}C5Cure{e}C7
+<C0D38> Pergaminho do encanto de Vida {e}C5Group Heal{e}C7
+<C0D6C> Pergaminho do encanto de Vida {e}C5Rose Whip{e}C7
+<C0DA0> Pergaminho do encanto de Vida {e}C5Major Heal{e}C7
+<C0DD4> Pergaminho do encanto de Vida {e}C5Life{e}C7
+<C0E04> Pergaminho do encanto de Vida {e}C5Lightning{e}C7
+<C0E38> Pergaminho do encanto de Fogo {e}C5Firedart{e}C7
+<C0E6C> Pergaminho do encanto de Fogo {e}C5Strength{e}C7
+<C0EA0> Pergaminho do encanto de Fogo {e}C5Fireball{e}C7
+<C0ED4> Pergaminho do encanto de Fogo {e}C5BlazeDart{e}C7
+<C0F08> Pergaminho do encanto de Fogo {e}C5Multi strength{e}C7
+<C0F40> Pergaminho do encanto de Fogo {e}C5FireGuard{e}C7
+<C0F74> Pergaminho do encanto de Fogo {e}C5Blazeball{e}C7
+<C0FA8> Pergaminho do encanto de Fogo {e}C5Inferno{e}C7
+<C0FDC> Pergaminho do encanto de Terra {e}C5RockDrop{e}C7
+<C1010> Pergaminho do encanto de Terra {e}C5RockShield{e}C7
+<C1048> Pergaminho do encanto de Terra {e}C5RockGuard{e}C7
+<C107C> Pergaminho do encanto de Terra {e}C5Shakeshield{e}C7
+<C10B4> Pergaminho do encanto de Terra {e}C5Meteor{e}C7
+<C10E8> Pergaminho do encanto de Terra {e}C5Stoneblood{e}C7
+<C1120> Pergaminho do encanto de Terra {e}C5Comet{e}C7
+<C1150> Pergaminho do encanto de Terra {e}C5Stalagmite{e}C7
+<C1188> Pergaminho do encanto de Ouro {e}C5Needles{e}C7
+<C11BC> Pergaminho do encanto de Ouro {e}C5Ironskin{e}C7
+<C11F0> Pergaminho do encanto de Ouro {e}C5Spearthrust{e}C7
+<C1228> Pergaminho do encanto de Ouro {e}C5NeedleMist{e}C7
+<C125C> Pergaminho do encanto de Ouro {e}C5Steelskin{e}C7
+<C1290> Pergaminho do encanto de Ouro {e}C5Divine Spear{e}C7
+<C12C8> Pergaminho do encanto de Ouro {e}C5Swordmist{e}C7
+<C12FC> Pergaminho do encanto de Ouro {e}C5Divine Bolt{e}C7
+<C1334> Pergaminho do encanto de Água {e}C5Water Blade{e}C7
+<C136C> Pergaminho do encanto de Água {e}C5Water Heal{e}C7
+<C13A4> Pergaminho do encanto de Água {e}C5Poison{e}C7
+<C13D8> Pergaminho do encanto de Água {e}C5Silence{e}C7
+<C140C> Pergaminho do encanto de Água {e}C5Ice Blades{e}C7
+<C1444> Pergaminho do encanto de Água {e}C5Water Pure{e}C7
+<C147C> Pergaminho do encanto de Água {e}C5Winter Breath{e}C7
+<C14B4> Pergaminho do encanto de Água {e}C5Ultra Poison{e}C7
+<C14EC> Pergaminho do encanto {e}C5Clone{e}C7
+<C1518> Pergaminho do encanto {e}C5UltraLife{e}C7
+<C1548> Pergaminho do encanto {e}C5Chefs Paradise{e}C7
+<C157C> Bebida forte que faz o sangue ferver
+<C15AC> Armadura que protege, mas drena HP
+<C15D4> Armadura fortíssima, mas desajeitada
+<C15FC> Manto que protege, mas drena MP
+<C1628> Manto forte, mas muito azarado
+<C1648> Elmo forte, mas inibe poções de HP
+<C167C> Gorro forte, mas limita poções de MP
+<C16AC> Gorro forte, mas limita poções de cura
+<C16DC> Escrituras com a bênção da Vida
+<C170C> Escrituras com a bênção do Fogo
+<C173C> Escrituras com a bênção da Terra
+<C176C> Escrituras com a bênção do Ouro
+<C179C> Escrituras com a bênção da Água
+<C17CC> Joia com a alma do herói Dragão Amarelo
+<C1800> Joias com a alma da General Mulan
+<C1830> Joias com a alma do Cisne Branco
+<C1860> Joias com a alma do brilhante Senhor Kyo
+<C1898> Arco abençoado por Sagitário
+<C18D0> Espada abençoada por Leão
+<C1900> Lança abençoada por Áries
+<C1930> Arco abençoado por Gêmeos
+<C1960> Espada abençoada por Touro
+<C1994> Espada abençoada por Virgem
+<C19C8> Lança abençoada por Aquário
+<C19FC> Lança abençoada pela Estrela do Norte
+<C1A38> Onda de energia liberada no Werechange.
+<C1A68> O auge da culinária chinesa virado ataque
+<C1A9C> Encanto que restaura pouco HP
+<C1ABC> Cura paralisia, encanto e veneno
+<C1AE8> Espinheiros brotam e cortam o inimigo
+<C1B10> Encanto de grupo que restaura HP
+<C1B30> Encanto que restaura muito HP
+<C1B5C> Arbustos espinhosos cortam um inimigo
+<C1B84> Restaura todo HP e cura todos os efeitos
+<C1BB4> Raio invocado do céu
+<C1BD4> Bola de fogo explosiva, dano baixo
+<C1C04> Aumenta o ataque físico de um aliado
+<C1C30> Chamas que varrem um grupo, dano baixo
+<C1C5C> Bola de fogo explosiva, dano médio
+<C1C88> Anel de fogo que engole tudo ao redor
+<C1CB4> Aumenta o ataque físico do grupo
+<C1CE0> Chamas que varrem um grupo, dano alto
+<C1D0C> Chamas do inferno envolvem um inimigo
+<C1D30> Joga uma rocha num inimigo
+<C1D4C> Armadura de pedra envolve e protege
+<C1D6C> Lanças de pedra brotam do chão
+<C1D90> O poder da terra protege o grupo
+<C1DB8> Um meteoro atinge um inimigo
+<C1DDC> Transforma um inimigo em pedra
+<C1DF8> Um grande cometa atinge vários inimigos
+<C1E20> Lanças de pedra brotam do chão numa área
+<C1E50> Pele de metal dá proteção
+<C1E70> Agulhas de aço voam até o inimigo
+<C1E98> Lança mágica que perfura vários inimigos
+<C1EC8> Agulhas de aço disparadas numa área
+<C1EEC> A proteção física aumenta muito
+<C1F18> Lança mágica que perfura mais longe
+<C1F4C> Agulhas de aço numa grande área
+<C1F78> Lança mágica de alcance extremo
+<C1FA0> Pingentes de gelo ferem o inimigo
+<C1FC4> Purga o veneno do sangue e restaura HP
+<C1FF4> Envenena o sangue e consome HP aos poucos
+<C2024> Impede o inimigo de lançar encantos
+<C2054> Congela fundo, tira HP e paralisa
+<C2080> Restaura muito HP e aumenta o ataque
+<C20AC> Libera um inverno de gelo que congela tudo
+<C20D8> Morte em área, tira HP aos poucos
+<C2108> Em área, restaura HP e cura tudo
+<C213C> Nuvem que leva você aonde quiser
+<C216C> Cria clones e ataca vários inimigos
+<C2198> Esmaga vários inimigos agrupados
+<C21C4> Perfura vários inimigos à frente
+<C21EC> Na água, cura HP e move-se livremente
+<C2210> Flechada que enfeitiça
+<C2230> Encanto que rouba MP e silencia
+<C2254> Leque especial que solta um mar de chamas
+<C2280> Encanto que permite levitar
+<C22A0> Ataque combinado de Kin e Gin
+<C22CC> Corpo que anula quase toda magia
+<C22F4> Garras que cortam e prendem o inimigo
+<C2320> Tigela que suga inimigos e os petrifica
+<C2350> Dano alto de uma chama inextinguível
+<C2378> Clone que explode ao ser atacado
+<C23A8> Vento que detém o inimigo no lugar
+<C23D4> Um raio que atinge uma área
+<C23F4> Encanto que enfeitiça
+<C2408> Bracelete que brilha e reduz o ataque
+<C2438> Sino que invoca fogo, fumaça e areia
+<C2460> Clarão que cega e paralisa
+<C2488> Campo que silencia inimigos numa área
+<C24B0> Ataque poderoso capaz de vencer até anjos
+<C24E4> Mundo de sonho ilusório para incautos
+<C250C> Uma águia que mergulha e ataca
+<C2534> Corte tão rápido que não deixa sombra
+<C2564> Garras afiadas que rasgam o inimigo
+<C2588> Um meteoro que atinge o inimigo
+<C25B0> Um uivo feroz que aterroriza o inimigo
+<C25E0> Uma chuva de fogo
+<C25F0> Ataque explosivo movido pela raiva
+<C2614> Ataque de clones na Forma Were
+<C2634> Mordida que fura a armadura inimiga
+<C2660> Onda de areia que engole o inimigo
+<C2688> Salto que esmaga tudo embaixo
+<C26B4> Investida louca direto no inimigo
+<C26DC> Mordida que fura a armadura inimiga
+<C2708> Ataque que faz a terra tremer
+<C2734> Jato de água sob pressão que derruba inimigos
+<C276C> Névoa gelada que destrói o inimigo
+<C2790> Lâminas de trevas que cortam as linhas inimigas
+<C27C4> Campo que silencia inimigos numa área
+<C27EC> Um abismo que puxa o inimigo
+<C2814> Chama o rio do Céu para afogar o inimigo
+<C2840> Presas que estripam o inimigo
+<C2864> Golpe de cauda que esmaga tudo no caminho
+<C2890> Distorção no espaço que rasga o que toca
+<C28BC> Lascas de metal que cortam o inimigo
+<C28E4> Ataque aéreo que retalha com garras
+<C290C> Raio que eletrocuta todos numa área
+<C2938> Espinheiros que crescem e cortam o inimigo
+<C2964> Bater de asas que cria redemoinhos
+<C2990> Dança que enfeitiça o inimigo
+<C29B0> Nova vida jorra na área e restaura HP
+<C29E0> Espinheiros rápidos prendem o inimigo
+<C2A0C> Visão de um belo jardim enfeitiça o inimigo
+<C2A3C> Nuvem de folhas que cortam e retalham
+<C2A64> Cipó que agarra e imobiliza um inimigo
+<C2A94> Chuva de folhas afiadas
+<C2AB4> Agulha envenenada que fura o inimigo
+<C2AE0> Tesoura de aço que corta o inimigo
+<C2B08> Ataque tóxico que envenena
+<C2B24> Chifre que empala tudo no caminho
+<C2B48> Investida louca de chifre à frente
+<C2B74> Onda de fogo que derrete tudo no caminho
+<C2BA0> Míssil guiado contra inimigos distantes
+<C2BD0> Arremesso que acerta todos à frente
+<C2C00> Chuva de fragmentos de metal
+<C2C1C> Flecha de fogo explosiva
+<C2C34> Raio de luz reto que fere tudo no caminho
+<C2C68> Presas afiadas que rasgam
+<C2C84> Cauda grossa que chicoteia ao redor
+<C2CA8> Sopro de gelo que congela tudo
+<C2CCC> As chamas eternas da sorte
+<C2CEC> Lâminas de luz saem para os quatro lados
+<C2D14> Lâmina com o poder da sombra
+<C2D38> Ataque que crava veneno nos ossos
+<C2D64> Teias de aranha que enredam e prendem
+<C2D90> Rede que captura e prende o inimigo
+<C2DBC> Bicada que atravessa armaduras
+<C2DE8> Chamas que queimam o inimigo
+<C2E04> Ave de fogo que arrasa o inimigo
+<C2E2C> Garras de metal que retalham o inimigo
+<C2E58> Golpe de espada veloz como um raio
+<C2E7C> Horda de ratos invocada para tomar tudo
+<C2EA8> Corte feito com o MoonPole
+<C2ECC> Corte feito com um pique
+<C2EF0> Ataque que também silencia o inimigo
+<C2F18> Ataque em área com o som de um sino
+<C2F44> Retalho com uma faca de adamantina
+<C2F70> Golpe com o MoonPole
+<C2F88> Encanto com a sedução do Nirvana
+<C2FB0> O mau-olhado que queima quem o vê
+<C2FD8> Fúria primal vira fogo ardente
+<C3008> Espada que enfeitiça quem corta
+<C302C> Lança que deixa um chicote de fogo no rastro
+<C305C> Arco que dispara uma flecha de poder
+<C3080> Espada de joias que solta pulsos de luz
+<C30B0> Alabarda poderosa de três lâminas
+<C30D4> Mangual que destrói tudo ao alcance
+<C30FC> Ataque feito com o Mercy Staff
+<C3120> Ataque feito com o Mercy Staff
+<C3144> Ataque feito com o Mercy Staff
+<C3168> Ataque feito com o Mercy Staff
+<C318C> Ataque feito com o Mercy Staff
+<C31B0> Ataque feito com o Mercy Staff
+<C31D4> Ataque feito com o Nyoibo
+<C31F0> Ataque feito com o Nyoibo
+<C320C> Ataque feito com o Nyoibo
+<C3228> Ataque feito com o Nyoibo
+<C3244> Ataque feito com o Nyoibo
+<C3260> Ataque feito com o Nyoibo
+<C327C> Ataque feito com o IronRake
+<C3298> Ataque feito com o IronRake
+<C32B4> Ataque feito com o IronRake
+<C32D0> Ataque feito com o IronRake
+<C32EC> Ataque feito com o IronRake
+<C3308> Ataque feito com o IronRake
+<C3324> Ataque perfurante com o Moonpole
+<C3348> Ataque perfurante com o Moonpole
+<C336C> Ataque perfurante com o Moonpole
+<C3390> Ataque perfurante com o Moonpole
+<C33B4> Ataque perfurante com o Moonpole
+<C33D8> Ataque perfurante com o Moonpole
+<C33FC> Estocada com a Golden Sword.
+<C3424> Estocada com a Golden Sword.
+<C344C> Estocada com a Golden Sword.
+<C3474> Estocada com a Golden Sword.
+<C349C> Estocada com a Golden Sword.
+<C34C4> Estocada com a Golden Sword.
+<C34EC> Ataque à distância com o HeartSeeker.
+<C3514> Ataque à distância com o HeartSeeker.
+<C353C> Ataque à distância com o HeartSeeker.
+<C3564> Ataque à distância com o HeartSeeker.
+<C358C> Ataque à distância com o HeartSeeker.
+<C35B4> Ataque à distância com o HeartSeeker.
+<C35DC> Ataque feito com o Waterstick.
+<C35FC> Ataque feito com o Waterstick.
+<C361C> Ataque feito com o Waterstick.
+<C363C> Corte feito com a Tigerblade.
+<C3664> Corte feito com a Tigerblade.
+<C368C> Corte feito com a Tigerblade.
+<C36B4> Ataque feito com o Leveler.
+<C36D0> Ataque feito com o Leveler.
+<C36EC> Ataque feito com o Leveler.
+<C3708> Corte feito com a Starbless.
+<C372C> Corte feito com a Starbless.
+<C3750> Corte feito com a Starbless.
+<C3774> Ataque à distância com o Miststave.
+<C3798> Ataque à distância com o Miststave.
+<C37BC> Ataque à distância com o Miststave.
+<C37E0> Ataque perfurante com o WingFlight.
+<C3808> Ataque perfurante com o WingFlight.
+<C3830> Ataque perfurante com o WingFlight.
+<C3858> Disparo de canhão
+<C3874> Restaura todo HP e cura todos os efeitos
+<C389C> Poção que restaura HP
+<C38B8> Poção que restaura muito HP
+<C38D8> Poção que restaura todo HP e cura tudo
+<C3908> Poção que restaura MP
+<C3924> Poção que restaura muito MP
+<C3944> Poção que cura tudo, menos petrificação
+<C3974> Poção que cura petrificação
+<C3990> Ataque que rasga com presas
+<C39AC> Corte com uma espada
+<C39CC> Estocada com uma lança
+<C39EC> Estocada com uma lança
+<C3A0C> Ataque com arco e flecha
+<C3A2C> Ataque com arco e flecha
+<C3A4C> Ataque com arco e flecha
+<C3A6C> Pancada com cajado ou clava
+<C3A90> Lambida com a língua
+<C3AAC> Soco com um braço de aço
+<C3AC8> Mordida que despedaça o alvo
+<C3AF4> Ataque em área com raios de dragão
+<C3B18> Chamas que engolem tudo à frente
+<C3B40> Um uivo que põe todos de joelhos
+<C3B64> Lâmina invisível que rasga o inimigo
+<C3B90> Olhar maligno que petrifica as pessoas
+<C3BC0> Mordida que rouba a resistência
+<C3BE8> Lâmina de gelo envenenada que fura o inimigo
+<C3C14> Sopro gelado que congela a alma
+<C5738> Cidade Imperial
+<C5748> Rocha do Macaco
+<C5754> Rocha Mac.
+<C5760> Mt. Vento Negro
+<C5770> Refúgio Ko
+<C577C> Ilha do Falcão
+<C5788> Refúgio Chin
+<C5794> Fonte da Graça
+<C57A4> F. da Graça
+<C57B0> Rio do Lodo
+<C57BC> Pl. Cerejeiras
+<C57CC> Cerejeiras
+<C57D8> Colina da Lua
+<C57E4> Colina da Lua
+<C57F0> Cidade Infiel
+<C5800> Mt. da Névoa
+<C5810> Mt. Névoa
+<C581C> Pico do Elmo
+<C5828> Mt. Nuvens
+<C5834> Mt. do Planalto
+<C5848> Planalto
+<C5854> Pico do Vento
+<C5860> Cid. Estalagens
+<C586C> Mt. do Infinito
+<C5880> Mt. Infinito
+<C5890> Cherchen
+<C589C> Pen. do Dragão
+<C58AC> Desf. do Morto
+<C58BC> Desf. Morto
+<C58C8> Cid. Pinheiros
+<C58D4> Mt. Tempestade
+<C58E4> Mt. Tempest.
+<C58F0> Cid. Fronteira
+<C5900> Fronteira
+<C590C> Lago Jardim
+<C5918> Rio Wusun
+<C5924> Montanha Ímã
+<C5934> Mt. Ímã
+<C5940> Caverna Estelar
+<C594C> Mt. de Pedra
+<C595C> Mt. Pedra
+<C5968> Pen. Meia-Noite
+<C5978> Pico de Gelo
+<C5984> Pl. da Carroça
+<C5990> Cid. Portuária
+<C599C> Pico Fantoche
+<C59AC> P. Fantoche
+<C59B8> Mt. da Asa
+<C59C8> Mt. Asa
+<C59D4> Templo do Trovão
+<C59E4> T. Trovão
+<C59F0> Serra Maya
+<C59FC> Colina do Pastor
+<C5A0C> C. do Pastor
+<C5A1C> Porta do Céu
+<C5A2C> Porta do Céu
+<C5A3C> Escada do Mártir
+<C5A4C> Esc. Mártir
+<C5A58> Salão da Pureza
+<C5A64> T. da Verdade
+<C5A74> Sala do Nirvana
+<C5A84> S. Nirvana
+<C5A90> Restaura pontos de vida
+<C5AA8> Fortalece ataques físicos
+<C5AC8> Restaura magia (exceto Sanzo)
+<C5AEC> Fortalece a defesa física
+<C5B0C> Mais movimento/ Sanzo flutua
+<C5B30> Todos os poderes Guardiões
+<C5B44> {e}ML00077Preciso ir agora. Até a próxima.
+<C5B70> {e}ML00078Já acabou? Até a próxima!
+<C5B9C> {e}ML00079Preciso me retirar. Tenha cuidado.
+<C5BD0> {e}ML00080A luta mal começou! Ah, bem! Preciso voltar!
+<C5C10> {e}ML00081Sempre virei até você. Mas, por ora, com licença.
+<C5C4C> {e}ML00082A luta nunca vai acabar?
+<C5C74> {e}ML00077Sanzo, não sinto mais a sua presença. Preciso ir.
+<C5CB4> {e}ML00078Com o Sanzo assim, só me resta partir. Sanzo!
+<C5CF8> {e}ML00079Sanzo, acorde! Não tem jeito, preciso voltar.
+<C5D38> {e}ML00080Não acredito! Eu não quero ir embora. Aaah...
+<C5D78> {e}ML00081Esperto! Com o Sanzo assim, preciso voltar.
+<C5DAC> {e}ML00082Minha ligação foi cortada. Não tenho escolha senão voltar.
+<C5DF4> {e}ML06000Perdoem-me...eu falhei.
+<C5E18> {e}ML06001Droga. Foi mal, vocês terão que fazer o resto.
+<C5E50> {e}ML06002Me pegaram...Desculpem, boa sorte.
+<C5E7C> {e}ML06003Desculpem, não aguento mais. Deixo o resto com vocês.
+<C5EBC> {e}ML06004Não posso fazer mais nada. Lutem bem...
+<C5EE4> {e}ML06005Aah...sinto muito. Vou esperar vocês lá.
+<C5F24> {e}ML06006Desculpem, não consigo seguir. Deixo o resto com vocês...
+<C5F60> {e}ML06007Sinto muito, vou ter que me retirar.
+<C5F94> {e}ML06008Aaargh! Desculpem, para mim acabou.
+<C5FBC> {e}ML06009Doeu. Desculpem, preciso sair.
+<C5FE4> {e}ML06010Desculpem, não aguento isso. Desculpem.
+<C6010> {e}ML06011Perdoem...me...Boa sorte.
+<C6034> {e}ML06000Perdoem-me...por falhar com vocês...
+<C605C> {e}ML04000Ah, não!
+<C606C> {e}ML04001Waaaaah! Que ruim!
+<C6088> {e}ML04002Por que isso sempre acontece comigo?
+<C60B4> {e}ML01003(Ryorin não pode participar desta luta.)
+<C60E8> {e}ML00004Aqui não!
+<C60FC> {e}ML01005(Kikka não pode participar desta luta.)
+<C6130> {e}ML02006Tome isto!
+<C6144> {e}ML01007(Tessen não pode participar desta luta.)
+<C6178> {e}ML01008(Taurus não pode participar desta luta.)
+<C61AC> {e}ML00009Aaaaaaa! Estou caindo!
+<C61DC> {e}ML02011Espere, pare!
+<C6218> {e}ML00061(Ryorin não pode participar desta luta.)
+<C6260> {e}ML00063(Kikka não pode participar desta luta.)
+<C62A8> {e}ML00065(Tessen não pode participar desta luta.)
+<C62DC> {e}ML00066(Taurus não pode participar desta luta.)
+<C6350> {e}ML00042Waaaaaah! O que é isso?
+<C6384> {e}ML00044Tenho medo do escuro.
+<C63A4> {e}ML02000Odeio isso.
+<C63BC> {e}ML00052Hora de pagar a conta! Tchau!
+<C63E8> {e}ML00052Você é o próximo a ser sugado. Obrigado!
+<C6420> {e}ML00052O quê? Não funcionou! Deve ser grande demais.
+<C6454> {e}ML02000Minha vez? É melhor eu fazer algo!
+<C647C> {e}ML05001Vou te matar antes que me suguem!
+<C64AC> {e}ML04002Eu? Eu não!
+<C64C0> {e}ML02003Sério. Acho que isso não vai acontecer!
+<C64F8> {e}ML05004Interessante...esta luta tem limite de tempo.
+<C6534> {e}ML03005Eu? Nem pensar. Vou te deter antes!
+<C6560> {e}ML00000Eu? É melhor eu fazer algo rápido!
+<C658C> {e}ML04000Como assim?
+<C65A8> {e}ML02001Hunf! Isso pode mesmo acontecer?
+<C65D0> {e}ML04002O que é aquela coisa? Não quero ser sugado ali dentro!
+<C6614> {e}ML04003O quê? Eu?
+<C6628> {e}ML03004É só um breve alívio!
+<C6648> {e}ML03005Será o destino?
+<C6660> {e}ML03000Não chegamos a tempo!
+<C6684> {e}ML05000Esta rocha não vai se mover se não a empurrarmos para a beirada.
+<C66CC> {e}ML02001Idiota! Isto não vai se mover se eu não empurrar para a beirada.
+<C671C> {e}ML05002Nem com a minha força isto se move, só para a beirada.
+<C6764> {e}ML04003O quê? Não se move! Ah, é! Para a beirada!
+<C67A0> {e}ML05004Não acredito que fiz isso! Tem que ir para a beirada.
+<C67E4> {e}ML00005Claro, isto não vai se mover se eu não empurrar para a beirada.
+<C6828> {e}ML01006Que tolice a minha. Isto não se move se não for para a beirada.
+<C6878> {e}ML02007Não se move! O quê? Tenho que empurrar para a beirada?
+<C68B8> {e}ML02008Ha ha ha ha! Nem eu consigo mover, só para a beirada.
+<C68FC> {e}ML01009Ah, é! Tenho que empurrar para a beirada.
+<C692C> {e}ML03010Desculpe. Parece que só se move para a beirada.
+<C6978> {e}ML01011As coisas caem. Tenho que empurrar para a beirada.
+<C69B0> {e}ML00000Acho que só funciona se eu empurrar para a beirada.
+<C69EC> {e}ML01001Eu não nasci para ser sacerdote!
+<C6A18> {e}ML05002Acho que tem que ser o Sanzo!
+<C6A3C> {e}ML00003Quero ajudar! Mas parece que não consigo!
+<C6A74> {e}ML05004Todo mundo tem coisas que não consegue fazer!
+<C6AA4> {e}ML03005Não funciona! Parece que só o Sanzo pode limpar aqui!
+<C6AEC> {e}ML00006Talvez só o Sanzo possa limpar estas poças de sangue.
+<C6B30> {e}ML02007Isto não sai de jeito nenhum! Não consigo!
+<C6B64> {e}ML02008Como é que eu vou fazer isso?
+<C6B8C> {e}ML01009Ei, será que isto só funciona com o Sanzo?
+<C6BCC> {e}ML03010Parece que não posso ajudar com isto.
+<C6C00> {e}ML02011Isto não é algo que alguém como eu deveria fazer.
+<C6C48> {e}ML05000Metade feita. Mas ainda falta muito.
+<C6C84> {e}ML01000Só falta um lugar para limpar.
+<C6CB0> {e}ML00000Só faltam %w.
+<C6CCC> {e}ML01000Metade feita. Já está ficando bom.
+<C6D00> {e}ML00000Falta pouco para limpar, só mais um lugar.
+<C6D44> {e}ML00000Só faltam %w.
+<C6D5C> {e}ML05000O inimigo está perto demais. Não dá para atirar.
+<C6D98> {e}ML02001Esse inimigo atrapalha! Tão perto assim, o canhão é inútil!
+<C6DE8> {e}ML03002Cheguei ao canhão, mas com o inimigo tão perto não dá para lutar.
+<C6E3C> {e}ML02003O inimigo está perto demais. Não posso atirar! Saia do meu canhão!
+<C6E84> {e}ML01004Achei que ia dar um tiro. Agora o inimigo está perto demais.
+<C6EC4> {e}ML03005Que pena, com o inimigo tão perto não consigo atirar.
+<C6F14> {e}ML02006Saia do meu canhão! Você está tão perto que não posso atirar.
+<C6F54> {e}ML02007Ei, seus idiotas, estão perto demais para eu mirar! Saiam do meu canhão!
+<C6FA8> {e}ML02008Querem sair logo do meu canhão para eu poder atirar em vocês?!
+<C6FF4> {e}ML02009Ei, eu quero atirar com este canhão! Por que o inimigo está tão perto?
+<C7040> {e}ML03010Ai, o que eu faço? O inimigo está tão perto que não posso usar o canhão.
+<C708C> {e}ML02011Tolos insolentes! Saiam do meu canhão! Quando saírem, eu atiro em vocês!
+<C70E4> {e}ML05000Com o inimigo tão perto não posso usar o canhão. O que eu faço?
+<C7130> {e}ML05000O quê? O fogo apagou. Acho que só poderei usar na próxima vez.
+<C7178> {e}ML04001O quê? Acabaram de usar isto? Vou ter que esperar a próxima vez.
+<C71C8> {e}ML04002O quê? Não entendo! Como isto funciona? Tenho que esperar?
+<C7218> {e}ML04003O que é isto? Emperrou? Bem, da próxima vez deve funcionar.
+<C726C> {e}ML00004Depois de usar um canhão, é preciso esperar esfriar para usá-lo de novo.
+<C72CC> {e}ML00005Hum, este canhão acabou de ser usado. Ainda está quente. Melhor esperar.
+<C731C> {e}ML00006Se bem me lembro, isto acabou de ser usado. Melhor esperarmos.
+<C7364> {e}ML02007Hã! Alguém usou isto antes de mim! Eu queria usar neste turno!
+<C73AC> {e}ML02008Aaaaaaaa! Está quente! Vou ter que esperar esfriar.
+<C73F8> {e}ML03009Não sabia que isto ficava tão quente. Melhor esperar.
+<C743C> {e}ML00010Este canhão acabou de ser usado. Tenho que esperar esfriar.
+<C7488> {e}ML02011Canhão insolente! Como vou usar você?
+<C74C4> {e}ML05000Se atirarmos sem parar, o canhão quebra. Então vamos esperar um pouco.
+<C7514> {e}MR00102Bem-vindos! Em que posso ajudar?
+<C753C> {e}MR00102Volte sempre.
+<C7558> {e}MR00102Escolha o que deseja comprar.
+<C7580> {e}MR00102O quê? Você não pode carregar mais nada.
+<C75B0> {e}MR00102Sinto muito, mas você não tem dinheiro suficiente.
+<C75E4> {e}MR00102Para quem devo dar?
+<C7608> {e}MR00102Essa pessoa não pode equipar esse item.
+<C7634> {e}MR00102Essa pessoa já tem um item parecido equipado.
+<C7670> {e}MR00102Devo pôr na sua bagagem?
+<C769C> {e}MR00102Muito obrigado. Pus o item na sua bagagem.
+<C76DC> {e}MR00102Onde vai pôr o item?
+<C7704> {e}MR00102Certo, então me diga de novo quem vai ficar com este item.
+<C774C> {e}MR00102Este lugar está bom?
+<C7770> {e}MR00102Obrigado.
+<C7784> {e}MR00102Dou %w moedas pelo item %s.
+<C77B0> {e}MR00102Certo. Então vou pôr na sua bagagem!
+<C77E0> {e}MR00102Quantos? Você pode comprar até %w.
+<C7808> {e}MR00102Obrigado. Vou pôr o item na sua bagagem.
+<C7840> {e}MR00102Fica %w moedas. Está bom assim?
+<C787C> {e}MR00102Qual item penhorado lhe interessa?
+<C78AC> {e}MR00102Graças a você, vendemos todos os itens penhorados.
+<C78E8> {e}MR00102Parece que você não tem itens que possa vender.
+<C7920> {e}MR00102Escolha o item que gostaria de vender.
+<C7958> {e}MR00102Se não precisa do dinheiro, não precisa vender.
+<C7998> {e}MR00102Quantos vai me vender? Você pode vender até %w.
+<C79D4> {e}MR00102Certo, vou aceitar estes.
+<C79FC> {e}MR00102Dou %w moedas por isto. Fechado?
+<C7A34> {e}MR00103Bem-vindos! O que desejam?
+<C7A58> {e}MR00103Volte sempre!
+<C7A74> {e}MR00103Que tipo de item lhe interessa?
+<C7AA8> {e}MR00103Parece que você não pode carregar mais.
+<C7ADC> {e}MR00103Hum...Parece que você não tem dinheiro suficiente!
+<C7B10> {e}MR00103Quantos vai comprar? Você pode comprar até %w.
+<C7B48> {e}MR00103Vou pôr na sua bagagem.
+<C7B70> {e}MR00103Fica %w moedas. Fechado?
+<C7BA0> {e}MR00103Parece que você não tem itens que possa vender.
+<C7BD8> {e}MR00103Escolha o item que gostaria de vender.
+<C7C10> {e}MR00103Se não precisa do dinheiro, não precisa vender.
+<C7C50> {e}MR00103Quantos vai me vender? Você pode vender até %w.
+<C7C8C> {e}MR00103Obrigado, vou comprá-los.
+<C7CB0> {e}MR00103Dou %w moedas por isto. Fechado?
+<C7CE8> {e}MR00104Uau. Que item interessante!
+<C7D14> {e}MR00104Isso não é Star Ore? Por favor! Deixe-me ver!
+<C7D48> {e}MR00104É isto! A Star Ore! Igual à do meu sonho!
+<C7D88> {e}MR00104Nunca vi nada que se compare!
+<C7DB8> {e}MR00104Por favor! Deixe isto comigo!
+<C7DDC> {e}MR00104Eu tinha um sonho! Mas ultimamente só tenho me arrastado!
+<C7E28> {e}MR00104Se eu usasse isto, sinto que recuperaria aquele algo especial que eu tinha.
+<C7E84> {e}MR00104Posso refazer uma arma. Tem que ser nível 5. A do Sanzo não, claro.
+<C7ED8> {e}MR00104Então pense bem em qual arma quer fortalecer!
+<C7F1C> {e}MR00104Quando decidir, escolha alguém com uma arma de nível 5.
+<C7F60> {e}MR00104Fazia tempo que eu não ficava tão animado. É ótimo!
+<C7FA4> {e}MR00104Esta é a forja! Podemos fortalecer sua arma até o nível %w.
+<C7FF0> {e}MR00104Até mais. Cuide bem das suas armas!
+<C8028> {e}MR00104De quem é a arma que vou trabalhar?
+<C8050> {e}MR00104Não sei trabalhar com essa sua arma!
+<C8080> {e}MR00104Pode esquecer de fortalecer isso numa forja.
+<C80BC> {e}MR00104Sua arma já está o mais forte possível. Desculpe, não posso ajudar.
+<C8114> {e}MR00104Nem com essa Star Ore posso ajudar. Desculpe!
+<C8150> {e}MR00104Mesmo assim, deve haver ferreiros melhores que eu.
+<C8190> {e}MR00104É a melhor arma que já vi! Acho que não dá para melhorar.
+<C81E0> {e}MR00104Quer melhorá-la? Desculpe, não sou bom o bastante para isso.
+<C8228> {e}MR00104Um amigo me falou de uma tal Star Ore. Disse que tinha poderes especiais.
+<C828C> {e}MR00104Dizem que uma arma forjada com esse minério ganha poder ilimitado.
+<C82DC> {e}MR00104Mas ninguém nunca a viu.
+<C8310> {e}MR00104Talvez esteja num lugar remoto. Ou talvez...não, seria perigoso demais.
+<C8364> {e}MR00104O outro problema é que bons ferreiros andam escassos.
+<C83B0> {e}MR00104Mesmo com o minério, talvez não ache quem saiba usá-lo!
+<C8400> {e}MR00104As chances são poucas, mas tente achar a Star Ore primeiro.
+<C8450> {e}MR00104Talvez nunca a encontre, mas ao menos procure a Star Ore.
+<C84A0> {e}MR00104Desculpe, mas só uma arma pode chegar ao nível 6.
+<C84DC> {e}MR00104O quê? Quer uma arma mais forte? Hum...
+<C8510> {e}MR00104Há muito tempo, eu sonhava em criar a arma suprema. Era meu sonho, minha paixão...
+<C8574> {e}MR00104Ainda procuro essa arma suprema...isso não mudou.
+<C85BC> {e}MR00104Não só eu, todos os ferreiros. Mas ninguém realizou esse sonho.
+<C860C> {e}MR00104Nenhum minério comum deixaria fortalecer uma arma além disso.
+<C865C> {e}MR00104Então parti numa jornada atrás do minério necessário.
+<C869C> {e}MR00104Dizem que, na antiguidade, eremitas e magos usavam Star Ore em suas armas.
+<C86F8> {e}MR00104Procurei essa Star Ore. Viajei por toda parte. Mas nunca a achei.
+<C874C> {e}MR00104Fiquei cansado, muito cansado. Então desisti e me fixei nesta cidade.
+<C87A4> {e}MR00104Entendo seu desejo. E gostaria de ajudar, mas...É melhor esquecer.
+<C8804> {e}MR00104Faltam %w moedas para fortalecer a arma dessa pessoa.
+<C8848> {e}MR00104Podemos levar uma arma até o nível %w. Essa arma vai além.
+<C888C> {e}MR00104Escolha outra pessoa.
+<C88A8> {e}MR00104Vou trabalhar nesta arma. Posso começar?
+<C88DC> {e}MR00104Então ande logo e escolha outra pessoa.
+<C890C> {e}MR00104Certo! Vamos começar!
+<C8930> {e}MR00104Pronto! Tome!
+<C8954> {e}MR00104A arma de %s? Tem certeza?
+<C897C> {e}MR00104Última chance! Lembre-se: só uma arma pode chegar ao limite supremo.
+<C89D0> {e}MR00104Então, ainda escolhe %s?
+<C89F8> {e}MR00104Então escolha qual arma de nível 5 quer que eu trabalhe.
+<C8A38> {e}MR00104Isso! Agora dou alma a este minério que vocês tanto lutaram para achar!
+<C8A8C> {e}MR00104Hum...Parece que está pronta!
+<C8AB0> {e}MR00104Por que não a experimenta um pouco?
+<C8AD8> {e}MR00104Fi...finalmente está pronta!
+<C8AF8> {e}MR00104Esses longos anos de desilusão não levaram toda a minha habilidade!
+<C8B4C> {e}MR00104O resto é com você, %s.
+<C8B70> {e}MR00104Nem pense em desperdiçar esta arma que levei a vida toda para fazer!
+<C8BC0> {e}MR00108Vai treinar mais um pouco?
+<C8BE4> {e}MR00108Vai suar um pouco aqui?
+<C8C10> {e}MR00108Treino? Usamos batalhas reais para te fortalecer!
+<C8C4C> {e}MR00108Volte sempre!
+<C8C60> {e}MR00108Escolha seu adversário.
+<C8C80> {e}MR00108Quer me desafiar? Não me culpe se acabar se machucando.
+<C8CC4> {e}MR00108Certo! Vamos começar o treino!
+<C8CF4> {e}MR00108Não acredito que perdi!
+<C8D14> {e}MR00108Vocês são bons! Tomem isto!
+<C8D38> {e}MR00108Ei, nada mal!
+<C8D58> {e}MR00108Que pena. Talvez deva treinar mais.
+<C8D94> {e}MR00108Você venceu todos os mestres do dojô. Impressionante.
+<C8DD4> {e}MR00108Tome isto! Talvez lhe seja útil!
+<C8E08> {e}MR00106O Mestre Nuvem Branca, que mora lá atrás, procura umas tinturas.
+<C8E58> {e}MR00106Mas a tintura que ele quer só existe sob o penhasco da Rocha do Macaco.
+<C8EB0> {e}MR00106Ultimamente, viram muitos monstros por lá. Então não é muito seguro.
+<C8F0C> {e}MR00106Ultimamente, um bando de ladrões cobra pedágio nas estradas da cidade.
+<C8F60> {e}MR00106Estão dando muito trabalho ao povo. Poderiam se livrar deles para nós?
+<C8FC0> {e}MR00106Ultimamente, os campos do Mestre Ko foram pisoteados por cães selvagens.
+<C9010> {e}MR00106Ele planta batatas-doces ótimas. Mas este ano pode ficar sem nada.
+<C906C> {e}MR00106Vocês se livram desses cães para ele?
+<C90A4> {e}MR00106Ultimamente, tem chovido pouco nesta região.
+<C90E4> {e}MR00106E um bando de ladrões represou o rio.
+<C911C> {e}MR00106Querem vender essa água ao povo por um preço alto.
+<C916C> {e}MR00106Podem se livrar deles para nós?
+<C9194> {e}MR00106Ultimamente, vêm muitos ruídos estranhos da Ilha do Falcão.
+<C91E4> {e}MR00106Parece um corvo e às vezes um lobo. Outras vezes parece um bebê.
+<C9248> {e}MR00106Todo mundo aqui está com nojo. Podem investigar para nós?
+<C929C> {e}MR00106Ultimamente, os negócios vão mal. Então pensamos em fazer termas.
+<C92F8> {e}MR00106Queremos trazer água da Fonte da Graça e fazer nossas termas aqui.
+<C9344> {e}MR00106Mas ainda há muitos monstros por lá. Podem se livrar deles para nós?
+<C939C> {e}MR00106Ontem achamos umas roupas no rio.
+<C93D4> {e}MR00106Pelo jeito, vieram das Planícies das Cerejeiras.
+<C9410> {e}MR00106Queremos que procurem os donos.
+<C9444> {e}MR00106A senhora que mora fora da cidade cuida das árvores das Planícies das Cerejeiras.
+<C94A4> {e}MR00106Parece que ela machucou as costas e não consegue se mexer.
+<C94E4> {e}MR00106Ela procura alguém para regar as árvores e tirar os insetos. Vocês fazem isso?
+<C9544> {e}MR00106Planejamos reconstruir o Templo da Sorte, mas um sacerdote se mudou para lá.
+<C9598> {e}MR00106Tudo bem se fosse um bom sacerdote, mas esse bebe e causa problemas.
+<C95F4> {e}MR00106Não queremos expulsá-lo. Mas você é do clero, pode falar com ele?
+<C964C> {e}MR00106A Sra. Chang se mudou de Turfan há pouco.
+<C9680> {e}MR00106No Pico de Fogo, ela foi atacada e perdeu um objeto do falecido marido.
+<C96D4> {e}MR00106Ela quer que vocês procurem.
+<C9700> {e}MR00106Uma velha quer que entreguem uma carta ao filho dela na Cidade Infiel.
+<C9750> {e}MR00106Infelizmente, ela está muito fraca e anda de bengala.
+<C97A4> {e}MR00106Não pago muito, mas espero que vejam isso como ajudar quem precisa.
+<C97F8> {e}MR00106O marido da Sra. Mine foi trabalhar sem o almoço.
+<C9838> {e}MR00106Ela pôs muito amor nesse almoço e quer que vocês o entreguem depressa.
+<C9894> {e}MR00106O marido dela está trabalhando na Montanha da Névoa hoje. Ela diz que ele corta lenha.
+<C98E8> {e}MR00106O filho do Mestre Ro está doente. Parece que pegou algo da Caverna do Lótus.
+<C9948> {e}MR00106Ele acha que um monstro o enencantou.
+<C997C> {e}MR00106Ele quer devolver ao monstro o que pegou, mas está doente demais. Vocês levam?
+<C99E0> {e}MR00106Ladrões que se dizem o Bando Aikanki andam nos atormentando.
+<C9A34> {e}MR00106Não ferem ninguém, mas roubam e deixam 'Aikanki' num papel vermelho.
+<C9A90> {e}MR00106Até nossa cidade teve joias roubadas.
+<C9AC0> {e}MR00106Dizem que fugiram para a Montanha do Planalto. Acham que os alcançam?
+<C9B1C> {e}MR00106O Mestre Cho, o caçador, quer construir uma cabana nova no Pico do Vento.
+<C9B6C> {e}MR00106Mas, antes, precisa medir o terreno. Vocês fazem isso para ele?
+<C9BC4> {e}MR00106O Bando Aikanki ficou cruel. Agora vivem cometendo incêndios e assassinatos.
+<C9C24> {e}MR00106Há boatos de que vão atacar a Cidade das Estalagens. Vocês protegem a cidade?
+<C9C80> {e}MR00106Para saber mais, falem com a própria Senhora Ko.
+<C9CB8> {e}MR00099Ultimamente, meu marido anda estranho. Acho que tem outra mulher.
+<C9D0C> {e}MR00099Todo dia ele sai por volta desta hora. Vejam, lá vai ele!
+<C9D4C> {e}MR00099Estão esperando o quê? Sigam-no. Vejam o que está acontecendo!
+<C9D94> {e}MR00106Acabamos de perder muito dinheiro num golpe. Um sujeito nos vendeu mercadoria falsa.
+<C9DF0> {e}MR00106Queremos que devolvam a mercadoria e recuperem nosso dinheiro.
+<C9E38> {e}MR00106É só devolver tudo e dar uma lição no sujeito!
+<C9E6C> {e}MR00106Parece que, no mês que vem, o neto do Kei vai se casar.
+<C9EB0> {e}MR00106Diz a lenda que quem põe uma pedra no Penhasco do Dragão encontra a felicidade.
+<C9F08> {e}MR00106Podem levar esta pedra ao Penhasco do Dragão?
+<C9F3C> {e}MR00106A ponte do Desfiladeiro do Morto foi destruída. Queremos que a consertem.
+<C9F88> {e}MR00106Não precisa ser complicado, é só pôr um tronco por cima.
+<C9FCC> {e}MR00106Roubaram uma taça de joias da casa do Mestre Zhang.
+<CA008> {e}MR00106Os ladrões exigem 30.000 moedas em troca.
+<CA03C> {e}MR00106Queremos que levem o dinheiro e recuperem a taça.
+<CA07C> {e}MR00106Parece que aquele bando voltou. Por que não param de vez?
+<CA0CC> {e}MR00106Ultimamente, fala-se em acabar com esse bando.
+<CA114> {e}MR00106Outro dia, um sujeito veio perguntar sobre eles.
+<CA150> {e}MR00106E então, vocês participam?
+<CA178> {e}MR00106Voltaram de novo. Desta vez roubaram mulheres e crianças.
+<CA1CC> {e}MR00106Podem detê-los para nós?
+<CA1F0> {e}MR00106Eles continuam aparecendo.
+<CA214> {e}MR00106No mural da vila, há uma recompensa por sua captura.
+<CA260> {e}MR00106Se fizerem isso, a recompensa é de vocês. Topam?
+<CA2A0> {e}MR00106Não recomendo muito este serviço.
+<CA2CC> {e}MR00107Já disse que é verdade. Achei que ia fazer xixi nas calças.
+<CA31C> {e}MR00106Basicamente, ele diz que há um monstro na Montanha de Pedra.
+<CA364> {e}MR00106Não tenho certeza disso, mas, se quiserem dar uma olhada, não vou impedir.
+<CA3C4> {e}MR00106É o pedido de alguém que estava só de passagem.
+<CA408> {e}MR00106Ele pediu que entregassem isto depressa a alguém no Penhasco da Meia-Noite.
+<CA458> {e}MR00106O Mestre Sai quer um pouco de raspadinha de gelo.
+<CA490> {e}MR00106Ele quer que vocês vão ao Pico de Gelo e tragam gelo.
+<CA4D8> {e}MR00106Você não é o Sanzo? Tenho uma carta para você.
+<CA510> {e}MR04000Ei, é um desafio.
+<CA530> {e}MR05000Apostamos nosso orgulho. Lutem conosco mais uma vez! {n}Grupo Corpo Jovem
+<CA580> {e}MR00106Falando nisso, quem entregou isto estava todo suado.
+<CA5CC> {e}MR00106Ultimamente, um grupo vestido de mestres de dojô desafia todo mundo.
+<CA624> {e}MR00106Por isso, a fama do nosso dojô caiu e temos menos alunos.
+<CA67C> {e}MR00106Se o mestre do dojô vai lutar, eles não aparecem.
+<CA6B8> {e}MR00106Então queremos que vocês cuidem deles.
+<CA6E8> {e}MR00106Ultimamente, minha filha anda se encontrando com alguém perto da Colina do Pastor.
+<CA73C> {e}MR00106Não vou deixar minha filha se encontrar com um vagabundo.
+<CA778> {e}MR00106Acho que ela foi encontrá-lo hoje também.
+<CA7B4> {e}MR00106Quero que vocês vão lá e deem uma surra nele.
+<CA7E4> {e}MR00106Você parece entender bastante de magia.
+<CA81C> {e}MR00106Quero que veja se este pergaminho funciona mesmo.
+<CA85C> {e}MR00106Por via das dúvidas, por que não vai à Montanha da Asa testá-lo?
+<CA8A4> {e}MR00106Você parece entender bastante de magia.
+<CA8DC> {e}MR00106Quero que veja se este pergaminho funciona mesmo.
+<CA91C> {e}MR00106Por via das dúvidas, por que não vai à Montanha da Asa testá-lo?
+<CA964> {e}MR00106O que vai fazer?
+<CA980> {e}MR00106Volte sempre!
+<CA99C> {e}MR00106Seu serviço atual é de %s para %s.
+<CA9CC> {e}MR00106Bem, você não pode voltar lá. Vou lhe apresentar outro serviço.
+<CAA18> {e}MR00106Então vai largar este e tentar outro serviço?
+<CAA50> {e}MR00106Certo, vou lhe mostrar outro serviço.
+<CAA80> {e}MR00106Muito bem. Por favor, termine logo o serviço atual.
+<CAAC4> {e}MR00106Seu primeiro serviço, não é? Quer que eu explique como funciona?
+<CAB08> {e}MR00106Certo, lá vai.
+<CAB24> {e}MR00106Primeiro, você aceita um serviço no posto.
+<CAB54> {e}MR00106Depois, faz o que o serviço pedir.
+<CAB8C> {e}MR00106Por fim, volta ao lugar onde pegou o serviço para receber.
+<CABD8> {e}MR00106Para facilitar, vou dar um exemplo.
+<CAC10> {e}MR00106Digamos que você aceite um serviço de entrega.
+<CAC44> {e}MR00106Você leva a encomenda à cidade indicada. Alguém vai estar esperando.
+<CAC94> {e}MR00106Entregue o pacote a essa pessoa.
+<CACC0> {e}MR00106Depois, volte à cidade onde pegou o serviço e receba o pagamento.
+<CAD10> {e}MR00106Há bandidos por aí, então com certeza vocês serão atacados às vezes. Cuidado!
+<CAD6C> {e}MR00106Quanto mais o serviço paga, maior a chance de sofrer ataques.
+<CADBC> {e}MR00106Então não aceite nada que esteja além da sua capacidade!
+<CADFC> {e}MR00106Os outros serviços são basicamente iguais.
+<CAE28> {e}MR00106Você fica sabendo do serviço antes de decidir se aceita ou não.
+<CAE74> {e}MR00106E não esqueça de voltar para receber!
+<CAEA8> {e}MR00106É mesmo? Então vamos parar.
+<CAED0> {e}MR00106O pagamento é %w. Você aceita?
+<CAEFC> {e}MR00106Ótimo! Obrigado.
+<CAF18> {e}MR00106O quê? Não vai aceitar?
+<CAF44> {e}MR00106Você vai se sentir bem ao receber! Aceita?
+<CAF80> {e}MR00106Vá ao Posto de %s e informe o resultado.
+<CAFC0> {e}MR00106Obrigado! Aqui está o pagamento prometido.
+<CAFF4> {e}MR00106Deixei o pagamento no Posto de %s.
+<CB028> {e}MR00106Em geral, você recebe no Posto onde pegou o serviço, mas desta vez eu pago aqui.
+<CB088> {e}MR00106Receio que você esteja com dinheiro demais. Não posso lhe pagar.
+<CB0DC> {e}MR00106Volte depois de gastar um pouco do seu dinheiro. O pagamento estará pronto.
+<CB134> {e}MR00106Você está indo bem! Continue assim.
+<CB15C> {e}MR00106Obrigado. Aqui está o pagamento deste serviço.
+<CB194> {e}MR00105Você levou todos os meus prêmios, agora ninguém quer jogar. A culpa é sua.
+<CB1E8> {e}MR00105Sou o dono desta mesa. Em que posso ajudar?
+<CB224> {e}MR00105Quando cansar de viajar, passe aqui de novo.
+<CB25C> {e}MR00105Isso deve bastar.
+<CB27C> {e}MR00105Não me interesso por pobres. Precisa de ao menos 1.000 moedas para entrar.
+<CB2D8> {e}MR00105Quantas medalhas quer? Vendemos de 10 em 10. Você pode comprar até %s.
+<CB330> {e}MR00105Qual destes prêmios você quer?
+<CB360> {e}MR00105Muito bem, aqui está.
+<CB380> {e}MR00105Precisa de mais medalhas para esse prêmio.
+<CB3B0> {e}MR00105Não tenho mais prêmios!
+<CB42C> {e}MR00105Então não vai fazer nada?
+<CB45C> {e}MR00105Você atingiu o limite de medalhas. Troque algumas por um prêmio e volte.
+<CB4B0> {e}MR00105Sinto muito, mas suas medalhas acabaram. Volte depois de comprar mais.
+<CB508> {e}MR00105Muito bem, que comecem os jogos.
+<CB530> {e}MR00105Vai jogar de novo?
+<CB550> {e}MR00105Não tem jeito. Mesmo assim, você tem que voltar e jogar de novo!
+<CB594> {e}MR00105Quer que eu explique as regras?
+<CB5C0> {e}MR00105Muito bem, vamos começar.
+<CB5E8> {e}MR00105Vocês são bons. Admito a derrota desta vez.
+<CB628> {e}MR00105Acho que sou bom demais para você. Da próxima vez, vou pegar leve.
+<CB688> {e}MR00105Parece que empatamos desta vez, mas na próxima eu ganho!
+<CB6D8> {e}MR00105Quer que eu explique as regras?
+<CB704> {e}MR00105Cada tentativa custa 30 medalhas.
+<CB72C> {e}MR00105Você não tem medalhas suficientes. Compre mais e volte.
+<CB770> {e}MR00105Você decide em qual monte jogar.
+<CB79C> {e}MR00105Ha ha ha ha. Peguei você. Desta vez não escapa.
+<CB7DC> {e}MR00105Vai desistir?
+<CB7F8> {e}MR00105De agora em diante, vou chamar vocês de perdedores.
+<CB824> {e}MR00105Não pode ser! Eu não posso perder!
+<CB84C> {e}MR00105Ha ha ha ha... Moleza.
+<CB874> {e}MR00105Quase me livrei de você. Da próxima vez não erro.
+<CB8B0> {e}MR00105Muito bem, vai de novo?
+<CB8D8> {e}MR00105Certo, vamos continuar.
+<CB8F4> {e}MR00105O mundo das cartas é difícil. Pratique antes de voltar.
+<CB948> {e}MR00105Você limpou a banca. Ainda não pode ir embora!
+<CB980> {e}MR00105Parece que estamos bem equilibrados. Aguardo o nosso próximo jogo.
+<CB9C8> {e}MR00105Vamos continuar?
+<CB9E4> {e}MR00105Então vamos em frente.
+<CBA00> {e}MR00105Não tem jeito. Vamos de novo.
+<CBA2C> {e}MR00102Parece que você acabou de começar a viagem. Vou lhe contar algo importante.
+<CBA88> {e}MR00102Cada elemento tem oito pergaminhos, num total de quarenta.
+<CBAD8> {e}MR00102Mas cada pessoa só pode carregar certo número de pergaminhos. Cuidado.
+<CBB30> {e}MR00102Se o elemento do pergaminho for igual ao seu, ele funciona melhor e você evolui mais.
+<CBB98> {e}ML00001Ou seja, como meu elemento é o fogo, sou melhor com pergaminhos de fogo.
+<CBBEC> {e}MR00102Você é esperto. Por outro lado, se o seu elemento entra em conflito com o pergaminho...
+<CBC4C> {e}ML00000então eles não funcionam tão bem. Têm menos efeito e são mais difíceis de usar.
+<CBCA0> {e}ML00001O elemento do Sanzo é a madeira, então pergaminhos de metal não funcionam tão bem.
+<CBCF0> {e}ML00000Entendi. Agradeço.
+<CBD0C> {e}MR00102Amigos, vou lhes contar algo importante.
+<CBD44> {e}MR00102Lojas como a minha vendem mais que pergaminhos. Vendemos equipamentos também.
+<CBD98> {e}MR00102Há todo tipo de equipamento. Coisas para sacerdotes, adornos, o que quiserem!
+<CBDF8> {e}MR00102Temos grande variedade, então escolham com cuidado.
+<CBE38> {e}ML00003Podemos usar armaduras e elmos, mas o Sanzo não pode.
+<CBE70> {e}MR00102Há anéis, contas e outros equipamentos. Mas só dá para equipar 6 de cada vez.
+<CBED0> {e}ML00004Se tivermos equipamento demais, não poderemos levar pergaminhos e usar magia.
+<CBF28> {e}ML00002Temos que pensar nos encantos que queremos ao nos equipar.
+<CBF6C> {e}ML00000Muito bem, parece que acabamos aqui. Vamos... {n}Hakkai, o que houve?
+<CBFC0> {e}ML00002Está vindo um cheiro delicioso do prédio ao lado.
+<CC004> {e}MR00102Aqui do lado vendem os famosos rolinhos de Yuimen.
+<CC03C> {e}ML02002Preciso provar esses famosos rolinhos. Preciso! Volto já.
+<CC08C> {e}ML04000Eu não sabia que o Hakkai era tão rápido.{n}......
+<CC0C8> {e}ML01001Olha, ele já está voltando! Não acredito. Ele e a comida...
+<CC114> {e}ML00002Na minha busca pelo sabor supremo, devo provar tudo o que puder.
+<CC168> {e}ML00002Vou lembrar o sabor destes rolinhos para poder fazê-los quando quiser.
+<CC1C4> {e}ML01005Então vai poder fazer para mim sempre que eu quiser.
+<CC204> {e}MR00102Ah, falando nisso, um cavalheiro loiro veio à minha loja há pouco...
+<CC25C> {e}MR00102Disse que procurava uma garota parecida com você.
+<CC2A0> {e}MR00102Se tiver um recado para ele, eu passo da próxima vez que ele vier.
+<CC2F0> {e}ML02003Por favor, diga a ele para me deixar em paz.
+<CC328> {e}MR00102Ah, certo. Eu passo o recado.
+<CC354> {e}ML02003Queria que ele simplesmente sumisse.
+<CC380> {e}ML01008Quanto tempo. Está ganhando muito dinheiro?
+<CC3BC> {e}MR00102Bem, Chefe, é graças ao senhor que vivemos assim.
+<CC404> {e}ML00008Já disse para parar de me chamar de chefe..
+<CC434> {e}ML01007Hum, você não tinha largado essa história de Rei?
+<CC468> {e}ML00008Ah, é verdade. O costume é difícil de largar.
+<CC498> {e}ML00000Ah, vocês conhecem este lojista?
+<CC4C4> {e}ML01007Sim, esta mocinha costumava ganhar muito dinheiro para mim.
+<CC508> {e}MR00102Ahh, Senhora Tessen. Isso foi há muito tempo.
+<CC540> {e}ML01008Ela lutava até ficar coberta de sangue.
+<CC578> {e}ML02007Não diga coisas tão horríveis em voz alta.
+<CC5A8> {e}ML03002Q...que pessoa assustadora.
+<CC5CC> {e}MR00102Disse alguma coisa?
+<CC5EC> {e}ML04000Ei, Hakkai. Vamos logo!
+<CC614> {e}ML00003Ei, Sanzo, olha! Não acha esta presilha linda?
+<CC658> {e}MR01000É...combina perfeitamente com você.
+<CC684> {e}ML01011Vocês devem ser bem próximos...falando de presilhas?!
+<CC6C4> {e}ML02003Veio nos importunar de novo? Por que vive se metendo na conversa dos outros?
+<CC720> {e}ML01011Você me trata com tanta frieza. Não sabe como isso me encanta.
+<CC76C> {e}ML01011Permita-me lhe dar esta presilha para lembrar este dia juntos.
+<CC7C0> {e}MR04000Sou sacerdotisa e não acho que uma presilha tão linda seria apropriada.
+<CC818> {e}ML02003Ei, você está deixando ela sem graça. E que história é essa de 'dia especial'?
+<CC868> {e}ML01011Claro que é um dia especial. É o dia 254 desde que nos conhecemos.
+<CC8B0> {e}ML00003Ohh...você está me dando dor de cabeça.
+<CC8DC> {e}ML00010Hum, vocês têm material de costura nesta loja?
+<CC91C> {e}MR00102Com certeza. Temos agulhas, linha, tecido, quase tudo de que precisar.
+<CC970> {e}MR00000Ginrei, você vai costurar alguma coisa?
+<CC9A0> {e}ML01010Suas roupas estão rasgadas. Pensei em consertá-las para você.
+<CC9F0> {e}MR00000O quê? Eu nem tinha percebido.
+<CCA14> {e}ML00009A Ginrei sempre ajudava a mamãe com a costura em casa.
+<CCA58> {e}MR01001Kinrei, e você?
+<CCA78> {e}ML02009Um cavalheiro não faria perguntas que deixam mocinhas sem graça.
+<CCAD0> {e}MR00000Já que ofereceu, vou aceitar.
+<CCB04> {e}ML01010Ótimo. Vou começar agora mesmo.
+<CCB2C> {e}MR00103Ei, vocês não entendem muito de poções, né? Vou explicar algumas coisas.
+<CCB84> {e}MR00103Neste mundo há cinco tipos de males: paralisia, veneno, encanto, pedra e silêncio.
+<CCBE4> {e}MR00103Todos, menos a pedra, passam sozinhos. Mas, para curar rápido, use um remédio.
+<CCC48> {e}MR00103A pedra não tem cura natural. É preciso usar uma poção.
+<CCC98> {e}MR00103Mas lamento dizer que a poção contra pedra acabou.
+<CCCE4> {e}ML00001O quê? Era de esperar que vocês sempre tivessem em estoque.
+<CCD24> {e}ML00000Bem, não há o que fazer. Boticário, agradeço muito a informação.
+<CCD84> {e}MR00103Aqui vai algo que pode ser útil.
+<CCDB8> {e}MR00103Poções de cura e de cura+ restauram HP
+<CCDF0> {e}MR00103Poções de magia e de magia+ restauram MP
+<CCE1C> {e}MR00103Na Índia, há coisas que restauram todo o HP e curam todos os males.
+<CCE70> {e}ML00002Até eu sei disso, Senhor Balconista.
+<CCE98> {e}ML00000Hakkai, o senhor só estava tentando ajudar. Agradeço, senhor.
+<CCEE0> {e}MR00094Geleia chinesa! Venham comprar geleia chinesa!
+<CCF14> {e}MR00103Estou ouvindo o vendedor de geleia chinesa. Querem comprar também?
+<CCF60> {e}ML00003O que é geleia chinesa?
+<CCF80> {e}MR01002É uma geleia bem doce feita de caroço de damasco. Vou comprar um pouco.
+<CCFCC> {e}ML00005Hakkai... {n}Ele é rápido mesmo quando há doces por perto.
+<CD010> {e}ML00002Trouxe geleia para vocês. Aprendi a receita também, então podemos fazer a nossa.
+<CD070> {e}ML01003Que demais! Você vai ser o melhor chef do mundo.
+<CD0B8> {e}ML05001Tá, tanto faz.
+<CD0D0> {e}MR00103Ginrei, você vai? Tem certeza de que vai ficar bem? Você adoece tão fácil.
+<CD124> {e}ML00010Não vou exagerar. Não quero ser um peso.
+<CD15C> {e}MR00103Cuidem bem desta menina.
+<CD198> {e}ML01009Vai ficar tudo bem. Vou ficar do lado dela.
+<CD1E0> {e}ML00004Entendo um pouco de medicina. Costumo dar conta da maioria das doenças.
+<CD234> {e}MR00103É bom saber disso. Bem, cuidem-se.
+<CD268> {e}MR00103Aliás, o senhor está viajando com a sua neta?
+<CD2A8> {e}ML01006É, minha neta choraria se eu não fosse com ela.
+<CD2EC> {e}ML03005Queria que você parasse de dizer essas coisas.
+<CD324> {e}MR00103Se você for com eles, não terei com quem jogar xadrez.
+<CD364> {e}ML01006Não pretendo ficar fora tanto tempo.
+<CD394> {e}ML00006Assim que eu a convencer a parar de viajar, eu volto.
+<CD3D8> {e}ML02005Vovô!!
+<CD3EC> {e}ML03006Cadê o senso de humor... não precisa fazer essa cara assustadora.
+<CD43C> {e}ML02005Eu desisto!
+<CD450> {e}MR00103Ah, que menininhas fofas. Vocês também viajam com eles?
+<CD4A0> {e}ML01009Sim, vamos à Índia encontrar a Senhora Kannon.
+<CD4D8> {e}MR00103Nossa, a Índia. É uma longa viagem!
+<CD500> {e}MR00103Quando voltarem, já serão solteironas.
+<CD538> {e}ML02009A Índia é tão longe assim? Vamos virar solteironas?
+<CD568> {e}ML01010Kinrei... ele deve estar só brincando!
+<CD598> {e}MR00103Estou brincando, vocês vão ser só umas titias.
+<CD5E0> {e}ML02009Não quero ser titia.
+<CD608> {e}ML01010Acho que ele ainda está brincando.
+<CD62C> {e}MR00103É sempre divertido provocar crianças ingênuas como vocês.
+<CD66C> {e}ML02009Chega! Ginrei, vamos embora daqui!
+<CD6A4> {e}MR00103Hahahahaha! Tomem isto. Não queria deixar vocês bravas.
+<CD6E8> {e}MR00103Divida com a sua irmã. É bem doce.
+<CD720> {e}ML01010Bala de maçã... {n}Muito obrigada!
+<CD750> {e}ML00006Ah, é, vocês têm puxa-puxa nesta loja?
+<CD788> {e}MR00103Sim, este puxa-puxa é ótimo para dor de garganta.
+<CD7BC> {e}MR00000Mestre Genshi, está com dor de garganta?
+<CD7E8> {e}ML00006Não, só lembrei que a Kikka adora este puxa-puxa.
+<CD82C> {e}MR00005Mas isso foi quando eu era criança.
+<CD858> {e}ML01006Não quer? Bem, então vou ter que dar para a Ryorin.
+<CD8A4> {e}ML01003Ah, obrigada. Não tinha isto onde eu cresci. A gente enrola e depois come.
+<CD904> {e}MR05005...Ryorin...
+<CD91C> {e}ML01003Sim?
+<CD92C> {e}MR05005Posso pegar um pouco?
+<CD948> {e}ML00000Certo, vamos indo.
+<CD968> {e}MR00096Você, de vestes sacerdotais, espere.
+<CD990> {e}ML04000Sim, em que posso ajudar?
+<CD9B4> {e}MR00096Onde conseguiu esta armadura e este elmo?
+<CD9E8> {e}ML00000Achamos em vários lugares durante a viagem.
+<CDA18> {e}MR00096O quê, não acredito! Vocês reuniram os tesouros do Imperador.
+<CDA64> {e}MR00096Só falta um. E esse não vai ser fácil de conseguir.
+<CDAB0> {e}ML00000Senhor, sabe onde está o último?
+<CDAE4> {e}MR00096Na verdade, ele era meu. Mas...
+<CDB10> {e}MR00096O bando de Taurus invadiu minha casa e o levou à Montanha da Tempestade.
+<CDB70> {e}ML05001Ah, a Montanha da Tempestade, é? Quer que a gente o recupere para você?
+<CDBBC> {e}MR00096Não, não preciso mais dele. Era por causa dele que minha casa vivia sendo roubada.
+<CDC14> {e}ML05001Então, se acharmos, podemos ficar com ele. Tem certeza?
+<CDC50> {e}MR00096Por mim tudo bem. Mesmo assim, não vai ser fácil recuperá-lo.
+<CDCA8> {e}ML00000Agradeço o aviso.
+<CDCDC> {e}ML00003O mestre do dojô do Penhasco da Meia-Noite não é seu neto?
+<CDD18> {e}MR00103Isso mesmo. Ele era incorrigível quando criança.
+<CDD4C> {e}MR00103Odiava o trabalho de casa, então treinou artes marciais. Virou mestre de dojô.
+<CDDA8> {e}ML00005Ouvi algo do seu neto. Ele falou algo sobre a Star Ore...
+<CDDF0> {e}MR00103Star Ore?! É um nome que não ouço há muito tempo.
+<CDE34> {e}ML04000Então o senhor a conhece?
+<CDE58> {e}MR00103Sim, conheço muito bem. Posso ser um velho agora, mas...
+<CDE9C> {e}MR00103Eu era pirata e saqueava o mar do leste. Ora, quando eu era jovem......
+<CDEF0> {e}ML02001Não temos tempo para histórias! Só fale da Star Ore!
+<CDF40> {e}MR00103Que insulto! {n}Não quero mais falar com vocês. Saiam já!
+<CDF84> {e}ML05002Não pode ser! Voltamos só para ouvir sobre a Star Ore.
+<CDFD0> {e}MR00103Não me importa por que vieram. Detesto quem não tem modos.
+<CE018> {e}MR00103Se pensarem bem, talvez tirem algo do que eu disse.
+<CE060> {e}ML05000Algo...será que tem a ver com ele ter sido pirata?
+<CE0B0> {e}ML00000Bem, vamos indo?
+<CE0D4> {e}MR00095Com licença, vim buscar o remédio do meu pai...
+<CE110> {e}ML01009Ginrei, olha! Uma indiana. Uma indiana. Que linda.
+<CE14C> {e}MR03010É falta de educação ficar encarando.
+<CE16C> {e}ML00009Essas roupas são tão exóticas. Queria ter uma. Quero muito.
+<CE1B8> {e}ML01003A Kikka e eu vamos comprar uma para você depois.
+<CE1EC> {e}ML01009Oba! Obrigada! Quero uma vermelha como a dela.
+<CE224> {e}ML03010Mas...isso seria ruim.
+<CE248> {e}ML01005Ginrei, não é hora de ser tímida.
+<CE27C> {e}MR01010Certo, muito obrigada.
+<CE2A0> {e}ML01000De que cor de roupa você gosta?
+<CE2CC> {e}ML01010Eu gosto muito de lilás e azul-celeste.
+<CE2FC> {e}MR00103Ei, moça, espere um pouco!
+<CE320> {e}ML00007Eu? Precisa de algo?
+<CE344> {e}MR00103Quer uma loção para as mãos?
+<CE378> {e}MR00103Se descuidar dos cuidados, a pele fica áspera rapidinho.
+<CE3C8> {e}ML02007Está chamando as mãos de quem de ásperas? Ninguém me insulta impune.
+<CE418> {e}MR00008Tessen, calma. Eu sei muito bem como você é jovem.
+<CE458> {e}ML02007Você também vai me tratar como uma solteirona?
+<CE494> {e}MR03008Ninguém está insinuando isso, sua boba.
+<CE4C0> {e}ML02007Grrrr! Não vai me tratar assim! Que tal um gancho de direita?
+<CE510> {e}MR06008Pare! Ai! Socorro!
+<CE530> {e}ML00005Com licença, pode me dar um frasco dessa loção?
+<CE568> {e}ML00003Eu também quero comprar.
+<CE58C> {e}MR05000(Claro, todas as mulheres acabam comprando a loção.)
+<CE5CC> {e}MR00104Saibam que as armas variam em poder e alcance conforme o tipo.
+<CE620> {e}MR00104Quando melhoramos suas armas, vocês ficam bem mais fortes.
+<CE660> {e}MR00104Mas não podemos fazer nada com o cajado do sacerdote. É sagrado.
+<CE6B0> {e}ML01003O cajado do Sanzo fica mais forte a cada Guardião que achamos.
+<CE6F4> {e}ML00001Então, quanto mais rápido acharmos os Guardiões, mais poderoso o cajado fica.
+<CE74C> {e}MR00104Com licença, posso ver esse elmo?
+<CE77C> {e}ML00000Claro.
+<CE790> {e}MR00104O brilho, o trabalho, a beleza...é este!
+<CE7D4> {e}ML00005Mestre Ferreiro, está tudo bem?
+<CE800> {e}MR00104Este é o elmo do Senhor Bunchu. Ele o usava quando morreu.
+<CE844> {e}MR00104Os Céus decretaram o fim de Shou, mas o Senhor Bunchu continuou lutando.
+<CE898> {e}MR00104Diz a lenda que ele estava destinado a ser Guardião, mas foi punido pelo orgulho.
+<CE8F4> {e}ML03005Que história triste!
+<CE910> {e}MR00104Bunchu receberia no céu o nome de Imperador.
+<CE954> {e}MR00104Seu equipamento era chamado de tesouros do Imperador e acabou espalhado.
+<CE9A4> {e}MR00104Talvez, se acharem todos os tesouros, a alma dele encontre paz.
+<CE9F4> {e}ML00000Bem, já que estamos viajando, podemos juntar os tesouros que acharmos.
+<CEA4C> {e}MR00092Tio, trouxe o que o senhor pediu.
+<CEA7C> {e}MR00104Ora, obrigado! Deixe ali. Depois mando minha esposa com o dinheiro.
+<CEAD8> {e}ML00002Ah, que cheiro divino. É carne mongol?
+<CEB14> {e}MR00104Preciso do corpo em forma para trabalhar. Então ele precisa de muito alimento.
+<CEB6C> {e}ML01002Parece muito bom.
+<CEB8C> {e}ML04005Hakkai! Você está babando!
+<CEBB0> {e}ML05002Ah, desculpe. Não foi de propósito.
+<CEBDC> {e}ML00001Ai, ai. Sanzo, quando acabarmos aqui, vamos comer alguma coisa.
+<CEC2C> {e}ML01004E já que vamos, peça para te ensinarem a fazer isto.
+<CEC70> {e}ML00006Você trabalha mesmo duro. Está tão quente!
+<CECA4> {e}MR00104Bem, é o meu trabalho. Faço isso desde criança, então estou acostumado.
+<CECFC> {e}MR00104E o senhor? Ouvi dizer que vai à Índia. Não está velho demais para isso?
+<CED50> {e}ML01006Do que está falando? Ainda posso ensinar umas coisas a esses filhotes.
+<CEDA8> {e}ML01001Só espero que você aguente o ritmo, velhote.
+<CEDD8> {e}ML02006O quê? Está me chamando de velho, pirralho?!
+<CEE10> {e}ML02003Está quente demais para brigar assim! Deem um tempo!
+<CEE54> {e}MR00108No dojô, vocês podem escolher treino iniciante ou avançado.
+<CEEA0> {e}MR00108E, se mostrarem força suficiente, podem enfrentar o mestre do dojô.
+<CEF04> {e}MR00108Por isso, incentivamos que se aprimorem até alcançar o nosso nível.
+<CEF54> {e}ML00000Agradeço.
+<CEF68> {e}MR00108Lutar com quem é mais fraco não ajuda. Você não aprende.
+<CEFB4> {e}MR00108Busque sempre mais! Armas melhores! Pergaminhos melhores! Adversários melhores!
+<CF008> {e}MR00108O único jeito é seguir em frente. Não fiquem presos na rotina!
+<CF060> {e}ML00001Então não devemos passar muito tempo num lugar só.
+<CF09C> {e}MR00108No fim, o treino serve para preparar vocês para batalhas de verdade.
+<CF0EC> {e}MR00108Aliás, há pouco tempo, uma pessoa loira e bem estranha nos visitou.
+<CF13C> {e}MR00108Ele me acusou de esconder uma garota com uma espada nas costas.
+<CF18C> {e}MR00108Meus alunos e eu demos uma surra nele. Foi muito divertido.
+<CF1CC> {e}MR00108Vejo que no seu grupo há alguém assim.
+<CF210> {e}ML02003Aquele homem! Quando ele vai parar de me seguir?!
+<CF24C> {e}MR00108Estou faminto de tanto trabalhar. A comida está pronta?
+<CF28C> {e}MR00097Sim. Hoje teremos arroz frito.
+<CF2BC> {e}MR00108Ficaria feliz se comessem conosco. É a especialidade da casa.
+<CF314> {e}ML01002Bem, não posso recusar uma especialidade da casa.
+<CF348> {e}ML01002Aceito o convite. Tudo bem para você, não é, Sanzo?
+<CF390> {e}ML00000Bem na hora. Eu também estava com fome.
+<CF3C8> {e}ML00002Já que é uma ocasião tão especial, poderia me dar a receita?
+<CF414> {e}MR00097Ensino com prazer.
+<CF43C> {e}ML01009Mestre! Nós vamos à Índia!
+<CF464> {e}MR00108Índia!? Isso é muito longe...
+<CF488> {e}ML01009Ah, a Ginrei e eu damos conta! Vamos proteger essas pessoas!
+<CF4CC> {e}MR00108Bem, posso garantir a habilidade de vocês.
+<CF4F8> {e}ML00010Não vamos desonrar o seu dojô.
+<CF52C> {e}MR00108Vou rezar pela segurança de vocês!
+<CF554> {e}MR00108Mestre...ouvi dizer que vai viajar. Por favor, me leve junto.
+<CF5A4> {e}ML02006Não seja tolo! O que seria de você se deixasse esta cidade?!
+<CF5F0> {e}ML00006Você não deve descuidar do treino de artes marciais.
+<CF62C> {e}MR00108Sim, senhor. Não pensei nisso. Desculpe.
+<CF664> {e}ML00000(O avô da Senhora Kikka é incrível.)
+<CF698> {e}MR00108Mesmo assim, vai ser bem difícil com duas crianças junto.
+<CF6E0> {e}ML02009Esse cara está chamando a gente de criança. Isso me deixa tão brava.
+<CF720> {e}ML01010Mas nós somos crianças...
+<CF740> {e}ML02009Velho, acha que somos crianças comuns?
+<CF778> {e}ML02009Tome isto!
+<CF78C> {e}MR00108Nem chegou perto.
+<CF7A4> {e}ML06009Hunf!
+<CF7B4> {e}ML03010Kinrei! Ah, acho que não tem jeito.
+<CF7E4> {e}MR00108Ahh, oh, hunf...isso foi excelente.
+<CF814> {e}ML04000Só vi a Ginrei sumir.
+<CF83C> {e}ML00004Ela avançou no Mestre. De perto, acertou 3 vezes no esterno dele.
+<CF88C> {e}ML01001Aí, enquanto ele caía, ela deu duas joelhadas no queixo dele. Ela é boa.
+<CF8DC> {e}ML00003Não adiantou. Ainda não sei o que aconteceu.
+<CF920> {e}ML00000Isso cansou...
+<CF93C> {e}MR00011Não acredito que você vai desistir tão fácil.
+<CF970> {e}MR01011Não posso deixar minha preciosa Ryorin com uma desculpa de homem tão patética.
+<CF9CC> {e}MR01011Você devia desistir logo. Você e a garota não combinam.
+<CFA14> {e}ML02003Sabe, você devia calar a boca!
+<CFA40> {e}MR00011Mas, Ryorin, não fique tão brava! Bem, essa cara também é linda.
+<CFA8C> {e}ML02003Não é da sua conta, mas eu gosto de proteger homens mais fracos que eu!
+<CFADC> {e}ML02003Então não me importo nem um pouco se o Sanzo é fraco!
+<CFB10> {e}ML01003Vamos sair daqui e ir para outro lugar, Sanzo!
+<CFB50> {e}ML00000...Certo...
+<CFB64> {e}MR03011O que está havendo aqui? Não entendi o que acabou de acontecer.
+<CFBAC> {e}MR00108Vocês são bons, mas suas armas claramente não bastam.
+<CFBF0> {e}ML02001Ei, você! Se continuar dizendo essas coisas, vai se arrepender!
+<CFC3C> {e}MR00108Desculpe, desculpe. Quando vejo suas armas, lembro de uma história sobre a arma suprema.
+<CFC98> {e}MR00108Se eu disse coisas desnecessárias e magoei vocês, peço desculpas.
+<CFCE4> {e}ML00000Não se preocupe. Mas me diga, que arma suprema é essa?
+<CFD2C> {e}MR00108Não lembro direito. É um mito que ouvi do meu avô.
+<CFD74> {e}MR00108O mito diz que há um minério capaz de fazer uma arma suprema.
+<CFDC0> {e}ML00000É a Star Ore?
+<CFDE0> {e}MR00108Acho que é esse o nome.
+<CFE0C> {e}MR00108A história toda? Perguntem ao meu avô, boticário da Cidade da Fronteira.
+<CFE6C> {e}ML01000O boticário da Cidade da Fronteira, é? Agradeço!
+<CFEA4> {e}MR00108Ei, por acaso esse é o elmo e a armadura do Imperador?
+<CFEE4> {e}ML00000Ora, sim, são.
+<CFEFC> {e}MR00108São as coisas que vi no meu sonho!
+<CFF34> {e}ML00000Como assim?
+<CFF50> {e}MR00108Na verdade, ontem um homem de cabelo prateado e armadura apareceu no meu sonho.
+<CFFA8> {e}MR00108Disse que se chamava Imperador e que um sacerdote iria ao Templo do Trovão.
+<D0004> {e}MR00108O grupo levaria o elmo, a armadura, a braçadeira e o cristal dele.
+<D0050> {e}ML00003Isso com certeza parece com a gente.
+<D0078> {e}MR00108O homem disse que esperaria no Pico de Gelo. Aí eu acordei.
+<D00BC> {e}ML00000Pico de Gelo?
+<D00D0> {e}MR00004Podemos voltar e encontrar esse Imperador ou ignorar isso e seguir.
+<D0128> {e}ML01001Vamos decidir logo e sair daqui!
+<D0160> {e}MR00106Parece que vocês não estão acostumados a viajar. Vou dar um conselho.
+<D01B8> {e}MR00106Ao sair das lojas, pessoas vão abordar vocês.
+<D01F0> {e}MR00106Às vezes elas dão informações valiosas.
+<D0228> {e}ML00002Então está dizendo que devemos prestar atenção nessas pessoas.
+<D0278> {e}MR00106Sim, mas algumas conversas serão bem inúteis.
+<D02C4> {e}MR00107Ei, mocinha! A gente já não se viu? Quer ir tomar alguma coisa?
+<D0318> {e}ML02003Eu? Nunca te vi antes! Sai de perto de mim, seu bêbado!
+<D035C> {e}MR00107Ai, que medo! Tá, estou soltando. Estou soltando.
+<D039C> {e}MR00107Mas eu já te vi em algum lugar, sim.
+<D03D4> {e}MR00106Você se parece muito com um retrato que vi há pouco.
+<D0410> {e}ML04003O quê? Um retrato?
+<D042C> {e}MR00106Um loiro veio à minha loja outro dia procurando a noiva dele.
+<D0480> {e}ML04003Ah...este desenho...sou eu! Não acredito que ele veio tão longe!
+<D04D0> {e}MR00106Com licença, essa panela nas suas costas. Você é chef?
+<D050C> {e}ML00002Sim, sou. Por que pergunta?
+<D0530> {e}MR00106Desculpe, posso perguntar mais uma coisa? Você é da China?
+<D0570> {e}ML00002Sim...
+<D0580> {e}MR00106Na verdade, meu pai cozinhava no palácio, na China.
+<D05C4> {e}MR00106Lá ele ficou muito exigente. Só comia o que minha mãe fazia.
+<D0620> {e}MR00106Outro dia, minha mãe morreu. Desde então ele não come nada.
+<D066C> {e}ML00002Se a minha comida puder ajudar, farei isso com prazer.
+<D06B0> {e}MR00106Pai, achei um chef da China.
+<D06E0> {e}MR00096Da China? Já aviso: só como arroz frito, rolinhos e carne mongol.
+<D0744> {e}MR00096E, depois do jantar, quero geleia chinesa!
+<D0774!91> {e}ML01002Ho ho ho. Que coincidência! São as receitas que juntei na viagem!
+<D07D0!23> {e}ML01002Aqui está!
+<D07E8!79> {e}MR00096Estes rolinhos...foram fritos na temperatura certa!
+<D0838!91> {e}MR00096O arroz frito tem a pimenta na medida! Esta carne mongol está perfeita!
+<D0894> {e}MR00096Esta geleia chinesa é tão doce que derrete na boca!
+<D08D4!83> {e}MR00096Sou grato por estar vivo. Agradeço aos céus por esta comida.
+<D0928> {e}MR00096Quero que fique com isto.
+<D0950> {e}ML04002Este é o lendário livro de receitas, o Chef's Paradise.
+<D0994> {e}MR00096Há muito tempo, ganhei isto do próprio Imperador. Não preciso mais dele.
+<D09E4> {e}ML04002Vou guardá-lo para sempre. Serei o melhor cozinheiro da China.
+<D0A34> {e}ML00000Onde será que está essa Star Ore?
+<D0A5C> {e}MR00107Você disse Star Ore?
+<D0A80> {e}ML00000Sim, estamos procurando. Dizem que é necessária para fazer a arma suprema.
+<D0ADC> {e}MR00107Se quer um conselho, fique longe dela.
+<D0B18> {e}ML00001Parece que você sabe algo sobre ela! Por favor, conte.
+<D0B5C> {e}MR00107Eu virei este velho bêbado por causa dela.
+<D0B9C!87> {e}MR00107A uns dois dias do porto, a sudeste, há uma ilhota chamada Ceilão.
+<D0BF4> {e}MR00107Meus amigos e eu ouvimos que o minério estava escondido lá e fomos procurar.
+<D0C44> {e}MR00107Só eu voltei para casa. Nunca vou esquecer aquele medo!
+<D0C8C!63> {e}MR00107Agora só esta bebida me salva. Ai.
+<D0CCC> {e}ML00000Parece que ele dormiu.
+<D0CF0> {e}MR00106Quando fica assim, ele não acorda por cerca de um dia.
+<D0D34> {e}ML00004É, mas ouvimos o que precisávamos. Vamos cruzar o oceano e achar esse minério.
+<D0D88> Troca o equipamento dos personagens.
+<D0DB8> Mostra um resumo do que aconteceu, das pessoas envolvidas e dos termos usados.
+<D0E20> Acessa o diário de viagem.
+<D0E3C> Abre os dados salvos.
+<D0E5C> Ajusta as configurações.
+<D0E80> Loja para comprar equipamentos.
+<D0EA4> Loja para comprar poções.
+<D0EC4> Loja para fortalecer armas.
+<D0EE8> Lugar para deixar seus pergaminhos.
+<D0F0C> Lugar para fortalecer seus personagens.
+<D0F38> Lugar para aceitar serviços.
+<D0F54> Lugar para os cansados relaxarem.
+<D0F7C> Sai da cidade e segue viagem.
+<D0FA8> Vende um item.
+<D0FB8> Volta ao menu da cidade.
+<D0FD4> Compra armaduras, elmos e outros.
+<D1000> Compra itens raros e valiosos.
+<D1024> Compra uma poção.
+<D1038> Fortalece as armas dos personagens.
+<D1060> Compra pergaminhos para usar encantos.
+<D1080> Escolhe um adversário e começa o treino.
+<D10A8> Escolhe um serviço.
+<D10B8> Informa o resultado do serviço.
+<D10D8> Joga cartas.
+<D10E4> Começa o jogo.
+<D10F4> Compra medalhas para usar no jogo.
+<D1120> Troca medalhas por prêmios.
+<D1140> Mostra os registros da viagem.
+<D1168> Mostra a explicação dos personagens.
+<D11A0> Mostra o dicionário.
+<D11C4> Lista de todos os capítulos.
+<D11E0> Lista de todos os subtítulos.
+<D1200> Um índice.
+<D120C> Lista de termos.
+<D1281!34> {x7E}: ir para esse ponto.
+<D12FE!29> {x7E}: entrar na cidade.
+<D131C> O botão START mostra o menu principal: salvar, carregar, configurações etc.
+<D136C> O nível da arma subiu de %w para %w!
+<D1390> %s equipou a arma e treinou.
+<D13B8> A arma chegou ao nível máximo!!!
+<D13DC> Recebeu a licença do dojô de %s!
+<D1404> Recebeu %w moedas!
+<D141C> Não é possível trocar de arma.
+<D1438> Não há itens que possam ser trocados.
+<D145C> Esse item é %s.
+<D1470> Trocar o equipamento?
+<D1490> Você não tem equipamento.
+<D14A8> Sabe, não posso tirar o que não tenho!
+<D14D8> Eu não tenho nenhum equipamento!!
+<D14F8> Parece que não tenho nada para tirar.
+<D1520> Tirar? Não tenho nada para tirar!
+<D1544> Não tenho nenhum equipamento.
+<D1560> Com licença, parece que não tenho nada equipado.
+<D1598> Não dá para tirar sapatos que você não tem.
+<D15C0> Como vou tirar algo? Não tenho nada!
+<D15F8> Já disse, não tenho nada equipado!
+<D1624> O quê! Eu não tenho nada.
+<D1644> Hum, isto é um problema. E eu nem tenho nada equipado.
+<D1680> Não tenho nenhum equipamento.
+<D169C> Equipamento trocado.
+<D16B8> Não dá para equipar dois itens iguais.
+<D16E0> Magia fraca demais! Não dá para usar esse pergaminho.
+<D1714> Não dá para trocar por um item de outro tipo.
+<D1748> Não há informações de Were.
+<D1768> Sanzo ainda não achou nenhum Guardião.
+<D1790> Não há itens que possam ser usados.
+<D17B0> Posicionar os personagens?
+<D17D4!31> Escolha quem vai participar.
+<D17F4> Há gente demais.
+<D1810> Tire alguém e tente de novo.
+<D1830> Posicione %s.
+<D1844> Começar a batalha?
+<D185C> %s precisa participar desta luta.
+<D1880> O medidor Were chegou a %w.
+<D18A0> O medidor Were chegou ao máximo.
+<D18C4> O medidor Were já está no máximo.
+<D18E8> %s aprendeu %s.
+<D18FC> Não há para onde se mover.
+<D1920> Não dá para ir até lá.
+<D1938> Não há encantos que possam ser usados.
+<D1960> Medidor Were insuficiente.
+<D197C> MP insuficiente.
+<D1998> Não há poções que possam ser usadas.
+<D19C4> Não há casas disponíveis.
+<D19E4> Não dá para ir até lá.
+<D19FC> Não há ninguém na área.
+<D1A1C> Está bom assim?
+<D1A2C> Voltar à forma humana?
+<D1A44> Mudar para %s?
+<D1A54> Não há Guardiões para invocar.
+<D1A7C> Mandar o Guardião de volta?
+<D1A94> Objetivo   %s.
+<D1AA4> Encerrar o treino?
+<D1AB4> Não dá para salvar ou carregar no treino.
+<D1AE0> Não há nada que possa ser usado.
+<D1B00> %s subiu de nível.
+<D1B14> O nível de magia de %s aumentou.
+<D1B34> O nível Were aumentou.
+<D1B54> O máximo do medidor Were aumentou.
+<D1B84> Você obteve %s.
+<D1B9C> Não havia nada ali.
+<D1BB8> Não dá para ir nessa direção.
+<D1BDC> Não há MEMORY CARD no slot %w.
+<D1C10> Não foi possível acessar o MEMORY CARD do slot %w.
+<D1C50> O MEMORY CARD foi removido do slot %w.
+<D1C88> O MEMORY CARD do slot %w não está formatado.
+<D1CC8> Falha ao carregar os dados.
+<D1CE0> O MEMORY CARD do slot %w não tem espaço livre suficiente. Requer um bloco.
+<D1D38> Não há dados para carregar.
+<D1D54> Seus dados salvos estão corrompidos.
+<D1D74> Não foi possível acessar o MEMORY CARD do slot %w.
+<D1DB4> Falha ao criar o arquivo.
+<D1DDC> Falha ao salvar.
+<D1DF8> Falha ao carregar.
+<D1E14> Ocorreu um erro.
+<D1E28> O MEMORY CARD do slot %w não está formatado. Não será possível salvar.
+<D1E7C> O MEMORY CARD do slot %w está em ordem.
+<D1EAC> Disponível.
+<D1EB8> Ausente.
+<D1EC4> Corrompido.
+<D1ED0> PocketStation não formatado.
+<D1EF0> Não está formatado.
+<D1F08> Falha ao carregar.
+<D1F18> Memória insuficiente.
+<D1F2C> Ocorreu um erro.
+<D1F40> Quais dados deseja carregar?
+<D1F5C> Salvar requer um bloco de memória. Onde deseja salvar?
+<D1F94> Este bloco contém dados de outro jogo.
+<D1FC0> Criar um novo arquivo de dados?
+<D1FE4> Os dados anteriores serão perdidos. Continuar?
+<D2010> Carregar os dados?
+<D2024> O MEMORY CARD do slot %w não está formatado. Formatar?
+<D206C> Formatando. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D20C0> Formatação concluída.
+<D20DC> Salvando no MEMORY CARD do slot %w. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D2140> Jogo salvo.
+<D2150> Carregando do MEMORY CARD do slot %w. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D21B8> Carregamento concluído.
+<D21C8> Jogo salvo.
+<D21D8> Carregamento concluído.
+<D21E8> Verificando o MEMORY CARD do slot %w.
+<D2218> Não será possível salvar.
+<D2238> Escolha um slot de MEMORY CARD.
+<D2254> Salvar o jogo neste ponto?
+<D227C> Estas configurações salvas serão perdidas. Continuar?
+<D22AC> Voltar às configurações iniciais?
+<D230A!33> {x7E}: baixar. (3 blocos)
+<D232C> Nenhum PocketStation inserido.
+<D2350> O PocketStation foi removido.
+<D2370> Não foi possível acessar o PocketStation.
+<D2394> Memória insuficiente no PocketStation. São necessários 3 blocos.
+<D23D4> Este PocketStation já tem dados de Saiyuki. Deseja sobrescrever?
+<D2420> O PocketStation não está formatado. Deseja formatar?
+<D2458> Baixando... Aguarde.
+<D2474> Download concluído.
+<D2490> Salvar requer 3 blocos de memória. Onde deseja salvar?
+<D24CC> O jogo atual na memória do PocketStation será perdido. Continuar?
+<D254E!33> {x7E}: OK (3 blocos)
+<D25B5!10> {x7E}: OK
+<D25C0> Este PocketStation já tem dados de Saiyuki.
+<D25F4> Deseja sobrescrever?
+<D260C> São necessárias medalhas. Escolha quantas medalhas vai transferir.
+<D2658> Escolha quantas medalhas vai transferir.
+<D26CE!33> {x7E}: OK (3 blocos)
+<D26F0> Baixando...Não conecte nem remova o controle ou o PocketStation.
+<D273C> Falha no download. Não foi possível obter o jogo de bolso.
+<D27C6!9> {x7E}: OK
+<D27D0> Verificando...Não conecte nem remova o controle ou o PocketStation.
+<D2818> Não há dados de Saiyuki no PocketStation do slot 1.
+<D2860> Os dados do jogo de bolso estão corrompidos.
+<D2884> Escolha quantas medalhas vai transferir.
+<D28BC> Transferência de medalhas concluída.
+<D2916!53> {x7E}: OK. Um novo download requer 3 blocos.
+<D294C> Iniciando download...Continuar?
+<D296C> O estado do PocketStation mudou. Download cancelado.
+<D29B0> Não há dados de Saiyuki no PocketStation do slot 1.
+<D29F8> Baixar um jogo de bolso para o PocketStation do slot 1?
+<D2A44> Carregando o diário. Escolha um slot de MEMORY CARD.
+<D2A74> Fechar o diário?
+<D2A90> Escolha o monte e faça sua aposta.
+<D2AB8> Aposte em pelo menos um monte.
+<D2ADC> Pondo cartas nos montes sem aposta.
+<D2B0C> Sua vez.
+<D2B18> Dando a segunda carta.
+<D2B30> Quer uma terceira?
+<D2B48> Sua vez acabou.
+<D2B60> Agora é a vez da banca.
+<D2B80> A vez da banca acabou.
+<D2B9C> Vamos ver quem ganhou.
+<D2BB0> Antes:%w.     Ganhos:%w.     Perdas:%w.        Novo total:%w.
+<D2BF0> Combo x2!
+<D2C00> Combo x10!
+<D2C10> Combo x5!
+<D2C20> Combo x3!
+<DAAB8!7> Grupo
+<DAAC0> Salvar
+<DAAC8> Abrir
+<DAAD0!3> Fim
+<DAAD4> Mover
+<DAADC> Atacar
+<DAAE4> Magia
+<DAAEC> Poção
+<DAAF4> Invocar
+<DAAFC> Usar
+<DAB00> Espera
+<DAB08!7> pergam.
+<DAB14!3> Ok
+<DAB18!7> Parar
+<DAB28> Salvar
+<DAB30> Abrir
+<DAB40> Opções
+<DAB48> Fim
+<DAB50> Sim
+<DAB54> Não
+<DAB58> Salvar
+<DAB60> Abrir
+<DAB68> Opções
+<DAB70> Equipar
+<DAB78> Placar
+<DAB80> Voltar
+<DAB88> Equipar
+<DAB90> Placar
+<DAB98> Voltar
+<DABA0> Placar
+<DABA8> Voltar
+<DABB0> Placar
+<DABB8> Voltar
+<DABC4> MASC
+<DABDC> MASC
+<DABEC> Luta
+<DABF0> Magia
+<DABF8> Veloc.
+<DAC00> Sorte
+<DAC08> ATQ
+<DAC10> VEN
+<DAC14> PAR
+<DAC1C> PET
+<DAC20> ENC
+<DAC24> Todos
+<DAC2C> ATQ
+<DAC30> Lutas
+<DAC38> Vitória
+<DAC40> Dano
+<DAC48> Voltar
+<DAC50!7> Só %s
+<DAC58> Toque
+<DAC60> Linha
+<DAC68> Linha
+<DAC70> Área
+<DAC78> Arco
+<DAC7C> Lançar
+<DAC84> Anel
+<DAC8C> Mover
+<DACA4> Vida
+<DACAC> Fogo
+<DACB4> Terra
+<DACBC> Ouro
+<DACC4> Água
+<DACCC> Luz
+<DACD4!7> HP,tudo
+<DACDC!3> Tds
+<DACE0!3> Tds
+<DACE4!7> +%s
+<DACEC!7> -%s
+<DACF4!7> tirar
+<DAD04> Arma
+<DAD0C> Cabeça
+<DAD14> Corpo
+<DAD4C> Espec.
+<DAD54> Magia
+<DAD5C> Magia
+<DAD64> Magia
+<DAD6C> Magia
+<DAD74> Magia
+<DAD7C> Magia
+<DAD94!7> Baú
+<DAD9C!7> Selec.
+<DADA4> Ordem
+<DADAC> Voltar
+<DADB4> Padrão
+<DADBC> Voltar
+<DADC4> Por HP
+<DADCC> Por MP
+<DADD4> P/Luta
+<DADDC> Sozinho
+<DADE4!7> (Were)
+<DADF0!7> Tipo
+<DADF8> Luta
+<DADFC> Magia
+<DAE04> Veloc.
+<DAE0C> Sorte
+<DAE1C!7> quem?
+<DAE24> Voltar
+<DAE2C!7> Detalhe
+<DAE34> Música
+<DAE3C> Texto
+<DAE44> Padrão
+<DAE54> Estéreo
+<DAE64> Lento
+<DAE6C> Rápido
+<DAE7C> Sim
+<DAE80> Não
+<DAE84> Pilha
+<DAEF4!7> Vila
+<DAF04!7> Salvar
+<DAF0C!7> Abrir
+<DAF14!7> Salvar
+<DAF1C!7> Abrir
+<DAF24!7> Salvar
+<DAF2C!7> Abrir
+<DAF34!7> Salvar
+<DAF3C!7> Abrir
+<DAF48> Búzio
+<DAF50> Loja
+<DAF58> Botica
+<DAF60> Dojô
+<DAF68> Cartas
+<DAF70> Posto
+<DAF78> Forja
+<DAF80> Vitória
+<DAF88> Derrota
+<DAF90> Início
+<DAF98> Vida
+<DAFA0> Fogo
+<DAFA8> Terra
+<DAFB0> Ouro
+<DAFB8> Água
+<DAFC0> Caos
+<DAFC8> Loja
+<DAFD0> Botica
+<DAFD8> Forja
+<DAFE0> Dojô
+<DAFE8> Posto
+<DAFF0> Sair
+<DAFF8!7> Sair
+<DB000!7> Sair
+<DB008!7> Exibir
+<DB010> Sair
+<DB018> Parar
+<DB028> Mestre
+<DB030> Parar
+<DB038> Tarefa
+<DB03C> Relato
+<DB044> Cartas
+<DB04C> Sair
+<DB054> Tarefa
+<DB058> Relato
+<DB060> Sair
+<DB068!7> Dar %s
+<DB070!7> Local
+<DB078!7> Pedido
+<DB080!3> Pag
+<DB08C!7> Pedido
+<DB094!7> Local
+<DB09C!3> Pag
+<DB0A8> Compra
+<DB0AC> Venda
+<DB0B4> Sair
+<DB0BC> Jogar
+<DB0C8> Sair
+<DB114> Compra
+<DB118> Venda
+<DB120> Raros
+<DB128> Sair
+<DB130> Compra
+<DB134> Venda
+<DB13C> Sair
+<DB154> Forjar
+<DB15C> Sair
+<DB164!7> Limite
+<DB16C!7> Forjar
+<DB174!7> Não dá
+<DB17C!7> Não dá
+<DB184!7> Grátis
+<DB18C!7> Custo
+<DB194!3> Pré
+<DB198!7> Pós
+<DB1A8!7> Repetir
+<DB1B0> Acorda!
+<DB1B8> Caçada
+<DB1C8> Mal
+<DB1D0> Planos
+<DB1D8> Remorso
+<DB1E0> Lobos
+<DB1E8> Acorda!
+<DB1F0> Caçada
+<DB200> Mal
+<DB208> Planos
+<DB210> Remorso
+<DB218> Lobos
+<DB224!7> Loja
+<DB230!7> Botica
+<DB23C!7> Forja
+<DB248!7> Dojô
+<DB254!7> Posto
+<DB25C> Carta
+<DB264> Leite
+<DB26C> Carne
+<DB274> Coco
+<DB27C> Vinho
+<DB284> Chá
+<DB288> Sal
+<DB290> Bolas
+<DB2A0> Estátua
+<DB2A8> Relva
+<DB2B0> Algodão
+<DB2B8> Prata
+<DB2C0> Espelho
+<DB2C8> Minério
+<DB2CC> Ouro
+<DB2D4> Espada
+<DB2DC> Pérolas
+<DB2E4> Cristal
+<DB910> Mãe
+<DB918> Mãe
+<DB920> Tolo
+<DB928> Tolo
+<DB970> Rei
+<DB978> Rei
+<DB988> Monge
+<DB990> Eremita
+<DB9A0> Homem
+<DB9A4> Menino
+<DB9A8> Mulher
+<DB9B0> Menina
+<DB9B8> Ancião
+<DB9C0> Ancião
+<DB9C8> Homem
+<DB9CC> Mulher
+<DB9D4> Menino
+<DB9D8> Menina
+<DB9E0> Lojista
+<DB9E8> Lojista
+<DB9F0> Ferreiro
+<DB9F8> Crupiê
+<DBA00> Homem
+<DBA04> Bêbado
+<DBA0C> Mestre
+<DBA30> Braço
+<DBA38> Braço
+<DBA40> Braço
+<DBA48> Braço
+<DBA50> Braço
+<DBA58> Braço
+<DBA60> Dríade
+<DBA74> Santa
+<DBA8C> Criança

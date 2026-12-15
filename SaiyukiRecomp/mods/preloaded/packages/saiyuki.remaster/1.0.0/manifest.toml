@@ -1,0 +1,146 @@
+﻿format_version = 10
+id = "saiyuki.remaster"
+version = "1.0.0"
+name = "Saiyuki Remaster"
+description = "Melhorias do remaster de Saiyuki: Journey West."
+license = "MIT"
+resolver = "declarative"
+save_compatibility = "shared"
+
+[[target]]
+game_id = "SLUS-01381"
+
+[[feature]]
+id = "widescreen"
+name = "Widescreen"
+description = "Tela larga: mostra mais do mapa nas laterais sem esticar personagens nem HUD."
+group = "Visual"
+default_enabled = true
+
+[[option]]
+feature = "widescreen"
+id = "aspect"
+label = "Proporção"
+type = "choice"
+default = "16:9"
+
+[[option.choice]]
+value = "16:9"
+label = "16:9"
+
+[[option.choice]]
+value = "21:9"
+label = "21:9 (ultrawide)"
+
+[[plugin]]
+feature = "widescreen"
+id = "saiyuki.widescreen"
+
+[[feature]]
+id = "fps60"
+name = "60 FPS"
+description = "Quadro intermediário real a cada quadro do jogo (de 30 para 60 fps) quando a câmera se move. A lógica do jogo continua igual."
+group = "Visual"
+default_enabled = true
+
+[[plugin]]
+feature = "fps60"
+id = "saiyuki.fps60"
+
+[[feature]]
+id = "hud"
+name = "HUD nas bordas"
+description = "Em tela larga, o painel de status e os menus de batalha vão para os cantos da tela e liberam o centro do mapa."
+group = "Visual"
+default_enabled = true
+
+[[plugin]]
+feature = "hud"
+id = "saiyuki.hud"
+
+[[feature]]
+id = "hud_smooth"
+name = "HUD suave"
+description = "Suaviza as letras, números, ícones e molduras do HUD, dos menus e dos diálogos (filtro xBR), sem mexer no mapa nem nos personagens. Precisa do renderizador OpenGL."
+group = "Visual"
+default_enabled = true
+
+[[plugin]]
+feature = "hud_smooth"
+id = "saiyuki.hudsmooth"
+
+[[feature]]
+id = "lighting"
+name = "Iluminação"
+description = "Luz de remaster no cenário: relevo nas texturas, sombras de contato nos cantos, sol quente e sombras frias, cores mais vivas, brilho suave e vinheta. HUD, menus e texto não mudam. Precisa do renderizador OpenGL e substitui o post_shader das configurações."
+group = "Visual"
+default_enabled = true
+
+[[resource]]
+feature = "lighting"
+id = "shaders"
+label = "Pasta dos shaders de iluminação"
+description = "Shaders que acompanham o remaster (lighting.pfx). Escolha outra pasta só para testar uma versão editada."
+format = "directory"
+required = true
+default = "lighting"
+
+[[option]]
+feature = "lighting"
+id = "intensity"
+label = "Intensidade (%)"
+type = "integer"
+min = 0
+max = 200
+step = 10
+default = 100
+
+[[plugin]]
+feature = "lighting"
+id = "saiyuki.light"
+
+[[feature]]
+id = "text_hd"
+name = "Texto em HD"
+description = "Redesenha em alta resolução as letras dos diálogos, menus, nomes e descrições. Funciona junto com \"Texturas em HD\", no renderizador OpenGL."
+group = "Visual"
+default_enabled = true
+
+[[plugin]]
+feature = "text_hd"
+id = "saiyuki.texthd"
+
+[[feature]]
+id = "hud_hd"
+name = "Texturas em HD"
+description = "Cenário (chão, pedras, madeira, árvores) ampliado 4x com IA. HUD redesenhado em alta resolução. Precisa do renderizador OpenGL. Não ligue junto com outro pacote de texturas HD."
+group = "Visual"
+default_enabled = true
+
+[[resource]]
+feature = "hud_hd"
+id = "pack"
+label = "Pasta do pacote de texturas"
+description = "Pacote que acompanha o remaster (HUD e cenário). Escolha outra pasta só para testar uma versão editada."
+format = "directory"
+required = true
+default = "hud_pack"
+
+[[option]]
+feature = "hud_hd"
+id = "replacements"
+label = "Usar as imagens em HD"
+type = "boolean"
+default = "true"
+
+[[option]]
+feature = "hud_hd"
+id = "dump"
+label = "Capturar texturas"
+description = "Só para quem gera o pacote: grava as texturas usadas na pasta dumps."
+type = "boolean"
+default = "false"
+
+[[plugin]]
+feature = "hud_hd"
+id = "psx.hd-textures"

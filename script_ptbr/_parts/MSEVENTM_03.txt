@@ -1,0 +1,420 @@
+<032.006> Que azar o meu...ter subordinados inúteis.
+<032.007> Então eles já passaram por Pteron?
+<032.008> Sim, passaram.
+<032.009> Isso quer dizer que logo estarão aqui na Montanha da Tempestade.
+<032.010> Baa!
+<032.011> Sim, Senhor!
+<032.012> A partir de hoje, você vai ajudar esses idiotas.
+<032.013> E o que vamos fazer?
+<032.014> Vão montar uma armadilha maior e melhor que aquela patética do Castelo Pteron.
+<032.015> E é bom estar pronta antes que eles cheguem...senão! Entenderam?
+<032.016> Então, ao trabalho! Se não estiver pronta, vocês morrem!
+<032.017> Sim, senhor! Agora mesmo!
+<032.018> Aaa...aa...aa
+<032.019> Achou o menino?
+<032.020> Esta cara parece de quem achou o menino?
+<032.021> Por que ele foi fugir logo agora que estou tão ocupado?
+<032.022> Sabe, você podia ajudar a procurar seu filho!
+<032.023> Estou ocupado!
+<032.024> Quem é mais importante? Seu filho ou aquele sacerdote?
+<032.025> Cuidado com a resposta!
+<032.026> Quer se acalmar?!
+<032.027> Ele não é uma criança comum. Não vai se machucar tão fácil.
+<032.028> É verdade, mas...
+<032.029> Vou mandar mais homens procurar. Isso te satisfaz?
+<032.030> Bom, acho que sim.
+<032.031> Vá descansar. Ouviu?
+<032.032> ...tudo bem...
+#### SLOT 033  livre=8454 bytes
+<033.000> Kannon, apareça.
+<033.001> Deva... Não te entendo. O que você...
+<033.002> Você fez algo com aquele cajado, não foi? Fez com que não pudéssemos tocá-lo!
+<033.003> Isso não importa para o Asura. O poder dele é muito maior que o seu.
+<033.004> Por favor, me escute...
+<033.005> Não, escute você! Aquele cajado será do Asura! Seu plano acaba aí!
+<033.006> Deva, você não é má pessoa. Por mais que tente.
+<033.007> Não sou má? Vamos destruir Buda! Para você, isso nos torna maus, não?
+<033.008> Então por que não me entregou ao Asura? É como se me protegesse, de algum modo.
+<033.009> Silêncio!{n}Volte para sua joia!
+<033.010> Deva, o que faz aqui?
+<033.011> Nagini, seus ferimentos sararam?
+<033.012> Sem problema. O Mahoraga já sabe de mais alguma coisa?
+<033.013> Ele não voltou. Ainda está no mundo humano.
+<033.014> Esqueça ele. Por que você ainda não partiu?
+<033.015> Deva, eu te ouvi dizer que seria melhor não pegarmos o cajado?
+<033.016> Não foi isso que eu disse. Eu cuido disso. Volte para casa!
+<033.017> Por que essa cara? Você deve ter algum motivo.
+<033.018> Motivo? Bom, talvez seja porque eu já fui humana.
+<033.019> E se eu quisesse ajudar os humanos como você quer ajudar a família dos dragões?
+<033.020> Não seja tola! Se trair o Asura, nem você vai escapar tão fácil!
+<033.021> Entendo perfeitamente.{n}Chega. Agora vá!
+#### SLOT 034  livre=2526 bytes
+<034.000> Aquele idiota do Cara de Boi! Ele cobra tributo desta vila em comida e mantimentos.
+<034.001> Se não gostam, ele os mata. Ele não era assim antes.
+<034.002> Eles sabem algo sobre a Montanha da Tempestade?
+<034.003> Segundo eles, ele mora numa caverna enorme. Mas ninguém sabe como é lá dentro.
+<034.004> Vamos nos preparar antes de seguir!
+<034.005> Iaaaaaaa!
+<034.006> Ryorin!
+<034.007> Saudações. Nos encontramos mais uma vez.
+<034.008> Você...
+<034.009> Vocês mentiram para mim.
+<034.010> Por causa de vocês, fui forçado a vagar por todo este mundo humano.
+<034.011> Por favor, espere! Não leve a Ryorin!
+<034.012> Como ousam pedir isso? Vocês andaram enganando a Princesa.
+<034.013> Não nos culpe, aquela menina se impôs a nós.
+<034.014> Chega de desculpas tolas. Ela tem sangue real.
+<034.015> Não devia estar num lugar como este. O lugar dela é o palácio dos dragões. Adeus!
+<034.016> Entendo a raiva dele. Ele estava muito preocupado com ela.
+<034.017> O que está dizendo?! Ela tinha nojo dele!
+<034.018> É um prazer revê-lo. Sanzo, não era?
+<034.019> O que está fazendo com a Ryorin?
+<034.020> Eu planejava acabar com a minha rixa com você.
+<034.021> Mas decidi levá-la para casa. Mesmo que ela não queira ir!
+<034.022> Mesmo que a leve para casa, ela não vai mudar de ideia!
+<034.023> A Princesa só ficou confusa por conhecer um humano pela primeira vez.
+<034.024> Quando voltar para casa, ela vai esquecer você!
+<034.025> Homem patético! Ainda não entende por que a Ryorin não gosta de você, né?
+<034.026> Você só pensa em si mesmo. Desse jeito, ninguém nunca vai gostar de você!
+<034.027> Não me importa que não me entenda.
+<034.028> Ninguém ama a Princesa tanto quanto eu. Ela vai entender, com certeza!
+<034.029> Adeus!
+<034.030> Que prazer revê-los! Decidi levar a Princesa de volta.
+<034.031> Isso é tudo o que conseguiu bolar?
+<034.032> Parece que a Princesa vai levar tempo para entender.
+<034.033> Precisamos passar um tempo juntos, então vou levá-la para casa!
+<034.034> Espere!
+<034.035> Pare aí mesmo! Diz que a ama, mas já pensou nos sentimentos dela?
+<034.036> Ninguém consegue amar alguém que só pensa em si mesmo.
+<034.037> Não entendo o que diz. Só penso na Princesa.
+<034.038> Ninguém ama a Princesa tanto quanto eu. Ela vai entender. Com o tempo...
+<034.039> Adeus!
+<034.040> Eles se foram. O que fazemos?
+<034.041> Ele vai seguir o rio até o mar. De qualquer forma, vai voltar por Tokhara.
+<034.042> Atrás deles!
+#### SLOT 035  livre=10480 bytes
+<035.000> Deva, está me ouvindo?
+<035.001> Apareça.
+<035.002> O que você quer?
+<035.003> Quero lhe perguntar algo.
+<035.004> Se quisesse mesmo, você pegaria os Guardiões com facilidade!
+<035.005> Mas não pega.{n}Por quê? Qual o seu motivo?
+<035.006> Na verdade, parece mais que você não quer que eles sejam pegos.
+<035.007> O Asura me mandou pegar os Guardiões.{n}Então vou pegá-los.
+<035.008> Mas, mesmo sem os Guardiões, nada pode deter o plano do Asura.
+<035.009> Só não gosto de me esforçar em algo sem propósito!
+<035.010> Deva, isso não é bem verdade. Há algo mais.
+<035.011> Sinto...que você está escondendo algo!
+<035.012> Falemos do passado...
+#### SLOT 036  livre=8932 bytes
+<036.000> A luta acabou!{n}...que desperdício...
+<036.001> Mulher! Se tivesse ficado escondida, eu a teria deixado ir!
+<036.002> O que você tinha aí?
+<036.003> ....um bebê...
+<036.004> Ela tentava proteger...um bebê.
+#### SLOT 037  livre=9901 bytes
+<037.000> Aquele bebê era o Sanzo.
+<037.001> Matei a mãe. Não quis matar a criança também... Consciência, se preferir...
+<037.002> Como sabe que era o Sanzo? Foi você quem...?
+<037.003> Chega! Volte para sua joia!
+<037.004> Deva...espere...
+<037.005> Eu vi aquilo, Deva!
+<037.006> Yaksa! O que faz aqui?
+<037.007> O Senhor Asura está irritado com a sua demora.
+<037.008> Agora ele vai ficar ainda mais irritado!
+<037.009> Além de hesitar em matar um pirralho, você anda escondendo a Kannon.
+<037.010> Conte a ele, se quiser.
+<037.011> Acha que nosso Senhor Asura gosta de você. Mas nem você vai escapar dessa!
+<037.012> Sabe, essa é uma das coisas que eu mais detesto em você!
+<037.013> Você não passava de uma humana, derramando as tripas no campo de batalha!
+<037.014> Asura...o que vai fazer?
+#### SLOT 038  livre=7137 bytes
+<038.000> Perdemos ele!
+<038.001> Ele não pode ter ido muito além daqui. Está por aqui em algum lugar.
+<038.002> Está escondido em algum lugar. Vamos nos separar e procurar.
+<038.003> Não! Devemos ficar juntos, caso sejamos atacados.
+<038.004> Perdemos ele!
+<038.005> Ele não pode ter ido muito além daqui. Está por aqui em algum lugar.
+<038.006> Não sinto a presença dele. Deve estar escondido num buraco por aí.
+<038.007> Vamos nos separar e procurar?
+<038.008> Não! Devemos ficar juntos, caso sejamos atacados.
+<038.009> Vou perguntar se há bons esconderijos na região.
+<038.010> Há três anos houve um terremoto. Uma vila foi totalmente destruída.
+<038.011> O que isso tem a ver? Há algum lugar para se esconder por aqui?
+<038.012> Ah, desculpe! O terremoto abriu grandes cavernas na montanha.
+<038.013> Então é lá que ele deve estar.
+<038.014> Os rios de lava dentro das cavernas as tornam muito perigosas.
+<038.015> Lava de novo não...
+<038.016> Deve estar bem quente. Gojo, que tal deixar esta conosco?
+<038.017> Nem pensar! Eu também vou.
+#### SLOT 039  livre=8018 bytes
+<039.000> Deva...O Mahoraga ainda não voltou. Não podemos deixá-lo solto assim.
+<039.001> Acho que não tem jeito. Vamos procurá-lo.
+<039.002> Encontrei-o caído lá fora!
+<039.003> Mahoraga! O que aconteceu?
+<039.004> Não me toque!
+<039.005> O que houve? Você saiu sem me avisar!
+<039.006> Eu falhei.
+<039.007> Esses ferimentos...Lutou na forma verdadeira. Não vai poder se mexer por um tempo.
+<039.008> Por favor... não conte ao Asura...
+<039.009> O que houve? Mahoraga, você está todo ferido!
+<039.010> Tsc, tsc...Que vergonha! Lutou na forma verdadeira e perdeu, não foi?
+<039.011> Por favor, eu imploro, guarde segredo.
+<039.012> Ninguém falará disso! O Asura não precisa saber!
+<039.013> Oh! Por quê?{n}Não era para perdermos as lutas?
+<039.014> Perdeu para aquele garotinho, não foi? E se diz um Demônio!
+<039.015> Pare, Apsara. Só não conte isso ao Asura.
+<039.016> Ele está muito ocupado. Não precisa se preocupar com isso também.
+<039.017> A querida amiga do Asura falou. Ouvimos e obedecemos.
+<039.018> Deixe-me tratar os ferimentos dele...
+<039.019> Eu disse para não me tocar!
+<039.020> Garda, ajude-o.
+<039.021> Sim.
+#### SLOT 040  livre=7713 bytes
+<040.000> Não está meio frio aqui?
+<040.001> Se não me falha a memória, este era o lugar mais quente da Índia.
+<040.002> Se quer saber algo sobre um lugar, pergunte aos nativos.
+<040.003> Com licença. Posso perguntar uma coisa?
+<040.004> Sim, em que posso ajudar?
+<040.005> É a nossa primeira vez aqui.
+<040.006> Não está meio frio?
+<040.007> Sim, aqui perto há uma montanha onde neva o ano todo.
+<040.008> Até na Índia neva?
+<040.009> Sim. Aliás, a montanha é tão alta que a chamam de degrau dos deuses.
+<040.010> Eu achava que a Índia fosse um lugar quente.
+<040.011> Certas coisas a gente só descobre indo lá.
+<040.012> Queremos ir ao Templo do Trovão.
+<040.013> Vocês terão que cruzar o Pico de Gelo até a Cidade Portuária.
+<040.014> Ouvi dizer que de lá se cruza outra montanha para chegar ao Templo do Trovão.
+<040.015> O quê! Quer dizer que temos que escalar esta montanha nevada?
+<040.016> Não adianta reclamar. Se é preciso, é o que faremos!
+<040.017> Bom...{n}Acho que você tem razão.
+<040.018> Ouvi dizer que houve uma nevasca no topo da montanha há uma semana.
+<040.019> Se vão mesmo escalar a montanha, é melhor tomarem cuidado.
+<040.020> Muito obrigado.
+#### SLOT 041  livre=6566 bytes
+<041.000> Deva. O que houve? Pegou o cajado?
+<041.001> Não. Lutei com eles, mas são fortes. Entendo por que o Mahoraga perdeu.
+<041.002> Não me venha com essa! Você nem tentou de verdade, não é?
+<041.003> Deva...{n}Então voltou.
+<041.004> Sim. Mas não peguei o cajado.{n}Perdoe-me.
+<041.005> Ohhh! Nem você conseguiu pegá-lo fácil! Eles devem ser mesmo especiais.
+<041.006> Senhor Asura! Ela nem se esforçou muito. Deixe comigo.
+<041.007> Não levante a voz assim.{n}......{n}Muito bem! Vá em frente.
+<041.008> Vala! Apsara! Vão também.
+<041.009> Por quê? O Yaksa dá conta sozinho.
+<041.010> Apsara, fique quieta. Vamos fazer o que o Senhor Asura diz.
+<041.011> Não, espere. Deixe comigo! Desta vez não vou falhar.
+<041.012> Não! Tenho uma tarefa para você. Surgiu algo que preciso resolver.
+<041.013> Nagini, faça o que for preciso, mas pegue aquele cajado. Só não os mate.
+<041.014> Está falando sério?{n}Tem certeza de que quer fazer isso?
+<041.015> Não quer que a garota dragão morra, quer?
+<041.016> Tudo bem. Mas isso é só uma solução temporária, principalmente para você.
+<041.017> Deva...{n}O que houve com a Kannon?
+<041.018> ...Eu posso explicar...
+<041.019> Eu a entrego a você. Faça com ela o que quiser.
+#### SLOT 042  livre=4489 bytes
+<042.000> Logo chegaremos ao Templo do Trovão. Que tipo de lugar será?
+<042.001> Goku, você não sabe?{n}Disse que já esteve no céu.
+<042.002> Como eu ia saber? Quando fui, fui voando.
+<042.003> Por que está tão tenso?
+<042.004> Cala a boca! Por que vocês não estão? Estamos cercados de Demônios.
+<042.005> Todos sabemos disso, mas não é motivo para descontar uns nos outros.
+<042.006> Vocês não entendem! Por que esses Demônios estão tão perto da entrada do céu?
+<042.007> Sabe, talvez algo tenha acontecido ao Templo do Trovão. Não! Ao céu.
+<042.008> Pare! Não quero pensar nisso.
+<042.009> Goku, calma. Sabíamos desde o começo que havia algo errado.
+<042.010> Se não quiséssemos, teríamos voltado para casa há muito tempo.
+<042.011> Mas chegamos até aqui, temos que continuar.
+<042.012> Desculpem. Não sei o que há comigo. Talvez eu esteja com medo.
+<042.013> Por mim, tudo bem. Mas não quero que mais ninguém morra. Eu não aguentaria.
+<042.014> Nós já vivemos muito. Não seria ruim sair em grande estilo.
+<042.015> Contanto que o Sanzo esteja bem. Contanto que o levemos à Senhora Kannon.
+<042.016> Parem! Ninguém vai morrer. Se eu achasse isso, voltaria para casa agora.
+<042.017> Socorro!
+<042.018> O que houve?
+<042.019> Bem na hora.{n}Estou com vontade de brigar.
+<042.020> Não se preocupe! Agora você está bem.
+<042.021> Qual é o seu nome?
+<042.022> Asha. Sou do Templo do Trovão.
+<042.023> Como veio parar tão longe? Cadê seus pais?
+<042.024> Meu pai acabou de ser morto.
+<042.025> Coitadinho...
+<042.026> Meu pai ia trabalhar num país distante, e eu vim com ele.
+<042.027> Encontramos monstros...
+<042.028> E sua mãe?
+<042.029> Está em casa.
+<042.030> Então sua casa está bem? E sua mãe está bem?
+<042.031> Sim, ela está me esperando em casa.
+<042.032> Viu! O Templo do Trovão está bem. Goku, você se preocupa demais.
+<042.033> Estranho...
+<042.034> Vamos ao Templo. Quer que levemos você até lá?
+<042.035> Obrigado...
+#### SLOT 043  livre=1609 bytes
+<043.000> Que cheiro é esse?
+<043.001> É o cheiro do porto. O mar está bem perto. Faz tempo.
+<043.002> É verdade.{n}Sanzo, você nunca foi ao mar.
+<043.003> Hum. Antes desta viagem, eu nunca tinha saído do templo.
+<043.004> E viemos pelo interior. Você devia ir dar uma olhada no mar.
+<043.005> É! Eu também quero ir. Quero ver os peixes e os frutos do mar.
+<043.006> Para você, tanto faz onde está. Só pensa em comida.
+<043.007> Asha, cuidado. Você vai se perder.
+<043.008> Nossa, que criança fofa. Qual é o nome dele?
+<043.009> Cuidado para não se perder.
+<043.010> O que faz aqui?
+<043.011> Também é bom revê-los.{n}E vocês se lembram de nós, que gentil!
+<043.012> Que fofos, trazerem o cajado de tão longe para nós.
+<043.013> Asha, não vá para lá.
+<043.014> Sanzo!!
+<043.015> É verdade...não podemos tocar no cajado.
+<043.016> Não se atreva!
+<043.017> Não sabe quando desistir? Eu devia derrubar esta cidade na sua cabeça!
+<043.018> Pare! A cidade não tem nada a ver com isso!
+<043.019> Aaaa...que zeloso.{n}Tudo bem, não vamos lutar neste lugarzinho.
+<043.020> Meu amor! O que está dizendo?
+<043.021> Não se preocupem, só há uma estrada até o Templo do Trovão. Esperaremos na Subida da Asa.
+<043.022> Nem pensem que podem nos escapar!
+<043.023> Sanzo! Você está bem?
+<043.024> Ugh...S..sim, estou bem.{n}O Asha está a salvo?
+<043.025> O Asha está bem!{n}Você tem que parar de fazer essas coisas!
+<043.026> Só estou feliz que ele esteja a salvo!
+<043.027> Às vezes você é inacreditável!
+<043.028> Asha, fique perto do Sanzo!
+<043.029> Tá...
+<043.030> Mas o que vamos fazer daqui em diante...
+<043.031> Como ele disse! Se é a única estrada, é por ela que temos que ir!
+<043.032> Mas a confiança deles me preocupa. Devemos nos preparar aqui antes de seguir!
+<043.033> Tem razão.
+#### SLOT 044  livre=990 bytes
+<044.000> Nada. Ninguém parece saber de nada!
+<044.001> É a 10ª pessoa a quem perguntamos. Por que não achamos?
+<044.002> Sabe, pode ser um caminho muito antigo...
+<044.003> Então devíamos perguntar aos mais velhos da cidade! Talvez saibam.
+<044.004> Certo! Vamos nos separar e perguntar de novo!
+<044.005> Sanzo! Fique aqui! Fique de olho no Asha.
+<044.006> Não posso ficar parado sem fazer nada! Não com todos trabalhando!
+<044.007> Não se preocupe! Deixe conosco!
+<044.008> Mesmo assim, aquela mulher pode aparecer. Seria perigoso você ficar sozinho.
+<044.009> Posso ficar com ele? Posso ajudar com o Asha.
+<044.010> Eu também não me importo de ficar.
+<044.011> Só precisa ficar uma pessoa! Sanzo! Escolha alguém!
+<044.012> Escolher a Senhora Kikka.
+<044.013> Escolher a Shu Ryorin.
+<044.014> Senhora Kikka, pode ficar?
+<044.015> Obrigada por me escolher.
+<044.016> O resto de nós vai se dividir em dois grupos e começar a perguntar.
+<044.017> Asha, você fica aqui também!
+<044.018> Tá...
+<044.019> Sanzo. Podemos conversar um pouco?
+<044.020> Hum? Claro...Sobre o quê?
+<044.021> No começo, achei que éramos muito parecidos!
+<044.022> Você carregou o fardo que a Senhora Kannon lhe deu. Por isso está aqui.
+<044.023> Bom, nunca pensei nisso desse jeito...
+<044.024> Não se preocupe. Eu era igual, vivendo pelas expectativas dos outros.
+<044.025> Minha mãe, meu avô, minhas irmãs mais novas...
+<044.026> Eu achava que era normal. Achava que era bom.
+<044.027> Mas você é diferente. Acredita em si mesmo. Confia na sua consciência.
+<044.028> Não...nada tão nobre.
+<044.029> Você vive como sua consciência manda. Eu te invejo.
+<044.030> Kikka, não sou nada de especial como humano. Você está vendo coisa demais.
+<044.031> Desculpe, mas é o que sinto. Não precisa se preocupar com isso.
+<044.032> Descobri. Há um lugar ao norte chamado Pico do Fantoche. O caminho é por lá.
+<044.033> Há muito tempo era a estrada principal. Mas agora está deserta e fechada.
+<044.034> Até prefiro a natureza. Mas vamos mesmo conseguir chegar por essa estrada?
+<044.035> Se for mesmo a estrada, aquela mulher estará nos esperando lá!
+<044.036> Não temos escolha. Não há outras estradas.
+<044.037> Então vou pedir à Ryorin.
+<044.038> Oba, você me escolheu! Deixe comigo!
+<044.039> O resto de nós vai se dividir em dois grupos e começar a perguntar.
+<044.040> Asha, você fica aqui também.
+<044.041> Tá.
+<044.042> Sanzo, de que tipo de garota você gosta?
+<044.043> Por que está me perguntando isso?
+<044.044> Bom, só por curiosidade.
+<044.045> Não sei. Vivi num templo a vida toda.
+<044.046> Que sem graça!
+<044.047> Quer que eu te apresente às minhas irmãs? São todas lindas.
+<044.048> Claro, mas e você? De que tipo de homem você gosta?
+<044.049> Que pergunta difícil.
+<044.050> No mínimo, o Goku está fora. Ele é violento demais e vive me provocando.
+<044.051> Mas não dizem que os melhores casais brigam o tempo todo?
+<044.052> Não diga essas coisas.
+<044.053> É, acho que quero alguém gentil. Alguém que cuide de mim.
+<044.054> Não seria o Príncipe Reikan?
+<044.055> Não! De jeito nenhum!!
+<044.056> Descobri. Há um lugar ao norte chamado Pico do Fantoche. O caminho é por lá.
+<044.057> Ouvi dizer que há muito tempo era a estrada principal. Mas agora está deserta e fechada.
+<044.058> Vamos mesmo conseguir chegar por essa estrada?
+<044.059> Aquela mulher estará nos esperando lá!
+<044.060> Mas, se é a única estrada, temos que ir!
+#### SLOT 045  livre=8648 bytes
+<045.000> Finalmente chegamos ao Templo do Trovão.
+<045.001> Nossa! Que lugar maravilhoso! Todas essas pedras enormes.
+<045.002> Nossa! Humanos construíram isto? Incrível!
+<045.003> É impressionante, não é? Andamos todo esse caminho.
+<045.004> Que bom que eu vim. Muito bom.
+<045.005> Não acredito que finalmente chegamos. Parece tão irreal.
+<045.006> Preciso encontrar a Senhora Kannon. Onde será que ela está?
+<045.007> Ela não vai nos encontrar?
+<045.008> Com licença, as pessoas costumam ver a Senhora Kannon no templo principal.
+<045.009> Ora, obrigado, Asha!
+<045.010> Ah, Asha. Onde fica sua casa? Deixe-me levá-lo até lá.
+<045.011> Eu também gostaria de ver a Senhora Kannon.
+<045.012> Certo. Afinal, foi você quem nos mostrou o caminho.
+#### SLOT 046  livre=6712 bytes
+<046.000> Incrível!
+<046.001> Não é um pouco exagerado?
+<046.002> Goku!
+<046.003> Bem-vindo, Sanzo.
+<046.004> Senhora Kannon! Fiz o que ordenou. Trouxe os Guardiões.
+<046.005> Sim, deve estar cansado. Perdoe-me por pedir uma jornada tão longa.
+<046.006> Não, aprendi muito pelo caminho. Fiz muitos amigos.
+<046.007> E a vocês também, obrigada.
+<046.008> Certo, para que foi tudo isso? Por que reunimos os Guardiões? O que está acontecendo?
+<046.009> Ainda não posso contar. Levarei os Guardiões e voltarei ao céu.
+<046.010> Só isso?! Só isso?!
+<046.011> É tudo o que posso dizer.
+<046.012> Sanzo, traga o cajado e siga-me.
+<046.013> O quê? Só eu?{n}E os outros?
+<046.014> Normalmente, nenhum de vocês poderia vir. Todos, com certeza, não.
+<046.015> Espere um minuto! Por que você mesma não leva o cajado de volta?
+<046.016> Fui eu quem convocou o Sanzo. Em gratidão, gostaria de mostrar a ele os céus.
+<046.017> Isso me cheira mal. Por que não tenta chamar os Guardiões?
+<046.018> Goku, o que está dizendo? É a Senhora Kannon!
+<046.019> Os Guardiões te ajudam. Então você devia conseguir chamá-los, certo?
+<046.020> ............
+<046.021> He, he, he.{n}Vamos acabar com esta farsa.
+<046.022> Asura!!
+#### SLOT 047  livre=9390 bytes
+<047.000> Asura! O que aconteceu?
+<047.001> Deva, alegre-se!{n}Finalmente podemos sair deste abismo!
+<047.002> Quer dizer que nos perdoaram?
+<047.003> Faz tanto tempo.{n}Eu sabia que nos perdoariam. Eu sabia!
+<047.004> He, he, he.
+<047.005> Perdoar? Isso não aconteceu. Eles nunca vão nos perdoar!
+<047.006> Pretendem nos trancar aqui para sempre.
+<047.007> Então como podemos sair?
+<047.008> Quebrei o selo. Podemos sair quando quisermos... para atacar o céu.
+<047.009> Asura, pare! Sabe o que está dizendo?
+<047.010> Claro que sei. Planejo isto há mil anos. Chegou a hora...
+<047.011> A hora de dar o troco a Buda, à Kannon e a todos eles!
+<047.012> Não! Não vou deixar você fazer isso!
+<047.013> Deva, sei que vai entender. Você viu minha vergonha...minha humilhação...
+<047.014> Não quero ouvir! Vou ao céu. Vou dizer a eles para refazerem o selo!
+<047.015> Tudo bem, faça como quiser, mas...
+<047.016> Antes de ir, quero que arranque meus olhos...com suas próprias mãos.
+<047.017> O quê?
+<047.018> Não quero ver. Não quero ver o momento em que você me trair.
+<047.019> Vá em frente...
+<047.020> Pare!
+<047.021> Por favor, pare!{n}Eu entendo.
+<047.022> He, he, he.
+#### SLOT 048  livre=11577 bytes
+<048.000> Se eu tivesse...
+<048.001> Eu devia tê-lo detido naquela hora, custasse o que custasse!
+<048.002> Se tivesse, isto nunca teria acontecido.
+<048.003> Mas não consegui. Simplesmente não consegui.
+#### SLOT 049  livre=8938 bytes
+<049.000> General, o castelo inimigo está prestes a cair.
+<049.001> É mesmo? Parece que terminaremos esta batalha com poucas baixas.
+<049.002> ...o que está fazendo...pare!!

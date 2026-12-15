@@ -1,0 +1,447 @@
+<D0D88> Troca o equipamento dos personagens.
+<D0DB8> Mostra um resumo do que aconteceu, das pessoas envolvidas e dos termos usados.
+<D0E20> Acessa o diário de viagem.
+<D0E3C> Abre os dados salvos.
+<D0E5C> Ajusta as configurações.
+<D0E80> Loja para comprar equipamentos.
+<D0EA4> Loja para comprar poções.
+<D0EC4> Loja para fortalecer armas.
+<D0EE8> Lugar para deixar seus pergaminhos.
+<D0F0C> Lugar para fortalecer seus personagens.
+<D0F38> Lugar para aceitar serviços.
+<D0F54> Lugar para os cansados relaxarem.
+<D0F7C> Sai da cidade e segue viagem.
+<D0FA8> Vende um item.
+<D0FB8> Volta ao menu da cidade.
+<D0FD4> Compra armaduras, elmos e outros.
+<D1000> Compra itens raros e valiosos.
+<D1024> Compra uma poção.
+<D1038> Fortalece as armas dos personagens.
+<D1060> Compra pergaminhos para usar encantos.
+<D1080> Escolhe um adversário e começa o treino.
+<D10A8> Escolhe um serviço.
+<D10B8> Informa o resultado do serviço.
+<D10D8> Joga cartas.
+<D10E4> Começa o jogo.
+<D10F4> Compra medalhas para usar no jogo.
+<D1120> Troca medalhas por prêmios.
+<D1140> Mostra os registros da viagem.
+<D1168> Mostra a explicação dos personagens.
+<D11A0> Mostra o dicionário.
+<D11C4> Lista de todos os capítulos.
+<D11E0> Lista de todos os subtítulos.
+<D1200> Um índice.
+<D120C> Lista de termos.
+<D1281!34> {x7E}: ir para esse ponto.
+<D12FE!29> {x7E}: entrar na cidade.
+<D131C> O botão START mostra o menu principal: salvar, carregar, configurações etc.
+<D136C> O nível da arma subiu de %w para %w!
+<D1390> %s equipou a arma e treinou.
+<D13B8> A arma chegou ao nível máximo!!!
+<D13DC> Recebeu a licença do dojô de %s!
+<D1404> Recebeu %w moedas!
+<D141C> Não é possível trocar de arma.
+<D1438> Não há itens que possam ser trocados.
+<D145C> Esse item é %s.
+<D1470> Trocar o equipamento?
+<D1490> Você não tem equipamento.
+<D14A8> Sabe, não posso tirar o que não tenho!
+<D14D8> Eu não tenho nenhum equipamento!!
+<D14F8> Parece que não tenho nada para tirar.
+<D1520> Tirar? Não tenho nada para tirar!
+<D1544> Não tenho nenhum equipamento.
+<D1560> Com licença, parece que não tenho nada equipado.
+<D1598> Não dá para tirar sapatos que você não tem.
+<D15C0> Como vou tirar algo? Não tenho nada!
+<D15F8> Já disse, não tenho nada equipado!
+<D1624> O quê! Eu não tenho nada.
+<D1644> Hum, isto é um problema. E eu nem tenho nada equipado.
+<D1680> Não tenho nenhum equipamento.
+<D169C> Equipamento trocado.
+<D16B8> Não dá para equipar dois itens iguais.
+<D16E0> Magia fraca demais! Não dá para usar esse pergaminho.
+<D1714> Não dá para trocar por um item de outro tipo.
+<D1748> Não há informações de Were.
+<D1768> Sanzo ainda não achou nenhum Guardião.
+<D1790> Não há itens que possam ser usados.
+<D17B0> Posicionar os personagens?
+<D17D4!31> Escolha quem vai participar.
+<D17F4> Há gente demais.
+<D1810> Tire alguém e tente de novo.
+<D1830> Posicione %s.
+<D1844> Começar a batalha?
+<D185C> %s precisa participar desta luta.
+<D1880> O medidor Were chegou a %w.
+<D18A0> O medidor Were chegou ao máximo.
+<D18C4> O medidor Were já está no máximo.
+<D18E8> %s aprendeu %s.
+<D18FC> Não há para onde se mover.
+<D1920> Não dá para ir até lá.
+<D1938> Não há encantos que possam ser usados.
+<D1960> Medidor Were insuficiente.
+<D197C> MP insuficiente.
+<D1998> Não há poções que possam ser usadas.
+<D19C4> Não há casas disponíveis.
+<D19E4> Não dá para ir até lá.
+<D19FC> Não há ninguém na área.
+<D1A1C> Está bom assim?
+<D1A2C> Voltar à forma humana?
+<D1A44> Mudar para %s?
+<D1A54> Não há Guardiões para invocar.
+<D1A7C> Mandar o Guardião de volta?
+<D1A94> Objetivo   %s.
+<D1AA4> Encerrar o treino?
+<D1AB4> Não dá para salvar ou carregar no treino.
+<D1AE0> Não há nada que possa ser usado.
+<D1B00> %s subiu de nível.
+<D1B14> O nível de magia de %s aumentou.
+<D1B34> O nível Were aumentou.
+<D1B54> O máximo do medidor Were aumentou.
+<D1B84> Você obteve %s.
+<D1B9C> Não havia nada ali.
+<D1BB8> Não dá para ir nessa direção.
+<D1BDC> Não há MEMORY CARD no slot %w.
+<D1C10> Não foi possível acessar o MEMORY CARD do slot %w.
+<D1C50> O MEMORY CARD foi removido do slot %w.
+<D1C88> O MEMORY CARD do slot %w não está formatado.
+<D1CC8> Falha ao carregar os dados.
+<D1CE0> O MEMORY CARD do slot %w não tem espaço livre suficiente. Requer um bloco.
+<D1D38> Não há dados para carregar.
+<D1D54> Seus dados salvos estão corrompidos.
+<D1D74> Não foi possível acessar o MEMORY CARD do slot %w.
+<D1DB4> Falha ao criar o arquivo.
+<D1DDC> Falha ao salvar.
+<D1DF8> Falha ao carregar.
+<D1E14> Ocorreu um erro.
+<D1E28> O MEMORY CARD do slot %w não está formatado. Não será possível salvar.
+<D1E7C> O MEMORY CARD do slot %w está em ordem.
+<D1EAC> Disponível.
+<D1EB8> Ausente.
+<D1EC4> Corrompido.
+<D1ED0> PocketStation não formatado.
+<D1EF0> Não está formatado.
+<D1F08> Falha ao carregar.
+<D1F18> Memória insuficiente.
+<D1F2C> Ocorreu um erro.
+<D1F40> Quais dados deseja carregar?
+<D1F5C> Salvar requer um bloco de memória. Onde deseja salvar?
+<D1F94> Este bloco contém dados de outro jogo.
+<D1FC0> Criar um novo arquivo de dados?
+<D1FE4> Os dados anteriores serão perdidos. Continuar?
+<D2010> Carregar os dados?
+<D2024> O MEMORY CARD do slot %w não está formatado. Formatar?
+<D206C> Formatando. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D20C0> Formatação concluída.
+<D20DC> Salvando no MEMORY CARD do slot %w. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D2140> Jogo salvo.
+<D2150> Carregando do MEMORY CARD do slot %w. Não remova o MEMORY CARD, não reinicie nem desligue o console.
+<D21B8> Carregamento concluído.
+<D21C8> Jogo salvo.
+<D21D8> Carregamento concluído.
+<D21E8> Verificando o MEMORY CARD do slot %w.
+<D2218> Não será possível salvar.
+<D2238> Escolha um slot de MEMORY CARD.
+<D2254> Salvar o jogo neste ponto?
+<D227C> Estas configurações salvas serão perdidas. Continuar?
+<D22AC> Voltar às configurações iniciais?
+<D230A!33> {x7E}: baixar. (3 blocos)
+<D232C> Nenhum PocketStation inserido.
+<D2350> O PocketStation foi removido.
+<D2370> Não foi possível acessar o PocketStation.
+<D2394> Memória insuficiente no PocketStation. São necessários 3 blocos.
+<D23D4> Este PocketStation já tem dados de Saiyuki. Deseja sobrescrever?
+<D2420> O PocketStation não está formatado. Deseja formatar?
+<D2458> Baixando... Aguarde.
+<D2474> Download concluído.
+<D2490> Salvar requer 3 blocos de memória. Onde deseja salvar?
+<D24CC> O jogo atual na memória do PocketStation será perdido. Continuar?
+<D254E!33> {x7E}: OK (3 blocos)
+<D25B5!10> {x7E}: OK
+<D25C0> Este PocketStation já tem dados de Saiyuki.
+<D25F4> Deseja sobrescrever?
+<D260C> São necessárias medalhas. Escolha quantas medalhas vai transferir.
+<D2658> Escolha quantas medalhas vai transferir.
+<D26CE!33> {x7E}: OK (3 blocos)
+<D26F0> Baixando...Não conecte nem remova o controle ou o PocketStation.
+<D273C> Falha no download. Não foi possível obter o jogo de bolso.
+<D27C6!9> {x7E}: OK
+<D27D0> Verificando...Não conecte nem remova o controle ou o PocketStation.
+<D2818> Não há dados de Saiyuki no PocketStation do slot 1.
+<D2860> Os dados do jogo de bolso estão corrompidos.
+<D2884> Escolha quantas medalhas vai transferir.
+<D28BC> Transferência de medalhas concluída.
+<D2916!53> {x7E}: OK. Um novo download requer 3 blocos.
+<D294C> Iniciando download...Continuar?
+<D296C> O estado do PocketStation mudou. Download cancelado.
+<D29B0> Não há dados de Saiyuki no PocketStation do slot 1.
+<D29F8> Baixar um jogo de bolso para o PocketStation do slot 1?
+<D2A44> Carregando o diário. Escolha um slot de MEMORY CARD.
+<D2A74> Fechar o diário?
+<D2A90> Escolha o monte e faça sua aposta.
+<D2AB8> Aposte em pelo menos um monte.
+<D2ADC> Pondo cartas nos montes sem aposta.
+<D2B0C> Sua vez.
+<D2B18> Dando a segunda carta.
+<D2B30> Quer uma terceira?
+<D2B48> Sua vez acabou.
+<D2B60> Agora é a vez da banca.
+<D2B80> A vez da banca acabou.
+<D2B9C> Vamos ver quem ganhou.
+<D2BB0> Antes:%w.     Ganhos:%w.     Perdas:%w.        Novo total:%w.
+<D2BF0> Combo x2!
+<D2C00> Combo x10!
+<D2C10> Combo x5!
+<D2C20> Combo x3!
+<DAAB8!7> Grupo
+<DAAC0> Salvar
+<DAAC8> Abrir
+<DAAD0!3> Fim
+<DAAD4> Mover
+<DAADC> Atacar
+<DAAE4> Magia
+<DAAEC> Poção
+<DAAF4> Invocar
+<DAAFC> Usar
+<DAB00> Espera
+<DAB08!7> pergam.
+<DAB14!3> Ok
+<DAB18!7> Parar
+<DAB28> Salvar
+<DAB30> Abrir
+<DAB40> Opções
+<DAB48> Fim
+<DAB50> Sim
+<DAB54> Não
+<DAB58> Salvar
+<DAB60> Abrir
+<DAB68> Opções
+<DAB70> Equipar
+<DAB78> Placar
+<DAB80> Voltar
+<DAB88> Equipar
+<DAB90> Placar
+<DAB98> Voltar
+<DABA0> Placar
+<DABA8> Voltar
+<DABB0> Placar
+<DABB8> Voltar
+<DABC4> MASC
+<DABDC> MASC
+<DABEC> Luta
+<DABF0> Magia
+<DABF8> Veloc.
+<DAC00> Sorte
+<DAC08> ATQ
+<DAC10> VEN
+<DAC14> PAR
+<DAC1C> PET
+<DAC20> ENC
+<DAC24> Todos
+<DAC2C> ATQ
+<DAC30> Lutas
+<DAC38> Vitória
+<DAC40> Dano
+<DAC48> Voltar
+<DAC50!7> Só %s
+<DAC58> Toque
+<DAC60> Linha
+<DAC68> Linha
+<DAC70> Área
+<DAC78> Arco
+<DAC7C> Lançar
+<DAC84> Anel
+<DAC8C> Mover
+<DACA4> Vida
+<DACAC> Fogo
+<DACB4> Terra
+<DACBC> Ouro
+<DACC4> Água
+<DACCC> Luz
+<DACD4!7> HP,tudo
+<DACDC!3> Tds
+<DACE0!3> Tds
+<DACE4!7> +%s
+<DACEC!7> -%s
+<DACF4!7> tirar
+<DAD04> Arma
+<DAD0C> Cabeça
+<DAD14> Corpo
+<DAD4C> Espec.
+<DAD54> Magia
+<DAD5C> Magia
+<DAD64> Magia
+<DAD6C> Magia
+<DAD74> Magia
+<DAD7C> Magia
+<DAD94!7> Baú
+<DAD9C!7> Selec.
+<DADA4> Ordem
+<DADAC> Voltar
+<DADB4> Padrão
+<DADBC> Voltar
+<DADC4> Por HP
+<DADCC> Por MP
+<DADD4> P/Luta
+<DADDC> Sozinho
+<DADE4!7> (Were)
+<DADF0!7> Tipo
+<DADF8> Luta
+<DADFC> Magia
+<DAE04> Veloc.
+<DAE0C> Sorte
+<DAE1C!7> quem?
+<DAE24> Voltar
+<DAE2C!7> Detalhe
+<DAE34> Música
+<DAE3C> Texto
+<DAE44> Padrão
+<DAE54> Estéreo
+<DAE64> Lento
+<DAE6C> Rápido
+<DAE7C> Sim
+<DAE80> Não
+<DAE84> Pilha
+<DAEF4!7> Vila
+<DAF04!7> Salvar
+<DAF0C!7> Abrir
+<DAF14!7> Salvar
+<DAF1C!7> Abrir
+<DAF24!7> Salvar
+<DAF2C!7> Abrir
+<DAF34!7> Salvar
+<DAF3C!7> Abrir
+<DAF48> Búzio
+<DAF50> Loja
+<DAF58> Botica
+<DAF60> Dojô
+<DAF68> Cartas
+<DAF70> Posto
+<DAF78> Forja
+<DAF80> Vitória
+<DAF88> Derrota
+<DAF90> Início
+<DAF98> Vida
+<DAFA0> Fogo
+<DAFA8> Terra
+<DAFB0> Ouro
+<DAFB8> Água
+<DAFC0> Caos
+<DAFC8> Loja
+<DAFD0> Botica
+<DAFD8> Forja
+<DAFE0> Dojô
+<DAFE8> Posto
+<DAFF0> Sair
+<DAFF8!7> Sair
+<DB000!7> Sair
+<DB008!7> Exibir
+<DB010> Sair
+<DB018> Parar
+<DB028> Mestre
+<DB030> Parar
+<DB038> Tarefa
+<DB03C> Relato
+<DB044> Cartas
+<DB04C> Sair
+<DB054> Tarefa
+<DB058> Relato
+<DB060> Sair
+<DB068!7> Dar %s
+<DB070!7> Local
+<DB078!7> Pedido
+<DB080!3> Pag
+<DB08C!7> Pedido
+<DB094!7> Local
+<DB09C!3> Pag
+<DB0A8> Compra
+<DB0AC> Venda
+<DB0B4> Sair
+<DB0BC> Jogar
+<DB0C8> Sair
+<DB114> Compra
+<DB118> Venda
+<DB120> Raros
+<DB128> Sair
+<DB130> Compra
+<DB134> Venda
+<DB13C> Sair
+<DB154> Forjar
+<DB15C> Sair
+<DB164!7> Limite
+<DB16C!7> Forjar
+<DB174!7> Não dá
+<DB17C!7> Não dá
+<DB184!7> Grátis
+<DB18C!7> Custo
+<DB194!3> Pré
+<DB198!7> Pós
+<DB1A8!7> Repetir
+<DB1B0> Acorda!
+<DB1B8> Caçada
+<DB1C8> Mal
+<DB1D0> Planos
+<DB1D8> Remorso
+<DB1E0> Lobos
+<DB1E8> Acorda!
+<DB1F0> Caçada
+<DB200> Mal
+<DB208> Planos
+<DB210> Remorso
+<DB218> Lobos
+<DB224!7> Loja
+<DB230!7> Botica
+<DB23C!7> Forja
+<DB248!7> Dojô
+<DB254!7> Posto
+<DB25C> Carta
+<DB264> Leite
+<DB26C> Carne
+<DB274> Coco
+<DB27C> Vinho
+<DB284> Chá
+<DB288> Sal
+<DB290> Bolas
+<DB2A0> Estátua
+<DB2A8> Relva
+<DB2B0> Algodão
+<DB2B8> Prata
+<DB2C0> Espelho
+<DB2C8> Minério
+<DB2CC> Ouro
+<DB2D4> Espada
+<DB2DC> Pérolas
+<DB2E4> Cristal
+<DB910> Mãe
+<DB918> Mãe
+<DB920> Tolo
+<DB928> Tolo
+<DB970> Rei
+<DB978> Rei
+<DB988> Monge
+<DB990> Eremita
+<DB9A0> Homem
+<DB9A4> Menino
+<DB9A8> Mulher
+<DB9B0> Menina
+<DB9B8> Ancião
+<DB9C0> Ancião
+<DB9C8> Homem
+<DB9CC> Mulher
+<DB9D4> Menino
+<DB9D8> Menina
+<DB9E0> Lojista
+<DB9E8> Lojista
+<DB9F0> Ferreiro
+<DB9F8> Crupiê
+<DBA00> Homem
+<DBA04> Bêbado
+<DBA0C> Mestre
+<DBA30> Braço
+<DBA38> Braço
+<DBA40> Braço
+<DBA48> Braço
+<DBA50> Braço
+<DBA58> Braço
+<DBA60> Dríade
+<DBA74> Santa
+<DBA8C> Criança

@@ -1,0 +1,6 @@
+[submodule "SaiyukiRecomp/psxrecomp"]
+	path = SaiyukiRecomp/psxrecomp
+	url = https://github.com/RetroPortingToolKit/psxrecomp.git
+[submodule "SaiyukiRecomp/recomp-ui"]
+	path = SaiyukiRecomp/recomp-ui
+	url = https://github.com/RetroPortingToolKit/recomp-ui.git

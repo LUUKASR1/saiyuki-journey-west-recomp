@@ -1,0 +1,446 @@
+<016.023> Hoje me retiro, mas vamos acertar isso depois.
+<016.024> Até lá, adeus.
+<016.025> Ei, isso é assustador de verdade!
+#### SLOT 017  livre=7032 bytes
+<017.000> Ei, acorde!
+<017.001> Não me toque!
+<017.002> Uma víbora que usa um leque mágico... Você é a Tessen, não é?
+<017.003> .........
+<017.004> Leve um recado ao velho Cara de Boi... Deixe o sacerdote em paz, ou terá que me enfrentar!
+<017.005> O quê? Vai deixar ela ir?
+<017.006> O Cara de Boi era como um irmão. Ela é a esposa dele. Não posso bater nela!
+<017.007> Não pense que venceu!
+<017.008> Vai se arrepender de me soltar!{n}Sacerdote, me aguarde.
+<017.009> Tudo bem!{n}Admito que perdi!
+<017.010> Mesmo assim! Da próxima vez será diferente! Sacerdote, me aguarde.
+<017.011> Ela não vai desistir nunca.
+<017.012> Ela estava nos esperando. Então o chefe do Rhinon deve ser...
+<017.013> É, eu sei.{n}O Cara de Boi está se achando demais!
+<017.014> Por quê? Por que ele iria querer me comer?
+<017.015> Há quem acredite que comer a carne de um sacerdote prolonga a vida.
+<017.016> Além disso, atrapalhamos os planos dele. Ele deve querer se livrar de nós.
+<017.017> Temos que fazer algo! Devem estar causando problemas em outros lugares também.
+<017.018> Goku! Ele não te escuta?{n}Não poderia falar com ele?
+<017.019> Não faço ideia de onde ele está. Devíamos ter feito a Tessen nos levar até ele!
+<017.020> Precisamos ter mais cuidado daqui em diante.
+<017.021> Quem será que espalhou esse boato de comer sacerdotes?
+#### SLOT 018  livre=4578 bytes
+<018.000> Bom, o que fazemos com ele?
+<018.001> Tanto faz, vamos jogá-lo no rio.
+<018.002> Ryorin, você não está falando sério.....
+<018.003> Ele vai ficar bem, é uma tartaruga. Vai boiar até o mar.
+<018.004> Princesa, você me fere.
+<018.005> Aaaaaargh!!
+<018.006> Quer se acalmar?!
+<018.007> Me acalmar?! Quando estou quase perdendo minha amada Princesa? Me acalmar?
+<018.008> Você não entende! Prefiro morrer a ser separado dela de novo.
+<018.009> Bom...Tudo bem, mas...
+<018.010> Escute, o Sanzo aqui é meu namorado! É por isso que ainda não vou para casa!
+<018.011> O quê?
+<018.012> Por que está fazendo cara de surpresa? Diga a ele que é verdade!
+<018.013> Ryorin! Não conte mentiras. Você precisa fazê-lo entender.
+<018.014> Quer dizer que vai me abandonar? Sanzo, faça alguma coisa!
+<018.015> Princesa, está tentando me afastar contando essa mentira?
+<018.016> Sim, por favor, me deixe em paz!
+<018.017> Certo, hoje eu recuo.
+<018.018> Mas, Princesa, farei de tudo para conquistar seu coração! Não se esqueça disso.
+<018.019> Vou refletir sobre isso. Aguardo nosso próximo encontro! Adeus.
+<018.020> Socorro! Alguém! Façam algo sobre ele!
+<018.021> Bom, vamos ver o que ele vai inventar!
+<018.022> Ei! Só porque não é atrás de você que ele está!
+<018.023> É, hã, a gente se gosta.
+<018.024> Então você é esse tipo de pessoa!
+<018.025> Não dá para julgar pela aparência. Como pôde roubar minha noiva?
+<018.026> Isso será resolvido depois. Até lá, adeus.
+<018.027> Isso é assustador de verdade!
+#### SLOT 019  livre=8606 bytes
+<019.000> Ei! Ele se transformou em...
+<019.001> O quê?{n}Não pode ser uma das crianças desaparecidas, pode?
+<019.002> Não tenha medo.
+<019.003> Aaaah...
+<019.004> Ótimo!{n}Você está bem?
+<019.005> Ei! Voltei! Voltei!{n}O que aconteceu?
+<019.006> É o que queremos saber. Quem é você? Há quanto tempo está aqui?
+<019.007> Sou So Kinrei. Estou aqui há uns ...8 dias, acho.
+<019.008> O que está acontecendo? As crianças que procuramos são humanas, certo?
+<019.009> Eu sou humana!{n}Mesmo tendo virado aquilo.
+<019.010> Tentei falar, mas ninguém entendia. Não sabia o que fazer!
+<019.011> ..................
+<019.012> O que aconteceu? Alguém fez algo com você?
+<019.013> Eu estava brincando com a Ginrei e achamos uma cabaça enorme!
+<019.014> Abrimos e tinha uma água muito cheirosa dentro! Então provamos!
+<019.015> Foi aí que nossos corpos cresceram!
+<019.016> Sanzo, estas crianças...elas mudaram. Agora são Were.
+<019.017> O quê?!{n}Podemos curá-las?
+<019.018> Não há cura...
+<019.019> Não pode ser!
+<019.020> Ah, é!{n}Podem ajudar a Ginrei também?
+<019.021> Ela não quer sair da caverna onde achamos a cabaça.
+<019.022> Certo! Vamos, pessoal! Vamos andando!
+#### SLOT 020  livre=7041 bytes
+<020.000> Ginrei! Ginrei!
+<020.001> Ah, não! Ela não responde!{n}Será que morreu?
+<020.002> Aaaah...
+<020.003> Ela está bem!{n}Iupi!
+<020.004> Ginrei! Ginrei!
+<020.005> Aaaah...
+<020.006> Ela acordou!
+<020.007> Esta também está bem.
+<020.008> Ginrei! Que alívio!{n}Você está bem?
+<020.009> Kinrei?{n}Como voltamos ao normal?
+<020.010> Não sei, mas não é ótimo?
+<020.011> ..................
+<020.012> Kinrei, obrigado. Destruir aquela cabaça ajudou!
+<020.013> É! Eu estava tão preocupada com a Gin que tinha que fazer algo!
+<020.014> O que seria aquela cabaça, afinal?
+<020.015> Uma cabaça que dissolve tudo o que suga e transforma em vinho mágico...
+<020.016> Muitos eremitas e magos gostam de fazer coisas assim.
+<020.017> Eles escondem o que fazem. Mas vivem criando coisas novas e esquecem as antigas.
+<020.018> Meninas...por acaso vocês abriram algo? Uma porta ou um baú do tesouro...
+<020.019> Sim! Tinha uma porta estranha dentro da montanha!
+<020.020> Estava chovendo forte, então procurávamos abrigo!
+<020.021> Aaah...
+<020.022> Ei! Vamos para casa! A mamãe deve estar preocupada.
+<020.023> ...Mas nós estamos ...
+<020.024> Não importa! Vamos!
+#### SLOT 021  livre=7896 bytes
+<021.000> Aaah...
+<021.001> Diga onde está o Cara de Boi! Diga e eu te solto.
+<021.002> Windy! Como pôde perder assim?!
+<021.003> O quê! Quando ele chegou ali?
+<021.004> Não me diga que ficou só olhando.{n}Covarde.
+<021.005> Eu te ajudo! Iá!
+<021.006> Ei! Sa Gojo! Agora me lembro de você!
+<021.007> Você matou meu amigo! Você era humano! Um mago humano!
+<021.008> Vou vingá-lo! Você me aguarde!
+<021.009> Era...humano? Quer dizer que é como a Kinrei e a Ginrei?
+<021.010> Um pouco diferente. Mas um dia eu fui humano. Um mago.
+<021.011> Como você virou um Were?
+<021.012> Foi há 400 anos, perto do Rio do Lodo. Fui destruir um ninho de monstros.
+<021.013> Acabei com eles. Mas um, ao morrer, me amaldiçoou e pôs minha alma num peixe.
+<021.014> Virei um monstro, um Were, um daqueles que eu caçava até então.
+<021.015> Então aquele monstro era amigo do Velho Nyoi.
+<021.016> Não sei... Há tantos que poderia ser.
+<021.017> Você me surpreende. Nunca pensei que sorriria ao nos contar isso.
+<021.018> Também estou surpreso. Não por sorrir, mas por ter falado.
+<021.019> É uma honra. Obrigado por nos contar!
+#### SLOT 022  livre=6142 bytes
+<022.000> Ho ho ho! Vocês são bons! Nunca pensei que perderia para ladrões.
+<022.001> Não somos ladrões e você sabe disso!
+<022.002> Certo, chega de provocação. Por que voltou? Ganhou nossa aposta?
+<022.003> Falamos disso depois!
+<022.004> Que aposta?
+<022.005> Ele me forçou a apostar quanto tempo eu aguentaria trabalhar num só lugar.
+<022.006> Se for menos de um mês, devo 1.000 moedas a ele. Em trinta anos, meu recorde é 10 dias.
+<022.007> Hahaha...{n}Então é por isso que você não queria vir.
+<022.008> O que estão cochichando pelas minhas costas?! Digam o que vieram fazer!
+<022.009> Ah! Só isso? Vocês só querem aquela fruta que o macaco ia roubar.
+<022.010> Não me chame de macaco!
+<022.011> Esquentadinho, hein? Que tal eu carregá-la para vocês?
+<022.012> Vai nos dar? De graça?
+<022.013> Quero ver o que ela faz! Ela vem do Céu, sabia?
+<022.014> O quê? Por que você tem isso aqui?
+<022.015> Não posso contar. Digamos apenas que está em minha posse.
+<022.016> Mestre, se descobrirem, vai se meter numa grande encrenca.
+<022.017> Não se preocupe!{n}He he he.
+<022.018> Tá bom, tá bom, eu desisto.
+<022.019> Então vai nos dar a fruta?
+<022.020> Um momento...{n}Hakkai, que dia é hoje?
+<022.021> Dia dez...
+<022.022> Ho ho ho.{n}Ganhei a aposta. Passe as 1.000 moedas.
+<022.023> 1.000 moedas?{n}Do que está falando?
+<022.024> Ele me forçou a apostar quanto tempo eu aguentaria trabalhar num só lugar.
+<022.025> Anda logo! 1.000 moedas! 1.000 moedas!
+<022.026> Espere um minuto!{n}Estou com o Sanzo há alguns meses.
+<022.027> Mestre, eu ganhei! Não precisa ser numa loja, né? Me deve 10.000 moedas!
+<022.028> Hakkai! Aquela aposta foi para o seu próprio bem.
+<022.029> Eu queria que você se acostumasse logo ao mundo humano. Eu te incentivava.
+<022.030> É, você diz isso. Mas vem ficando com o meu dinheiro!
+<022.031> Se eu não ficasse, você não se esforçaria tanto.
+<022.032> Chega. Agora, sobre a fruta...
+<022.033> Certo, eu carrego para vocês. Além disso, quero ver se funciona.
+#### SLOT 023  livre=6346 bytes
+<023.000> Perdi, então me mate.
+<023.001> Não me importa se vive ou morre. Só faça o Sanzo voltar ao normal!
+<023.002> Ah, eu tinha esquecido.
+<023.003> Hã? O que está acontecendo?
+<023.004> Ele não lembra de nada. Não se preocupe! Acabou!
+<023.005> Por que está ajudando o Taurus? Sabe o que ele está tentando fazer?
+<023.006> Claro que sei. E daí?
+<023.007> Os humanos me chamaram de feiticeiro e tentaram me matar. Mas o Taurus...virou meu amigo.
+<023.008> Que mal há em ajudar alguém de quem você gosta?
+<023.009> O quê? Então, se está ajudando alguém, pode fazer o que quiser?
+<023.010> Que tolo! Só pensa em si mesmo.
+<023.011> Se eu tivesse um amigo fazendo algo ruim, eu o impediria.
+<023.012> Mesmo que perdesse esse amigo? Acha que conseguiria?
+<023.013> Não sei...{n}Mesmo assim, não ignoraria o que ele faz.
+<023.014> Se não vai me matar, vai me deixar ir?
+<023.015> O que vai fazer...voltar para o Taurus?
+<023.016> Não, preciso de um tempo sozinho.
+<023.017> Ele parece muito triste.
+<023.018> Até entendo o que ele sente. Mas mesmo assim não está certo.
+<023.019> Ainda assim, sinto que ele mudou.
+<023.020> Ah, não! Esqueci de perguntar sobre o Cara de Boi.
+<023.021> Ele já foi! Que pena.
+#### SLOT 024  livre=6169 bytes
+<024.000> Bem, acho que subestimei vocês.
+<024.001> Senhora Nagini, por que não está no céu? Por que quer este cajado?
+<024.002> Não vou me explicar a uma traidora!
+<024.003> Se eu não pegar o cajado, a raça dos dragões será destruída.
+<024.004> Ei!
+<024.005> Não!
+<024.006> Aaaaaaa!
+<024.007> Kannon!?!{n}Você e seus truques...
+<024.008> Lembrem-se disto! A vingança dos dragões é certa contra quem nos envergonha!
+<024.009> Demônios? Temos gente perigosa atrás de nós.
+<024.010> Goku, o que são eles?
+<024.011> São seres de grande poder vindos do Abismo. O Céu nunca os deixa escapar.
+<024.012> Não é verdade! A Senhora Nagini não é um demônio!
+<024.013> Ela tem o sangue mais puro dos dragões. Não diga essas coisas sobre ela.
+<024.014> Mas aquele Guardião, o Cavaleiro, disse que eram Demônios.
+<024.015> Não acredito nele. Nunca vou acreditar nisso!
+<024.016> Ela não disse que o destino dos dragões estava em jogo?
+<024.017> Se ela não pegar o cajado, os dragões serão destruídos. É isso que significa?
+<024.018> Estou com um mau pressentimento. Não sei se quero continuar.
+<024.019> Não importa.
+<024.020> O quê?
+<024.021> Não importa. Eu ainda tenho que ir à Índia.
+<024.022> Tem razão.
+<024.023> Não vamos ficar parados. Vamos até a Índia e fazer a Kannon nos explicar.
+<024.024> Ryorin, depressa! Pare de chorar ou vamos te deixar aqui.
+<024.025> Quem está chorando? Eu não estava chorando!
+<024.026> Muito bem, pessoal. A Índia ainda está longe.
+<024.027> Sim, tem razão.
+<024.028> Muito bem, pessoal. Vamos.
+#### SLOT 025  livre=4794 bytes
+<025.000> Ai, ai. Que noivo você foi arranjar!
+<025.001> Ele não é meu noivo. Ele só diz isso!
+<025.002> Ei, parece que ele recobrou a consciência.
+<025.003> Princesa? Venha, fuja comigo!
+<025.004> Aaaaaaa!
+<025.005> O que está fazendo? Quer me matar?
+<025.006> Se não podemos ficar juntos neste mundo, que seja no próximo.
+<025.007> Neste mundo ou no próximo, não quero ficar com você! Por que não desiste?
+<025.008> Por quê? Por que você não entende?
+<025.009> Eu tenho namorado. O Sanzo aqui é meu namorado! É por isso que não volto para casa!
+<025.010> O quê?
+<025.011> Por que está fazendo cara de surpresa?!{n}Diga a ele que é verdade!
+<025.012> Ryorin! Não conte mentiras. Você precisa fazê-lo entender.
+<025.013> Às vezes mentir é a única coisa que funciona!
+<025.014> Princesa, você me odeia tanto assim?
+<025.015> Sim! Finalmente entendeu?
+<025.016> Parece que devo me retirar.
+<025.017> Porém, não vou desistir! Sou o único homem deste mundo digno de ser seu marido.
+<025.018> Um dia você entenderá o profundo amor que sinto. Até esse dia...
+<025.019> Aaaaaa, ele nunca vai me deixar em paz. O que eu faço?
+<025.020> Desista e case com ele!
+<025.021> Não tem graça! Case você com ele!
+<025.022> Sim, nós, hã, a gente se gosta...
+<025.023> Ele? Princesa, seu gosto deixa a desejar.
+<025.024> Vamos decidir qual de nós é digno da Princesa!
+<025.025> Terminamos isso depois. Por ora, adeus.
+<025.026> Ei, por que eu?
+#### SLOT 026  livre=7115 bytes
+<026.000> Por que está se passando pelo rei?
+<026.001> Tá bom, tá bom!{n}Queríamos um reino controlado por Were.
+<026.002> Por Were? Para quê?
+<026.003> Porque os Were são melhores que os humanos. Que mal há em o forte governar o fraco?
+<026.004> Idiota! Está dizendo que o forte pode fazer o que quiser com o fraco.
+<026.005> Então eu posso te matar e você não vai reclamar.
+<026.006> Não! Por favor, não!!
+<026.007> São monstros como você que fazem os humanos nos temerem!
+<026.008> Mas por que mandou nos chamar? Você é um dos homens do Taurus?
+<026.009> Hã, hã...
+<026.010> Mandaram você capturar o Sanzo, não foi?!
+<026.011> Sim!
+<026.012> Me diga mais uma coisa.{n}Onde o Cara de Boi está escondido?
+<026.013> Montanha da Tempestade...
+<026.014> Certo. Leve o recado ao Cara de Boi. Estou indo atrás dele.
+<026.015> Taurus, seu idiota, o que tem na cabeça?
+<026.016> Por que controlar os humanos? Quer dizer, eles são fracos, mas mesmo assim...
+<026.017> Ah...o quê? Onde estou?{n}Eu voltei!
+<026.018> Quero agradecer. Graças a vocês, voltei ao meu corpo.
+<026.019> Não há de quê.{n}Mas agora precisamos seguir caminho.
+<026.020> Por favor, esperem! Ao menos deixem-me agradecer como se deve.
+<026.021> Agradecemos o presente.{n}Precisamos nos despedir.
+#### SLOT 027  livre=8563 bytes
+<027.000> Eu deixei vocês ganharem!{n}Eu deixei! Lembrem-se disso!
+<027.001> Aquele garoto é bem rápido para fugir.
+<027.002> Aquele garoto...é um Were, certo?{n}Para que ele quer o cajado?
+<027.003> Igual aos Demônios. Disse que alguém pediu. Será que se aliaram?
+<027.004> Demônios e Were?{n}Por que fariam isso?
+<027.005> Consigo pensar em alguns motivos. Devem ter feito algum acordo.
+<027.006> Por poder, uma arma, um item, qualquer coisa.
+<027.007> Mas o que os Demônios ganham? Por que fariam um acordo?
+<027.008> A Senhora Nagini não conseguia tocar no cajado. Talvez com os outros seja igual.
+<027.009> O que aqueles preguiçosos do Céu estão fazendo?! Por que deixam os Demônios soltos?
+<027.010> Senhora Nagini... Você estava no céu. O que aconteceu?
+#### SLOT 028  livre=1415 bytes
+<028.000> Finalmente! Acabou!
+<028.001> Parece que ele está acordando!
+<028.002> Princesa!
+<028.003> Aaaaaaa!
+<028.004> Pessoa errada!
+<028.005> Perdoe-me, por favor.
+<028.006> Vamos de novo. Princesa, vim levá-la para casa.
+<028.007> Não vou para casa! E não quero ver você nunca mais!
+<028.008> Por quê? Eu só estava salvando você desses monstros malignos que queriam te tirar de mim!
+<028.009> Monstros malignos? Eles são meus amigos. Não fale mal deles.
+<028.010> Por quê, Princesa? Não sabe o quanto procurei? O quanto me preocupei?
+<028.011> Só pensei em você! Minhas lágrimas molharam o travesseiro todas as noites.
+<028.012> Sabe de uma coisa? Esse seu jeito de falar é parte do motivo de eu te odiar tanto!
+<028.013> Vá para casa! Não ouve o que estou dizendo?
+<028.014> Parecia que ele estava chorando...
+<028.015> Tente ouvir aquilo todo dia! Você também ia querer bater nele.
+<028.016> Acho que ele não volta. Mas, se voltar, não sejam legais com ele. Ele nunca iria embora!
+<028.017> Desculpem fazer vocês esperarem! Certo, vamos à Montanha da Tempestade.
+<028.018> Finalmente! Acabou!
+<028.019> Aaa...
+<028.020> Você está bem? Desculpe, mas você não me deu escolha.
+<028.021> Entendo o que a Princesa vê em você.
+<028.022> O quê?
+<028.023> Sou um homem! Você me venceu de forma justa. Vou embora.
+<028.024> Princesa... Senhor Sanzo... Adeus...
+<028.025> Com licença...o que quer dizer?
+<028.026> Senhor Sanzo, estarei de olho. Faça-a feliz!
+<028.027> Então, adeus!
+<028.028> Ai, pobre de mim...
+<028.029> Esse era o jeito certo de fazer isso?
+<028.030> Rá rá...Agora é que não posso mesmo voltar para casa.
+<028.031> Bom, o que fazemos com ele?
+<028.032> Deixe que eu falo com ele.
+<028.033> Princesa...
+<028.034> Acordou? Vai me escutar pelo menos uma vez?
+<028.035> ...Vou...
+<028.036> Não acho que você seja má pessoa. Mas nunca vou gostar de você desse jeito.
+<028.037> Esse seu jeito de falar comigo me incomoda.
+<028.038> Perdoe-me por isso. Ainda assim, eu...
+<028.039> Eu não sabia o que fazer! Ninguém me dizia o que eu devia fazer!
+<028.040> Do que está falando! Isso não é algo que alguém te diz!
+<028.041> Enfim! Vá para casa! E diga ao meu pai para não se preocupar.
+<028.042> Eu...
+<028.043> O quê?
+<028.044> Não posso! Não me importa que não retribua meus sentimentos. Deixe-me ficar ao seu lado.
+<028.045> Nossa! Ele continua intenso!
+<028.046> Se não permitir isso, então me mate! Aqui! Agora!
+<028.047> Ryorin, tenho pena dele! Vamos levá-lo junto.
+<028.048> ...Sim, tudo bem...{n}Mas só se ele não falar de casamento.
+<028.049> Sério! Ah, obrigado!{n}Farei o meu melhor!
+<028.050> O quê? Lágrimas de crocodilo?
+<028.051> Ah ha ha. Sabe, vocês dois vão se dar muito bem!
+<028.052> Olha lá!
+#### SLOT 029  livre=8423 bytes
+<029.000> É tudo culpa sua! Se você não tivesse aparecido...
+<029.001> O quê?{n}Não se preocupe. Não vamos te matar.
+<029.002> Não estou falando de mim!{n}É tudo culpa de vocês!
+<029.003> Meu filho sumiu, e a culpa é de vocês!
+<029.004> Seu filho? O que houve com seu filho?
+<029.005> Por que nos culpar? Foi escolha do seu filho, não?
+<029.006> O que está dizendo? E se ele foi sequestrado?
+<029.007> Meu bebê...
+<029.008> Se prometer se comportar, ajudaremos a procurar seu filho.
+<029.009> O quê? Por que faríamos isso?
+<029.010> Ela está preocupada. Você disse que o Taurus era como um irmão. O menino é seu sobrinho.
+<029.011> Sobrinho, é? Acho que é verdade.
+<029.012> Sério? Vocês vão mesmo me ajudar a procurá-lo?
+<029.013> Sim, mas antes temos que falar com o Senhor Taurus.
+<029.014> É, temos que garantir que ele pare de incomodar os humanos.
+<029.015> Só isso? Deixe comigo. Vou falar com ele agora mesmo.
+<029.016> Certo, estou indo. Volto logo depois que conversarmos.
+<029.017> Ei, isso pode ser mais fácil do que pensávamos.
+#### SLOT 030  livre=9131 bytes
+<030.000> Vocês são fortes. Tenho que admitir.
+<030.001> Mas ainda não têm chance contra o chefe.
+<030.002> Bom, chega de número de abertura.{n}Estamos indo!
+<030.003> Vamos!
+<030.004> Eles fugiram!
+<030.005> Parece que sim...
+<030.006> Ah. Quase esqueci!
+<030.007> Não podemos facilitar demais para vocês, não é?
+<030.008> Até mais... ou não!
+<030.009> Ei! Escuridão de novo não!
+<030.010> Não acredito como tem gente mesquinha!
+#### SLOT 031  livre=9131 bytes
+<031.000> Vocês são fortes. Tenho que admitir.
+<031.001> Mas ainda não têm chance contra o chefe.
+<031.002> Bom, chega de número de abertura.{n}Estamos indo!
+<031.003> Vamos!
+<031.004> Eles fugiram!
+<031.005> Parece que sim...
+<031.006> Ah. Quase esqueci!
+<031.007> Não podemos facilitar demais para vocês, não é?
+<031.008> Até mais... ou não!
+<031.009> Ei! Escuridão de novo não!
+<031.010> Não acredito como tem gente mesquinha!
+#### SLOT 032  livre=5173 bytes
+<032.000> Você até parou de usar o apelido que eu te dei, Touro Feliz.
+<032.001> Goku! Me mate logo!
+<032.002> Nem pensar.{n}Você ainda é um dos meus, sabia?
+<032.003> Taurinho...
+<032.004> Desculpe pelo que houve!{n}Você está bem?
+<032.005> Por favor, deixe isso pra lá!{n}Quem quer governar humanos, afinal?
+<032.006> Vamos voltar a ser como antes. A gente se divertia juntos!
+<032.007> Não quero que você morra por algo assim! Não deixe o menino e eu sozinhos!
+<032.008> Ei, Cara de Boi! Deixe Were ser Were e humano ser humano. É melhor para todos!
+<032.009> Sempre tem alguém mais forte.{n}Quem se importa?
+<032.010> Desculpe!{n}Acho que fiquei meio louco!
+<032.011> Estou tão feliz!{n}Certo, agora vamos encontrar seu filho!
+<032.012> Hum...por que vocês ajudariam com isso?
+<032.013> Prometemos à sua esposa. Ela estava bem preocupada.
+<032.014> Você é estranho para um humano. Bom, deve ser isso que o Goku vê em você.
+<032.015> Pai...{n}Parece que você não mudou nada!
+<032.016> Continua um perdedor!
+<032.017> Ei, meu cajado!
+<032.018> Valeu pelo cajado! Até mais!
+<032.019> O quê!? Aquele não era...{n}Pai? Quer dizer que era seu filho?
+<032.020> Não fique aí parado! Ele levou o cajado!
+<032.021> O que deu naquele garoto! Parecia possuído!
+<032.022> Querido, o que houve com nosso menino? Ele não é assim.
+<032.023> Goku, o garoto é rápido. Não vamos alcançá-lo agora!
+<032.024> Mesmo assim, vá atrás dele. Vamos investigar e, se acharmos algo, te aviso!
+<032.025> Desculpem o trabalho que nosso filho está dando!
+<032.026> O que deu naquele garoto!
+<032.027> Querido! Vamos ajudar a procurar! Nosso menino estava estranho!
+<032.028> Vamos com vocês! É nosso filho! Não podemos ficar parados sem fazer nada!
+<032.029> Obrigado. Sua ajuda será bem-vinda!
+<032.030> Certo! Ele é bem rápido, então é melhor irmos logo!
+#### SLOT 033  livre=3953 bytes
+<033.000> Aaah! Droga!
+<033.001> Hakkai! Segure ele! Vou buscar o Taurus e a esposa!
+<033.002> O quê! Eu tenho que ficar aqui?
+<033.003> Volto já! Vou voando!
+<033.004> Será que não podemos ir voando até a Índia também?
+<033.005> Vocês sabem montar nas nuvens? Não posso levar quem não monta sozinho.
+<033.006> Sério?
+<033.007> Bebê! Por quê? Por que fez isso?
+<033.008> Seu bobo! Onde você estava? Que história é essa de roubar o cajado dos outros?!
+<033.009> Querido, não brigue com ele! Não é culpa dele, alguém o enganou!
+<033.010> Cala a boca! Vou virar um Demônio! Vou ser mais forte que todos vocês!
+<033.011> O quê? Um Demônio?
+<033.012> É! Fiz um pacto com um cara de cabelo verde! Só tenho que levar o cajado para ele!
+<033.013> Não seja burro! Você é nosso filho! Acha que vou deixar você fazer isso?
+<033.014> Meu menino querido...Se você me deixasse...eu morreria!
+<033.015> Aaain... Não chore, mãe!
+<033.016> Então vai desistir dessa ideia de virar Demônio?
+<033.017> Ah, tá bom...Não quero que você morra!
+<033.018> Que alegria!
+<033.019> Desculpe, Goku! Desculpe pelos problemas!
+<033.020> Mesmo assim, eu queria conhecer esse tal de Asura!
+<033.021> Asura? Quem é esse? Um Demônio?
+<033.022> Aahhh. Droga!
+<033.023> Bebê! Você está bem?
+<033.024> Seu idiota! Eu devia te dar uma surra!
+<033.025> Querido, não brigue com ele! Não é culpa dele, alguém o enganou!
+<033.026> Cala a boca! Vou virar um Demônio! Vou ser mais forte que todos vocês!
+<033.027> Chega disso! Você é meu bebê! Não seja burro!
+<033.028> Como você ia virar um Demônio? Com quem você falou?
+<033.029> Não perguntei o nome. Era um cara de cabelo verde...com metade do rosto coberta...
+<033.030> ...Mahoraga...
+<033.031> Sabe o que está dizendo? Quer ser inimigo de Buda?
+<033.032> Qual o problema? Quero ser forte!
+<033.033> Seu tolo maldito! Tome isto!
+<033.034> Asura!
+<033.035> O que fez com ele? Onde o colocou?
+<033.036> Coloquei-o nesta joia! Que ele esfrie a cabeça aí dentro!
+<033.037> Quem é Asura?
+<033.038> Sei lá...{n}Um Demônio?

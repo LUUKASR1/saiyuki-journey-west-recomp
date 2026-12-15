@@ -1,0 +1,5 @@
+[title]
+# Ícone do exe e da janela (gerado por tools/saiyuki_icon.py)
+icon = "assets/saiyuki.ico"
+[build]
+hook_sources = ["src/saiyuki_remaster.c"]

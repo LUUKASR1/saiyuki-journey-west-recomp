@@ -1,0 +1,61 @@
+000.006	Master Sanzo!{n}Get back. Let us take care of this!	Mistress Sanzo!{n}Get back. Let us take care of this!
+000.007	Run, Master Sanzo!{n}Get away while you still can!	Run, Mistress Sanzo!{n}Get away while you still can!
+001.009	Strip him! We ought to get some good money for his belongings!	Strip her! We ought to get some good money for her belongings!
+002.023	Look at that! He can do things just like you, Goku!	He can do things just like you, Goku!
+006.006	Wh...what!?!	Aaagh!
+006.016	Ribald, or whatever your name is, all you're going to get is a pounding!	Rhibald, or whatever your name is, all you're going to get is a pounding!
+008.009	Master Sanzo, at last we meet.	Mistress Sanzo, at last we meet.
+009.014	Okay.	Okay. I understand.
+010.002	Hey, Sanzo! Why do you call him Master Gojo? You don't call me or Hakkai that.	Hey Sanzo. Why do you call him Master Gojo? You don't call me or Hakkai that.
+011.017	Goku!{n}Goku has been turned to stone!	Goku!{n}Goku has been turned to stone.
+012.002	That's not why! It's hard to see, we need to be careful.	I can't help it.
+012.021	The others are imposters! Grab them!	The other's are imposters! Grab them!
+013.002	That's not why! It's hard to see, we need to be careful.	I can't help it.
+013.021	The others are imposters! Grab them!	The other's are imposters! Grab them!
+016.000	Wait right there!	Shall we go home now?
+017.008	Now don't you all seem to be getting along well!	Ha ha ha.{n}Quite the mediator. How cute!
+017.019	Why you wench!!	Why you wench!?
+017.021	So, the Great Ape has been reduced to baby-sitting an inexperienced priest.	So, the Great Ape has been reduced to baby-sitting a little girl.
+018.000	We can probably get over the mountain before it gets dark. Somebody's coming.	We can probably get over the mountain before it gets dark.
+018.001	Oh, no!	Somebody's coming.
+023.018	He changed Sanzo into a tiger!	On no! He changed Sanzo into a tiger!
+023.019	If he gives you any trouble, feel free to kill him. But I get the corpse.	If she gives you any trouble, feel free to kill her. You'll be doing me a favor.
+024.005	If it's just Sanzo, I can change shapes and carry him up on my back.	If it's just Sanzo, I can change shapes and carry her up on my back.
+024.011	I'll be with him. We'll be fine.	I'll be with her. We'll be fine.
+024.036	Take the staff from him and give it to me. Now.	Take the staff from her and give it to me. Now.
+024.042	That staff is important to Sanzo, as important as his life.	That staff is important to Sanzo, as important as her life.
+025.003	What are you doing here?	Huh? What are you doing here?
+025.005	Haven't we met somewhere before?	Didn't we meet some time before?
+025.010	Who's shy?! I'm angry! Would you get that through your thick skull.	Who's shy! I'm angry! Would you get that through your thick skull.
+025.012	I understand. You are too shy to speak of our love before others. Let us withdraw...	I understand. You are too shy to speak of our love before others. Let us withdraw.
+025.014	Leave her alone already! She doesn't like you! Don't you get it?	All right! Leave her alone already! She doesn't like you! Don't you get it?
+025.015	Even my patience has a limit! Refrain from interfering or suffer the consequences!	Even my patience has a limit! Do not bother us again!
+025.016	Excuse me, but would you try actually listening to Ryorin for a moment?	Excuse me, but would you listen to her for a moment?
+025.017	Did I not make myself clear? Do not bother us!	Didn't you hear me? I said not to bother us!
+033.012	The staff! I got that staff from Lady Kannon!	Oh no! I got that staff from Lady Kannon!
+035.015	I have no idea what you're talking about! All I know is that the staff is mine!	What are you talking about? You're not making any sense.
+038.001	Gojo, forget about it already. It doesn't matter what she said.	Master Gojo, forget about it already. It doesn't matter what she said.
+040.016	All right. I will tell you...	All right. I will tell you!
+042.009	No, he's hiding. If anything happened to him all hope would be gone.	No, he's hiding. If anything happened to him all hope would be lost.
+042.019	We're going to see Asura. Get out of our way.	You, you're Garda. We're going to see Asura. Get out of our way.
+044.008	Sanzo, I'm in the staff. This world...Asura is so strong here that I can't leave it.	Sanzo, I'm in the staff. This world...Asura is so strong that I can't leave it.
+046.005	Not only that, but it looks like we've got company.	Not only that, but we've got company.
+046.006	Looks like we're going to have to continue later. First, let's drive these away!	Looks like we're going to have to continue the search later. We've got company!
+051.004	Why don't you leave people alone?! Stop this toll business!	Why don't you leave people alone? Stop this toll business!
+058.013	I'm so glad. You don't seem to be a bad person.	I'm so glad. He doesn't seem to be a bad person.
+058.014	We finally found you, Twin Dragon!	We finally found you, twin dragon!
+059.004	We have a letter from your mother.	We have a letter from your mom.
+066.009	Look! There's more over here.	What there's more over here.
+069.005	The \DJust\D bandits? Don't make me laugh! There is no \DJust\D thieves.	\DJust\D? Don't make me laugh! There is no such thing as \DJust\D in banditry.
+072.009	Hahahaha!	You've got to be kidding!
+072.010	Did you give that name to yourself? Aren't you a little ashamed?	Beauty? Did you give yourself that name? Aren't you a little ashamed?
+072.013	That's right! The guy at the cafe called you a hideous hag.	That's right! The guy at the Post called you a hideous hag.
+072.015	I'll kill you!	You will regret you said that!
+073.002	You aren't from Midnight Tor, are you?	You aren't from Midnight Tor are you?
+077.004	Only bandits. Are you sure your luck hasn't run out?	Oh, it's just bandits.{n}Are you sure your it isn't your luck that's gone bad?
+079.003	Hahahaha! You're surrounded. You've no place to hide!	Hahahaha!{n}You're surrounded. You've no place to hide!
+079.004	So? You really think you're going to win?	So what?{n}You really think you're going to win?
+080.000	Enemies!{n}Come out everyone! Enemies have come!	Enemies!{n}Come out everyone! Enemies!
+080.003	Enemies! Come on everyone, get out here!	Enemy! Hey it's an enemy!{n}Everyone come out! It's the enemy!
+082.000	Hey Boss, a priest and his group are heading this way!	Hey Boss, a priest and her group are heading this way!
+085.002	How do you figure that? You're outnumbered!	How do you figure that? There's more of us.
