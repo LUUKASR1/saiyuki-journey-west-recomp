@@ -14,6 +14,10 @@ export JAVA_HOME=$AND/jdk-17
 export PATH="$JAVA_HOME/bin:$PATH"
 PY="${PY:-$LOCALAPPDATA/Programs/Python/Python312/python.exe}"
 BUILD=$ROOT/build/android
+VER=$(tr -d ' \r\n' < "$ROOT/VERSION")      # 1.2.0 -> versionCode 10200
+IFS=. read -r V1 V2 V3 <<< "$VER"
+VCODE=$((V1 * 10000 + V2 * 100 + V3))
+APK_NAME="Saiyuki-PTBR-Remaster-v$VER-android-arm64.apk"
 OUT=$HERE/out
 W=$OUT/work
 rm -rf "$W"; mkdir -p "$W/classes" "$W/dex" "$W/assets/data" "$W/lib/arm64-v8a"
@@ -43,7 +47,8 @@ echo "== package"
 "$BT/aapt2.exe" compile --dir "$(cygpath -m "$HERE/res")" -o "$(cygpath -m "$W/res.zip")"
 "$BT/aapt2.exe" link -o "$W/base.apk" -I "$JAR" --manifest "$HERE/AndroidManifest.xml" \
     -R "$W/res.zip" --auto-add-overlay \
-    -A "$W/assets" --min-sdk-version 29 --target-sdk-version 35
+    -A "$W/assets" --min-sdk-version 29 --target-sdk-version 35 \
+    --version-code "$VCODE" --version-name "$VER" --replace-version
 "$PY" -I - "$W" <<'PYEOF'
 # Rewrites the aapt2 output with the dex and native libraries added. Every
 # entry gets a clean local header; resources.arsc stays stored (API 30+).
@@ -62,12 +67,14 @@ with zipfile.ZipFile(os.path.join(w, 'unaligned.apk'), 'w') as z:
 PYEOF
 "$BT/zipalign.exe" -f -p 4 "$W/unaligned.apk" "$W/aligned.apk"
 
+# Chave fixa (faça backup): o Android só instala atualizações assinadas com a mesma.
 KS=$HERE/debug.keystore
 if [ ! -f "$KS" ]; then
     keytool -genkeypair -keystore "$KS" -storepass android -keypass android -alias debug \
         -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Saiyuki Remaster Debug" >/dev/null 2>&1
 fi
 "$BT/apksigner.bat" sign --ks "$KS" --ks-pass pass:android --key-pass pass:android \
-    --out "$OUT/SaiyukiRemaster.apk" "$W/aligned.apk"
-"$BT/apksigner.bat" verify "$OUT/SaiyukiRemaster.apk"
-ls -la "$OUT/SaiyukiRemaster.apk"
+    --out "$OUT/$APK_NAME" "$W/aligned.apk"
+"$BT/apksigner.bat" verify "$OUT/$APK_NAME"
+cp "$OUT/$APK_NAME" "$OUT/SaiyukiRemaster.apk"
+ls -la "$OUT/$APK_NAME"

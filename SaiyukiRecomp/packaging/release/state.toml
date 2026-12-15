@@ -1,0 +1,10 @@
+format_version = 2
+
+[[package]]
+id = "slus-01381.diagnostics"
+version = "1.0.0"
+
+[[feature]]
+package_id = "slus-01381.diagnostics"
+id = "recording"
+enabled = false

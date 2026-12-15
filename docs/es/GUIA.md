@@ -3,7 +3,7 @@
 [🇧🇷 Português](../pt-BR/GUIA.md) · [🇺🇸 English](../en/GUIDE.md) · [🇪🇸 Español](GUIA.md) · [⬅ Volver al README](../../README.md)
 
 > Las releases no incluyen nada del juego. Necesitas tu propio disco **Saiyuki: Journey West (USA), SLUS-01381**, copiado a un `.bin` + `.cue`.
-> La release trae el **traductor** (Windows y Android) y el parche de la traducción. El ejecutable de PC y el APK del remaster contienen el código del juego recompilado, así que cada uno compila el suyo con su disco: mira [COMPILAR.md](COMPILAR.md).
+> La release trae el **remaster** (zip de Windows y APK de Android), el **traductor** y el parche de la traducción. El remaster también está en **[RecompLauncher](https://recomplauncher.com)**: elige tu disco original y pulsa Jugar. Para compilarlo tú mismo, mira [COMPILAR.md](COMPILAR.md).
 > El texto del juego está traducido al **portugués de Brasil**. Los menús del remaster (F10) pueden estar en español o inglés.
 
 ## Índice

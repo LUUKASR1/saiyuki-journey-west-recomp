@@ -27,12 +27,16 @@
   <a href="https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose"><b>🐞 Reportar um problema</b></a>
 </p>
 
+<p align="center">
+  <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+</p>
+
 ---
 
 ## 🇧🇷 Português
 
 > **Projeto de fã, sem fins lucrativos.**<br>
-> **Nenhum arquivo do jogo está aqui nem nas releases.** Você precisa do seu próprio disco *Saiyuki: Journey West* (USA, SLUS-01381). A release traz o **tradutor** (Windows e Android) e o patch da tradução. O executável do PC e o APK contêm o código do jogo recompilado, então cada um gera o seu a partir do próprio disco. A BIOS livre OpenBIOS já vem incluída; não é preciso BIOS da Sony.
+> **Nenhum arquivo do jogo está aqui nem nas releases.** Você precisa do seu próprio disco *Saiyuki: Journey West* (USA, SLUS-01381). A release traz o **remaster** (Windows e Android), o **tradutor** e o patch da tradução; nenhum deles roda ou traduz sem o seu disco original. A BIOS livre OpenBIOS já vem incluída; não é preciso BIOS da Sony.
 
 ### ✨ Destaques
 - 🗣️ **Tradução completa para PT-BR:** diálogos das versões com Sanzo homem e mulher, menus, descrições, diário, missões e textos em imagem (títulos, "Objetivo", mapa, HUD). Ganhou acentos na fonte original. Nomes de armas, itens, magias e golpes ficam como no original.
@@ -69,9 +73,9 @@ Prefere o jeito clássico? O `Saiyuki-PTBR-patch.zip` traz o `.ppf` para PPF-O-M
 
 </td><td>
 
-1. Compile o port com o seu disco, seguindo [COMPILAR.md](docs/pt-BR/COMPILAR.md).
-2. No PC, abra `Saiyuki_-_Journey_West.exe` e escolha o disco **original** no launcher: a tradução é aplicada sozinha na primeira vez.
-3. No Android, abra o app e toque em **Escolher o jogo**: ele traduz, guarda a cópia e abre o jogo.
+1. Instale pelo **[RecompLauncher](https://recomplauncher.com)** (Windows e Android), escolha o seu disco **original** e aperte **Jogar**: a tradução é aplicada sozinha.
+2. Ou baixe da [release](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest): no PC, o `Saiyuki-PTBR-Remaster-…-Windows-x64.zip` (extraia e abra `Saiyuki_-_Journey_West.exe`); no Android, o `Saiyuki-PTBR-Remaster-…-android-arm64.apk`.
+3. Escolha o disco **original** no launcher (PC) ou em **Escolher o jogo** (Android). Quer compilar? Veja [COMPILAR.md](docs/pt-BR/COMPILAR.md).
 
 </td></tr>
 </table>
@@ -135,7 +139,7 @@ Saiyuki: Journey West foi lançado pela Koei em 2001 para PlayStation e nunca sa
 ## 🇺🇸 English
 
 > **Non-commercial fan project.**<br>
-> **No game files are included here or in the releases.** You need your own *Saiyuki: Journey West* disc (USA, SLUS-01381). The release ships the **translator** (Windows and Android) and the translation patch. The PC executable and the APK contain the recompiled game code, so you build your own from your disc. The free OpenBIOS is bundled, so no Sony BIOS is needed.
+> **No game files are included here or in the releases.** You need your own *Saiyuki: Journey West* disc (USA, SLUS-01381). The release ships the **remaster** (Windows and Android), the **translator** and the translation patch; none of them runs or translates without your original disc. The free OpenBIOS is bundled, so no Sony BIOS is needed.
 
 ### ✨ Highlights
 - 🗣️ **Full Brazilian Portuguese translation** of dialogue (male and female Sanzo), menus, descriptions, diary, missions and in-image text, with accents added to the original font. Weapon, item, spell and move names stay as in the original.
@@ -156,7 +160,7 @@ Saiyuki: Journey West foi lançado pela Koei em 2001 para PlayStation e nunca sa
 
 ### 📥 Quick start
 - **Translation (emulator or console):** download the translator for **[Windows](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest/download/Saiyuki-PTBR-Tradutor.exe)** or **[Android](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest/download/Saiyuki-PTBR-Tradutor.apk)**, tap **Choose the game** and pick your disc's `.bin` (a `.zip` with it inside also works). The PT-BR disc is saved next to the original (on Android, in `Download/Saiyuki PT-BR`); open its `.cue` in any PS1 emulator. The classic `.ppf` is in `Saiyuki-PTBR-patch.zip`.
-- **Windows / Android (remaster):** build the port with your disc by following [BUILD.md](docs/en/BUILD.md). Pick the **original** disc in the launcher (PC) or on the first screen (Android): the translation is applied automatically.
+- **Windows / Android (remaster):** install it from **[RecompLauncher](https://recomplauncher.com)**, or download the `Saiyuki-PTBR-Remaster-…` zip (Windows) or APK (Android) from the [release](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest). Pick the **original** disc: the translation is applied automatically. To build it yourself, see [BUILD.md](docs/en/BUILD.md).
 
 📖 Full guide: **[docs/en/GUIDE.md](docs/en/GUIDE.md)** · Building: **[docs/en/BUILD.md](docs/en/BUILD.md)** · Screenshots: **[Gallery](#galeria)**
 
@@ -171,7 +175,7 @@ Play and **[report](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issu
 ## 🇪🇸 Español
 
 > **Proyecto de fans, sin fines de lucro.**<br>
-> **No se incluye ningún archivo del juego aquí ni en las releases.** Necesitas tu propio disco de *Saiyuki: Journey West* (USA, SLUS-01381). La release trae el **traductor** (Windows y Android) y el parche de la traducción. El ejecutable de PC y el APK contienen el código del juego recompilado, así que cada uno genera el suyo con su disco. Ya viene la BIOS libre OpenBIOS; no hace falta la BIOS de Sony.
+> **No se incluye ningún archivo del juego aquí ni en las releases.** Necesitas tu propio disco de *Saiyuki: Journey West* (USA, SLUS-01381). La release trae el **remaster** (Windows y Android), el **traductor** y el parche de la traducción. El ejecutable de PC y el APK contienen el código del juego recompilado, así que cada uno genera el suyo con su disco. Ya viene la BIOS libre OpenBIOS; no hace falta la BIOS de Sony.
 
 ### ✨ Destacados
 - 🗣️ **Traducción completa al portugués de Brasil:** diálogos, menús, descripciones, diario, misiones y textos en imagen. Los nombres de armas, objetos, magias y golpes quedan como en el original.
@@ -185,7 +189,7 @@ Play and **[report](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issu
 
 ### 📥 Instalación rápida
 - **Traducción (emulador o consola):** descarga el traductor para **[Windows](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest/download/Saiyuki-PTBR-Tradutor.exe)** o **[Android](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest/download/Saiyuki-PTBR-Tradutor.apk)**, toca **Elegir el juego** y elige el `.bin` de tu disco (también sirve un `.zip` con él dentro). El disco en PT-BR se guarda junto al original (en Android, en `Download/Saiyuki PT-BR`); abre su `.cue` en cualquier emulador de PS1. El `.ppf` clásico está en `Saiyuki-PTBR-patch.zip`.
-- **Windows / Android (remaster):** compila el port con tu disco siguiendo [COMPILAR.md](docs/es/COMPILAR.md). Elige el disco **original** en el launcher (PC) o en la primera pantalla (Android): la traducción se aplica sola.
+- **Windows / Android (remaster):** instálalo desde **[RecompLauncher](https://recomplauncher.com)**, o descarga el zip (Windows) o el APK (Android) `Saiyuki-PTBR-Remaster-…` de la [release](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest). Elige el disco **original**: la traducción se aplica sola. Para compilarlo tú mismo, mira [COMPILAR.md](docs/es/COMPILAR.md).
 
 📖 Guía completa: **[docs/es/GUIA.md](docs/es/GUIA.md)** · Compilar: **[docs/es/COMPILAR.md](docs/es/COMPILAR.md)** · Capturas: **[Galería](#galeria)**
 

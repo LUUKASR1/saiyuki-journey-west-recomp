@@ -6,6 +6,13 @@
 
 ## 🇧🇷 Português
 
+### [1.2.0] — 2026-12-15
+
+**RecompLauncher**
+- O remaster agora vem pronto na release: `Saiyuki-PTBR-Remaster-v1.2.0-Windows-x64.zip` e `…-android-arm64.apk`. Não precisa mais compilar.
+- Suporte ao [RecompLauncher](https://recomplauncher.com): ele pede o disco original, aplica a tradução numa etapa com barra de progresso e abre o jogo direto no Jogar. Saves em `saves/`.
+- Novo modo sem janela `--prepare-disc` no exe, usado por essa etapa.
+
 ### [1.1.0] — 2026-12-15
 
 **Tradutor**
@@ -54,6 +61,13 @@ Primeira versão pública.
 
 ## 🇺🇸 English
 
+### [1.2.0] — 2026-12-15
+
+**RecompLauncher**
+- The remaster now ships ready to play in the release: `Saiyuki-PTBR-Remaster-v1.2.0-Windows-x64.zip` and `…-android-arm64.apk`. No build needed.
+- [RecompLauncher](https://recomplauncher.com) support: it asks for the original disc, applies the translation in a setup step with a progress bar and starts the game straight from Play. Saves in `saves/`.
+- New windowless `--prepare-disc` mode in the exe, used by that step.
+
 ### [1.1.0] — 2026-12-15
 
 **Translator**
@@ -101,6 +115,13 @@ First public release.
 ---
 
 ## 🇪🇸 Español
+
+### [1.2.0] — 2026-12-15
+
+**RecompLauncher**
+- El remaster ahora viene listo en la release: `Saiyuki-PTBR-Remaster-v1.2.0-Windows-x64.zip` y `…-android-arm64.apk`. Ya no hace falta compilar.
+- Soporte para [RecompLauncher](https://recomplauncher.com): pide el disco original, aplica la traducción en un paso con barra de progreso y abre el juego directo con Jugar. Partidas en `saves/`.
+- Nuevo modo sin ventana `--prepare-disc` en el exe, usado por ese paso.
 
 ### [1.1.0] — 2026-12-15
 

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Saiyuki: Journey West PT-BR Remaster",
+  "repo": "LUUKASR1/saiyuki-journey-west-recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Seu disco de Saiyuki: Journey West (USA, SLUS-01381): o .bin de 498 MB, ou o .cue com o .bin ao lado.",
+      "help": "Use o disco original em inglês. A tradução PT-BR é aplicada numa cópia; o seu arquivo não muda.",
+      "formats": [{ "type": "file", "extensions": ["bin", "cue"] }],
+      "check": { "ids": ["SLUS-01381"] }
+    }
+  ],
+  "prepare": {
+    "program": ["Saiyuki_-_Journey_West.exe"],
+    "args": ["--prepare-disc", "--disc={input:game}"],
+    "label": "Tradução PT-BR do seu disco",
+    "done": ["{data}/disc/Saiyuki - Journey West (PT-BR).bin"],
+    "keeps_copy": true
+  },
+  "start": {
+    "program": ["Saiyuki_-_Journey_West.exe"],
+    "args": ["--no-launcher", "--disc", "{data}/disc/Saiyuki - Journey West (PT-BR).cue"]
+  },
+  "saves": ["{install}/saves", "{install}/settings.toml"],
+  "folders": {
+    "saves": [{ "path": "{install}/saves" }],
+    "game": [{ "path": "{data}/disc" }]
+  },
+  "actions": [
+    { "id": "saves", "label": "Abrir a pasta de saves", "help": "Cartões de memória e save states.", "open": "saves" }
+  ]
+}

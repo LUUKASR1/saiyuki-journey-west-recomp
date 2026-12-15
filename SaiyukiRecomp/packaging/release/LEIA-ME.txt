@@ -1,0 +1,55 @@
+Saiyuki: Journey West - Remaster PT-BR @VERSION@ (Windows)
+===========================================================
+
+PORTUGUÊS
+---------
+Este pacote NÃO traz o jogo. Você precisa do seu próprio disco
+"Saiyuki - Journey West (USA)" (SLUS-01381): o .bin de uns 498 MB.
+
+Pelo RecompLauncher: instale "Saiyuki: Journey West PT-BR Remaster",
+escolha o seu disco original e aperte Jogar. A tradução é aplicada
+sozinha numa cópia; o seu arquivo não muda.
+
+Sem o RecompLauncher: abra Saiyuki_-_Journey_West.exe e escolha o disco
+original (.cue ou .bin) no launcher. Na primeira vez o jogo grava o disco
+PT-BR na pasta "disc".
+
+BIOS: vem o OpenBIOS (livre). Nenhuma BIOS da Sony é necessária.
+Controles: controle Xbox/PlayStation ou teclado. F10 (ou Select+L3) abre
+o menu do jogo: Mods (widescreen, 60 fps, texturas HD, texto HD,
+iluminação), vídeo, controles e idioma dos menus.
+Saves: pasta "saves".
+
+ENGLISH
+-------
+This package does NOT include the game. You need your own
+"Saiyuki - Journey West (USA)" disc (SLUS-01381): the ~498 MB .bin.
+
+With RecompLauncher: install "Saiyuki: Journey West PT-BR Remaster", pick
+your original disc and press Play. The PT-BR translation is applied to a
+copy; your file is never changed.
+
+Without it: run Saiyuki_-_Journey_West.exe and pick the original disc
+(.cue or .bin) in the launcher. The first time, the PT-BR disc is written
+to the "disc" folder. The game's dialogue is in Brazilian Portuguese.
+
+BIOS: OpenBIOS (free) is included; no Sony BIOS is needed.
+F10 (or Select+L3) opens the game menu: Mods, video, controls and menu
+language. Saves: "saves" folder.
+
+ESPAÑOL
+-------
+Este paquete NO incluye el juego. Necesitas tu propio disco
+"Saiyuki - Journey West (USA)" (SLUS-01381): el .bin de unos 498 MB.
+
+Con RecompLauncher: instala "Saiyuki: Journey West PT-BR Remaster", elige
+tu disco original y pulsa Jugar. La traducción PT-BR se aplica en una
+copia; tu archivo no cambia.
+
+Sin él: abre Saiyuki_-_Journey_West.exe y elige el disco original (.cue o
+.bin) en el launcher. La primera vez se graba el disco PT-BR en la carpeta
+"disc". Los diálogos del juego están en portugués de Brasil.
+
+BIOS: incluye OpenBIOS (libre); no hace falta ninguna BIOS de Sony.
+F10 (o Select+L3) abre el menú del juego: Mods, vídeo, controles e idioma
+de los menús. Partidas: carpeta "saves".
