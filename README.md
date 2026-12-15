@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest"><b>📥 Baixar o patch</b></a> ·
-  <a href="#-galeria"><b>🖼️ Galeria</b></a> ·
+  <a href="#galeria"><b>🖼️ Galeria</b></a> ·
   <a href="CHANGELOG.md"><b>📝 Mudanças</b></a> ·
   <a href="https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose"><b>🐞 Reportar um problema</b></a>
 </p>
@@ -72,6 +72,8 @@
 </table>
 
 📖 Passo a passo, controles e opções: **[Guia completo](docs/pt-BR/GUIA.md)** · Para compilar: **[docs/pt-BR/COMPILAR.md](docs/pt-BR/COMPILAR.md)**
+
+<a id="galeria"></a>
 
 ### 🖼️ Galeria
 
@@ -149,7 +151,7 @@ Saiyuki: Journey West foi lançado pela Koei em 2001 para PlayStation e nunca sa
 - **Translation (emulator or console):** download `Saiyuki-PTBR-patch.zip` from the [releases](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest), apply the `.ppf` with PPF-O-Matic or Rom Patcher JS, and play on any PS1 emulator or a burned disc.
 - **Windows / Android (remaster):** patch your disc, then build the port with it by following [BUILD.md](docs/en/BUILD.md). On Android, copy the patched disc to `Android/data/br.saiyuki.remaster/files/disc/`.
 
-📖 Full guide: **[docs/en/GUIDE.md](docs/en/GUIDE.md)** · Building: **[docs/en/BUILD.md](docs/en/BUILD.md)** · Screenshots: **[Gallery](#-galeria)**
+📖 Full guide: **[docs/en/GUIDE.md](docs/en/GUIDE.md)** · Building: **[docs/en/BUILD.md](docs/en/BUILD.md)** · Screenshots: **[Gallery](#galeria)**
 
 ### 🧩 Features by platform
 Windows and Android share every feature: translation, widescreen, 60 fps, HD textures and text, lighting, and the trilingual F10 menu. HD textures and lighting need the OpenGL renderer (OpenGL ES on Android). Android adds touch controls and imports memory card saves from the PC.
@@ -177,7 +179,7 @@ Play and **[report](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issu
 - **Traducción (emulador o consola):** descarga `Saiyuki-PTBR-patch.zip` de las [releases](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/releases/latest), aplica el `.ppf` con PPF-O-Matic o Rom Patcher JS y juega en cualquier emulador de PS1.
 - **Windows / Android (remaster):** parchea tu disco y compila el port con él siguiendo [COMPILAR.md](docs/es/COMPILAR.md). En Android, copia el disco parcheado a `Android/data/br.saiyuki.remaster/files/disc/`.
 
-📖 Guía completa: **[docs/es/GUIA.md](docs/es/GUIA.md)** · Compilar: **[docs/es/COMPILAR.md](docs/es/COMPILAR.md)** · Capturas: **[Galería](#-galeria)**
+📖 Guía completa: **[docs/es/GUIA.md](docs/es/GUIA.md)** · Compilar: **[docs/es/COMPILAR.md](docs/es/COMPILAR.md)** · Capturas: **[Galería](#galeria)**
 
 ### 🤝 Cómo ayudar
 Juega y **[reporta](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose)** errores de texto, frases cortadas o cierres, con una captura y el lugar donde ocurrió.
