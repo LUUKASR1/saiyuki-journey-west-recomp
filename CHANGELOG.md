@@ -6,6 +6,12 @@
 
 ## 🇧🇷 Português
 
+### [1.2.1] — 2026-12-20
+
+**Remaster (Windows)**
+- Corrigido: os vídeos rodavam lentos (uns 37 quadros/s) porque o exe da 1.2.0 saiu numa compilação de depuração. Agora a compilação é otimizada e os vídeos rodam a 60 quadros/s, sem falhas no som.
+- O APK de Android não muda; só ganha o número da versão nova.
+
 ### [1.2.0] — 2026-12-15
 
 **RecompLauncher**
@@ -61,6 +67,12 @@ Primeira versão pública.
 
 ## 🇺🇸 English
 
+### [1.2.1] — 2026-12-20
+
+**Remaster (Windows)**
+- Fixed: the movies ran slow (about 37 fps) because the 1.2.0 exe was a debug build. It is now an optimized build, and the movies run at 60 fps with no audio dropouts.
+- The Android APK is unchanged apart from the new version number.
+
 ### [1.2.0] — 2026-12-15
 
 **RecompLauncher**
@@ -115,6 +127,12 @@ First public release.
 ---
 
 ## 🇪🇸 Español
+
+### [1.2.1] — 2026-12-20
+
+**Remaster (Windows)**
+- Corregido: los vídeos iban lentos (unos 37 fps) porque el exe de la 1.2.0 salió en una compilación de depuración. Ahora la compilación está optimizada y los vídeos van a 60 fps, sin cortes de sonido.
+- El APK de Android no cambia, solo lleva el número de la nueva versión.
 
 ### [1.2.0] — 2026-12-15
 

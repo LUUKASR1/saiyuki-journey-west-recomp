@@ -56,6 +56,7 @@ python SaiyukiRecomp/psxrecomp/tools/title.py build --project-root SaiyukiRecomp
 
 - O `saiyuki_hdfont.py` gera a fonte do "Texto em HD". Ele usa as fontes Segoe UI Semibold e Bahnschrift do Windows.
 - O modo `quick` usa a OpenBIOS. O executável sai em `SaiyukiRecomp/build/quick/`. Copie para lá `libc++.dll` e `libunwind.dll` da pasta `bin` do llvm-mingw.
+- O modo `quick` configura uma build **Debug**, lenta nos vídeos. Para jogar ou publicar, passe para Release: `cmake -DCMAKE_BUILD_TYPE=Release SaiyukiRecomp/build/quick`. O `packaging/make_release.py` recusa builds que não sejam Release.
 - Depois da primeira configuração, `cmake --build SaiyukiRecomp/build/quick` recompila só o que mudou.
 - Para habilitar o Vulkan, aponte `VULKAN_SDK` para um SDK do Vulkan antes de configurar.
 

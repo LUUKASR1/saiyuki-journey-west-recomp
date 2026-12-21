@@ -40,8 +40,16 @@ def main():
     readme = (ROOT / "packaging" / "release" / "LEIA-ME.txt").read_text(encoding="utf-8")
     files["LEIA-ME.txt"] = readme.replace("@VERSION@", version).replace("\n", "\r\n").encode("utf-8")
 
-    # Portões: nada do jogo além do código, nada do jogador.
+    # Portões: build otimizada; nada do jogo além do código, nada do jogador.
     bad = []
+    cache = build / "CMakeCache.txt"
+    btype = ""
+    if cache.is_file():
+        for line in cache.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("CMAKE_BUILD_TYPE:"):
+                btype = line.split("=", 1)[1].strip()
+    if btype != "Release":
+        bad.append(f"a build é '{btype or '?'}', não Release (cmake -DCMAKE_BUILD_TYPE=Release {build})")
     for arc, src in files.items():
         if isinstance(src, Path) and not src.is_file():
             bad.append(f"falta {src}")
