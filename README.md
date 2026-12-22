@@ -28,6 +28,10 @@
 </p>
 
 <p align="center">
+  <a href="https://buymeacoffee.com/LUUKASR"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-apoiar%20%2F%20support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
+</p>
+
+<p align="center">
   <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 </p>
 
@@ -130,6 +134,7 @@ Prefere o jeito clássico? O `Saiyuki-PTBR-patch.zip` traz o `.ppf` para PPF-O-M
 - Jogue e **[reporte](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose)** erros de texto, frases cortadas ou travamentos. Mande um print e diga onde estava.
 - Capture texturas de áreas novas (F10 → Mods → Texturas em HD → Capturar texturas) para ampliar o cenário HD.
 - Teste o Android em celulares diferentes.
+- ☕ Se quiser apoiar o trabalho, você pode me pagar um café no **[Buy Me a Coffee](https://buymeacoffee.com/LUUKASR)**. É opcional: o projeto é gratuito e o apoio não libera jogo nem recurso extra.
 
 ### ℹ️ Sobre
 Saiyuki: Journey West foi lançado pela Koei em 2001 para PlayStation e nunca saiu em português. Este projeto traduz o jogo e o leva para PC e Android como programa nativo. O código do PS1 é recompilado para C, com melhorias que o console não permitia.
@@ -170,6 +175,8 @@ Windows and Android share every feature: translation, widescreen, 60 fps, HD tex
 ### 🤝 Help
 Play and **[report](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose)** text errors, cut-off lines or crashes, with a screenshot and where it happened. You can also capture textures from new areas for the HD scenery, or test the APK on other phones.
 
+☕ If you want to support the work, you can **[buy me a coffee](https://buymeacoffee.com/LUUKASR)**. It is optional: the project is free, and support does not unlock any game or extra feature.
+
 ---
 
 ## 🇪🇸 Español
@@ -195,6 +202,8 @@ Play and **[report](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issu
 
 ### 🤝 Cómo ayudar
 Juega y **[reporta](https://github.com/LUUKASR1/saiyuki-journey-west-recomp/issues/new/choose)** errores de texto, frases cortadas o cierres, con una captura y el lugar donde ocurrió.
+
+☕ Si quieres apoyar el trabajo, puedes **[invitarme a un café](https://buymeacoffee.com/LUUKASR)**. Es opcional: el proyecto es gratuito y el apoyo no desbloquea ningún juego ni función extra.
 
 ---
 
